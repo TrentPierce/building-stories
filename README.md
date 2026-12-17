@@ -23,3 +23,5 @@ Record incident dates, source URLs, location roles, confidence, and historical a
 ## Hosting
 
 GitHub Pages serves the root of main at https://trentpierce.github.io/building-stories/.
+
+The published HTML includes a `noindex, nofollow` directive. Crawlers must be able to read it, so do not block the project in `robots.txt`. This is not access control: the Pages URL and public source repository remain accessible without sign-in.

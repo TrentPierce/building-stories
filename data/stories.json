@@ -630,29 +630,30 @@
     "id": "bs-0019",
     "title": "Serafin Maldonado",
     "year": 1999,
-    "location": "12000 block of Bone Camp Road, Northport",
+    "location": "12000 address range, Bone Camp Road, Northport",
     "status": "area",
-    "summary": "Sheriff lists this as an unresolved homicide.",
+    "summary": "The county sheriff’s cold-case page gives the 12000 block of Bone Camp Road. The marker represents the currently mapped 12000-series addresses, not the historical residence.",
     "sources": [
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.347476,
+      -87.620366
+    ],
     "locations": [
       {
-        "label": "Serafin Maldonado",
+        "label": "Bone Camp Road address-range vicinity",
         "role": "Reported location",
-        "location": "12000 block of Bone Camp Road, Northport",
+        "location": "12000 address range, Bone Camp Road, Northport",
         "status": "area",
-        "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
-        "referenceCoordinates": [
-          33.258184,
-          -87.598209
+        "coordinates": [
+          33.347476,
+          -87.620366
         ],
-        "referenceLabel": "Northport",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'BONE%20CAMP'%20AND%20add_number%20BETWEEN%2012000%20AND%2012999&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Road segment · representative center of current addresses in the sheriff’s reported range; not an individual property"
       }
     ],
     "defendants": []
@@ -724,29 +725,35 @@
     "id": "bs-0022",
     "title": "Romulus unidentified woman",
     "year": 1982,
-    "location": "Romulus, Black Warrior River",
-    "status": "lead",
-    "summary": "Body recovery area only; homicide scene unknown.",
+    "location": "Slaughter Creek near Robinson Bend, Black Warrior River",
+    "status": "area",
+    "summary": "The sheriff’s archive places the recovery on the Black Warrior River in Romulus. Reporting that cites the original Tuscaloosa News account narrows it to Slaughter Creek near Old Robinson Bend Landing. The marker represents the creek mouth, not the exact recovery point.",
     "sources": [
-      "https://www.tcsoal.org/solve-crime/cold-cases"
+      "https://www.tcsoal.org/solve-crime/cold-cases",
+      "https://patch.com/alabama/tuscaloosa/investigators-still-working-identify-victim-1982-cold-case",
+      "https://topoquest.com/map/usgs-24k/alabama/coker/9482"
     ],
     "locationRole": "recovery",
-    "coordinates": null,
+    "coordinates": [
+      33.159565,
+      -87.703621
+    ],
     "locations": [
       {
-        "label": "Romulus unidentified woman",
+        "label": "Slaughter Creek and Robinson Bend vicinity",
         "role": "Recovery site",
-        "location": "Romulus, Black Warrior River",
-        "status": "lead",
-        "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
-        "referenceCoordinates": [
-          33.14762,
-          -87.75196
+        "location": "Slaughter Creek near Robinson Bend, Black Warrior River",
+        "status": "area",
+        "coordinates": [
+          33.159565,
+          -87.703621
         ],
-        "referenceLabel": "Romulus",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://patch.com/alabama/tuscaloosa/investigators-still-working-identify-victim-1982-cold-case",
+        "coordinateSource": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/USTopo/PDF/AL/AL_Coker_20110928_TM_geo.pdf#page=1",
+        "coordinatePrecision": "Creek-mouth vicinity · the precise recovery point is unverified",
+        "propertySources": [
+          "https://topoquest.com/map/usgs-24k/alabama/coker/9482"
+        ]
       }
     ],
     "defendants": []
@@ -893,35 +900,37 @@
     "id": "bs-0026",
     "title": "Dennis Cross",
     "year": 1933,
-    "location": "Historic Tuscaloosa Country Club vicinity",
-    "status": "lead",
-    "summary": "Archival newspaper describes body recovery near the club, not a verified homicide scene.",
+    "location": "Former Tuscaloosa Country Club, West End, Tuscaloosa",
+    "status": "area",
+    "summary": "Contemporary reporting places the recovery of Dennis Cross near the Tuscaloosa Country Club in the direction of the Black Warrior River. The former West End club is documented in the local museum collection and a city planning map. Its grounds serve as a reference for the area, not the exact location where Cross was found.",
     "sources": [
-      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134"
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134",
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1844",
+      "https://tavm.omeka.net/items/show/2595",
+      "https://assets.caboosecms.com/media/556943_cultural-analysis-and-future-growth.pdf?1536691911=#page=44"
     ],
     "locationRole": "recovery",
-    "coordinates": null,
+    "coordinates": [
+      33.206699,
+      -87.584543
+    ],
     "locations": [
       {
-        "label": "Dennis Cross",
+        "label": "Former Tuscaloosa Country Club",
         "role": "Recovery site",
-        "location": "Historic Tuscaloosa Country Club vicinity",
-        "status": "lead",
-        "coordinates": null,
-        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134",
-        "referenceCoordinates": [
-          33.20762,
-          -87.58612
+        "location": "Former Tuscaloosa Country Club, West End, Tuscaloosa",
+        "status": "area",
+        "coordinates": [
+          33.206699,
+          -87.584543
         ],
-        "referenceLabel": "Historic Tuscaloosa Country Club grounds",
-        "referenceSource": "https://topoquest.com/map/usgs-24k/alabama/tuscaloosa/46031",
-        "referencePrecision": "Mapped historical club locality; recovery point within vicinity unknown",
-        "historicAddress": "3700 6th Street (later club directory)",
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1844",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D3700%20AND%20st_name%3D'6TH'%20AND%20st_postyp%3D'ST'&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Historic landmark vicinity · not the exact recovery point",
         "propertySources": [
-          "https://www.golfalabama.com/golfcourses/country-club-of-tuscaloosa",
-          "https://stillmannews.wordpress.com/2014/10/03/golf-at-tuscaloosa-country-club-option-for-stillman-community/"
-        ],
-        "propertyHistory": "Golf course listed as opened in 1920; later directories identify the club at 3700 6th Street."
+          "https://tavm.omeka.net/items/show/2595",
+          "https://assets.caboosecms.com/media/556943_cultural-analysis-and-future-growth.pdf?1536691911=#page=44"
+        ]
       }
     ],
     "defendants": []
@@ -1062,9 +1071,11 @@
     "year": 1894,
     "location": "Former H. P. Walker & Co. store, Tuscaloosa",
     "status": "lead",
-    "summary": "The Tuscaloosa Weekly Times of December 5, 1894 reported that Lewis Brown, a hospital employee, was killed on the street outside the store. The reported shooter claimed self-defense; final disposition and historic street number are not established.",
+    "summary": "The Tuscaloosa Weekly Times of December 5, 1894 reported that Lewis Brown, a hospital employee, was killed on the street outside the store. The reported shooter claimed self-defense; final disposition and historic street number are not established. A city directory lists the firm at number 614 in 1902–03, but its entries disagree on whether that was on 23rd Street or 23rd Avenue. The store’s 1894 location is not yet verified.",
     "sources": [
-      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403"
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403",
+      "https://ldsgenealogy.com/AL/books/Tuscaloosa-city-directory-1902-1903-part-7.htm",
+      "https://ldsgenealogy.com/AL/books/Tuscaloosa-city-directory-1902-1903-part-8.htm"
     ],
     "locationRole": "incident",
     "coordinates": null,
@@ -1205,11 +1216,12 @@
     "id": "bs-0035",
     "title": "Regina Carol Quarles",
     "year": 1978,
-    "location": "Branscomb Apartments vicinity; disco address unverified",
+    "location": "Branscomb Apartments recovery area and former Supermarket Disco",
     "status": "area",
-    "summary": "The Alabama appellate court affirmed Mike Hayes’s first-degree murder conviction in the death of Regina Carol Quarles. The opinion describes the recovery area near the Branscomb Apartments access road off Highway 69 South. The Super Market Disco was associated with the case, but its address is still unverified. The recovery area is not established as the homicide site.",
+    "summary": "The appellate opinion distinguishes the Branscomb Apartments recovery area from the Supermarket Disco. Contemporary Tuscaloosa News coverage identifies the disco at 3710 Greensboro Road. The club marker is on the corresponding modern Greensboro Avenue block, not an identified doorway or the homicide site.",
     "sources": [
-      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html",
+      "https://books.google.com/books?id=O0ggAAAAIBAJ&pg=PA15&vq=Supermarket+Disco"
     ],
     "locations": [
       {
@@ -1229,12 +1241,18 @@
         ]
       },
       {
-        "label": "Former Super Market Disco",
-        "role": "Known location",
-        "location": "Tuscaloosa",
-        "status": "lead",
-        "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
+        "label": "Former Supermarket Disco",
+        "role": "Associated site",
+        "location": "3700 block of Greensboro Avenue, Tuscaloosa",
+        "status": "area",
+        "coordinates": [
+          33.17512,
+          -87.54838
+        ],
+        "source": "https://books.google.com/books?id=O0ggAAAAIBAJ&pg=PA15&vq=Supermarket+Disco",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'GREENSBORO'%20AND%20st_postyp%3D'AVE'%20AND%20add_number%20BETWEEN%203700%20AND%203719&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Historical street block · the original paper gives a street number; the current county map does not show that number",
+        "historicAddress": "3710 Greensboro Road, as printed in the Tuscaloosa News"
       }
     ],
     "defendants": [
@@ -1381,5 +1399,114 @@
       }
     ],
     "defendants": []
+  },
+  {
+    "id": "bs-0040",
+    "title": "Jeremy Lee Dunn",
+    "year": 2003,
+    "summary": "The Tuscaloosa County Sheriff’s Office places Dunn’s recovery in a wooded area near the railroad on Dudley Road in the Coaling area. Federal rail records identify a public crossing on that road. The map uses the crossing as a landmark, not as a claim about the exact recovery point or where Dunn was killed.",
+    "locationRole": "recovery",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/cold-cases",
+      "https://safetydata.fra.dot.gov/OfficeofSafety/PublicSite/Crossing/XingRangeResults.aspx?MultiPart=Yes&Start=173541&from=000000&n=Previous&numrow=20&to=999999&xing=&xingpos=1&xingstatus=%25&xingtype=3"
+    ],
+    "locations": [
+      {
+        "label": "Dudley Road rail vicinity",
+        "role": "Recovery site",
+        "location": "Dudley Road near the railroad, Coaling area",
+        "status": "area",
+        "coordinates": [
+          33.1607,
+          -87.2999
+        ],
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "coordinateSource": "https://railcrossingatlas.tansolutions.org/crossings/725427G",
+        "coordinatePrecision": "Rail crossing vicinity · approximate recovery area",
+        "propertySources": [
+          "https://safetydata.fra.dot.gov/OfficeofSafety/PublicSite/Crossing/XingRangeResults.aspx?MultiPart=Yes&Start=173541&from=000000&n=Previous&numrow=20&to=999999&xing=&xingpos=1&xingstatus=%25&xingtype=3"
+        ]
+      }
+    ],
+    "defendants": [],
+    "location": "Dudley Road near the railroad, Coaling area",
+    "coordinates": [
+      33.1607,
+      -87.2999
+    ],
+    "status": "area"
+  },
+  {
+    "id": "bs-0041",
+    "title": "Francis Craven",
+    "year": 1989,
+    "summary": "Retrospective reporting based on interviews and Tuscaloosa News records places the recovery along the former Old Bull Slough Road. Tuscaloosa County records identify the old right-of-way near Hilltop Estates and Lake Tuscaloosa. The marker represents the neighborhood, not any present-day address or the exact recovery site.",
+    "locationRole": "recovery",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-i-murder-rev-francis-craven",
+      "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-2.21.18.pdf#page=20"
+    ],
+    "locations": [
+      {
+        "label": "Former Old Bull Slough Road vicinity",
+        "role": "Recovery site",
+        "location": "Hilltop Estates vicinity, near Tierce Patton Road",
+        "status": "area",
+        "coordinates": [
+          33.3849,
+          -87.5698
+        ],
+        "source": "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-i-murder-rev-francis-craven",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'HILLTOP'%20AND%20st_postyp%3D'LOOP'%20AND%20post_comm%20LIKE%20'NORTHPORT%25'&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Neighborhood vicinity · old road alignment and exact recovery point not pinned",
+        "propertySources": [
+          "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-2.21.18.pdf#page=20"
+        ]
+      }
+    ],
+    "defendants": [],
+    "location": "Hilltop Estates vicinity, near Tierce Patton Road",
+    "coordinates": [
+      33.3849,
+      -87.5698
+    ],
+    "status": "area"
+  },
+  {
+    "id": "bs-0042",
+    "title": "Teresa Carol White",
+    "year": 1978,
+    "summary": "Contemporary newspaper coverage places the recovery near Lake Nicol. The Associated Press, reporting on the 2013 investigation, identifies the vicinity of Lake Nicol Dam. The marker represents the dam area, not the exact recovery or incident point.",
+    "locationRole": "recovery",
+    "sources": [
+      "https://books.google.com/books?id=O0ggAAAAIBAJ&pg=PA81&vq=Quarles",
+      "https://www.wbrc.com/story/21797560/alabama-man-charged-in-35-year-old-strangulation/",
+      "https://pubs.usgs.gov/of/1990/0163/ofr19900163.pdf#page=24"
+    ],
+    "locations": [
+      {
+        "label": "Lake Nicol Dam vicinity",
+        "role": "Recovery site",
+        "location": "Lake Nicol Dam, Tuscaloosa County",
+        "status": "area",
+        "coordinates": [
+          33.290117,
+          -87.483338
+        ],
+        "source": "https://www.wbrc.com/story/21797560/alabama-man-charged-in-35-year-old-strangulation/",
+        "coordinateSource": "https://www.topoquest.com/place/alabama/dam/lake-nicol-dam/131403",
+        "coordinatePrecision": "Dam vicinity · exact recovery point unverified",
+        "propertySources": [
+          "https://pubs.usgs.gov/of/1990/0163/ofr19900163.pdf#page=24"
+        ]
+      }
+    ],
+    "defendants": [],
+    "location": "Lake Nicol Dam, Tuscaloosa County",
+    "coordinates": [
+      33.290117,
+      -87.483338
+    ],
+    "status": "area"
   }
 ]

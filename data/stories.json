@@ -856,5 +856,40 @@
       }
     ],
     "defendants": []
+  },
+  {
+    "id": "bs-0033",
+    "title": "Kyzer homicide case",
+    "year": 1976,
+    "date": "1976-10-31",
+    "location": "1200 block of 13th Avenue East, Tuscaloosa",
+    "status": "area",
+    "summary": "Emily Diane Kyzer, Eunice Barringer and Richard Pyron were killed on October 31, 1976. Dudley Wayne Kyzer was convicted at a 1981 retrial after his original death sentence was reversed.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
+      "https://law.justia.com/cases/alabama/supreme-court/1981/399-so-2d-330-1.html",
+      "https://www.casemine.com/judgement/us/59148dceadd7b0493454968e"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Residential incident area",
+        "role": "Reported location",
+        "location": "1200 block of 13th Avenue East, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
+        "coordinatePrecision": "Court opinion establishes street block; independently verified block coordinates pending."
+      }
+    ],
+    "defendants": [
+      {
+        "name": "Dudley Wayne Kyzer",
+        "status": "Convicted at 1981 retrial; two life sentences and a 10,000-year sentence; 1986 appeal affirmed.",
+        "source": "https://www.casemine.com/judgement/us/59148dceadd7b0493454968e",
+        "custodyLookup": "https://www.doc.alabama.gov/inmate/inmate-search/"
+      }
+    ]
   }
 ]

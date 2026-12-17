@@ -301,14 +301,15 @@
         "status": "site",
         "coordinates": null,
         "source": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
-        "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024.",
+        "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024. County business property records also list Hot Wok Express at this street number; suite correspondence unverified.",
         "presentUse": "Patriot Park commercial center; property manager lists the center at 6521–6571 Highway 69 South. Specific successor tenant unverified.",
         "propertySources": [
           "https://tuscaloosathread.com/lucys-returns-on-69-south/",
           "https://tuscaloosathread.com/new-hookah-lounge-restaurant-and-bar-coming-soon-to-south-tuscaloosa/",
           "https://tuscaloosathread.com/1-fatally-shot-at-tuscaloosa-cru-lounge/",
           "https://tuscaloosathread.com/tuscaloosa-revokes-cru-lounge-business-license-after-murder/",
-          "https://www.pritchettmoorerentals.com/single-family"
+          "https://www.pritchettmoorerentals.com/single-family",
+          "https://www.tuscco.com/wp-content/uploads/2026/05/2026-Business-Personal-Property-Valuation-Notices-Alphabetical-By-Customer-Name.pdf"
         ],
         "referenceCoordinates": [
           33.234518,
@@ -597,12 +598,12 @@
         "coordinates": null,
         "source": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/",
         "referenceCoordinates": [
-          33.234518,
-          -87.527011
+          33.195675,
+          -87.593619
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referenceLabel": "Hay Court neighborhood",
+        "referenceSource": "https://topoquest.com/map/usgs-24k/alabama/tuscaloosa/46031",
+        "referencePrecision": "Neighborhood reference for reported Reece Boulevard block; not verified block midpoint"
       }
     ],
     "defendants": []
@@ -750,7 +751,10 @@
         "role": "Known location",
         "location": "922 6th Avenue, Tuscaloosa (University of Alabama)",
         "status": "site",
-        "coordinates": null,
+        "coordinates": [
+          33.2065691,
+          -87.5451363
+        ],
         "source": "https://www.tcsoal.org/solve-crime/cold-cases",
         "presentUse": "University building still listed; exact historic wing not established.",
         "propertySources": [
@@ -764,7 +768,9 @@
         ],
         "referenceLabel": "Tuscaloosa",
         "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referencePrecision": "Locality reference only; street/block or incident point not established",
+        "coordinateSource": "https://comm.sl.ua.edu/about/contact-us/",
+        "coordinatePrecision": "University-linked Google Maps building point; not exact incident point"
       },
       {
         "label": "Woods Quad",

@@ -1036,31 +1036,38 @@
   },
   {
     "id": "bs-0030",
-    "title": "Jackson v. State homicide",
+    "title": "Billy Lee Wilson — Jackson v. State",
     "year": 1986,
-    "location": "Near the end of 18th Street, Tuscaloosa; segment unverified",
-    "status": "lead",
-    "summary": "The appellate opinion places recovery in August 1986 near the end of 18th Street, by a drainage channel near a gas company. The jury verdict was in 1988. The exact recovery site and date of death remain unverified.",
+    "location": "18th Street corridor west of I-359, Tuscaloosa",
+    "status": "area",
+    "summary": "The appellate opinion describes a drainage channel near 18th Street. Contemporary Tuscaloosa News coverage identifies Billy Lee Wilson and places recovery west of Interstate 359 and railroad tracks, in the vicinity of Hargrove Road and Greensboro Avenue. The marker represents the overlap of these clues, not a verified ditch or homicide site. The recovery was in 1986; the verdict was in 1988.",
     "sources": [
-      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
+      "https://books.google.com/books?id=5jgdAAAAIBAJ&pg=PA2&vq=Wilson+359",
+      "https://books.google.com/books?id=5DgdAAAAIBAJ&pg=PA2&vq=Wilson+359"
     ],
     "locationRole": "recovery",
-    "coordinates": null,
+    "coordinates": [
+      33.19665,
+      -87.5684
+    ],
     "locations": [
       {
-        "label": "18th Street recovery area",
+        "label": "18th Street recovery vicinity",
         "role": "Recovery site",
-        "location": "Near the end of 18th Street, Tuscaloosa; segment unverified",
-        "status": "lead",
-        "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "location": "18th Street corridor west of I-359, Tuscaloosa",
+        "status": "area",
+        "coordinates": [
+          33.19665,
+          -87.5684
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "City reference only · 18th Street reported; exact segment unverified"
+        "source": "https://books.google.com/books?id=5jgdAAAAIBAJ&pg=PA2&vq=Wilson+359",
+        "coordinateSource": "https://www.openstreetmap.org/way/1500953889",
+        "coordinatePrecision": "Street vicinity · west of the interstate and railroad; exact recovery point unverified",
+        "propertySources": [
+          "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
+          "https://books.google.com/books?id=5DgdAAAAIBAJ&pg=PA2&vq=Wilson+359"
+        ]
       }
     ],
     "defendants": []

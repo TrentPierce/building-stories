@@ -960,32 +960,34 @@
   },
   {
     "id": "bs-0028",
-    "title": "Austin’s Food Store — Patricia Reynolds",
+    "title": "Austin’s Food Store No. 6 — Patricia Reynolds",
     "year": 1984,
-    "location": "Hargrove Road, Tuscaloosa",
-    "status": "lead",
-    "summary": "Court findings document a homicide at the former convenience store on December 30, 1984. Historic street number and site coordinates remain unverified.",
+    "location": "Hargrove Road East near Arlington Drive, Tuscaloosa",
+    "status": "area",
+    "summary": "The appellate opinion places the store on Hargrove Road. A front-page photograph caption in the December 31, 1984 Tuscaloosa News identifies Austin Food Store No. 6 and mentions Arlington. Read together, the sources point to the Hargrove Road East–Arlington vicinity, not a verified storefront or modern street number.",
     "sources": [
-      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1991/640-so-2d-982-0.html",
-      "https://law.justia.com/cases/federal/appellate-courts/ca11/13-13906/13-13906-2015-12-16.html"
+      "https://openjurist.org/640/so2d/982/mcwilliams-v-state-1797431",
+      "https://books.google.com/books?id=DDQdAAAAIBAJ&pg=PA1&vq=Austin"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1883,
+      -87.5339
+    ],
     "locations": [
       {
-        "label": "Austin’s Food Store — Patricia Reynolds",
+        "label": "Austin’s Food Store No. 6 — Patricia Reynolds",
         "role": "Reported location",
-        "location": "Hargrove Road, Tuscaloosa",
-        "status": "lead",
-        "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1991/640-so-2d-982-0.html",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "location": "Hargrove Road East near Arlington Drive, Tuscaloosa",
+        "status": "area",
+        "coordinates": [
+          33.1883,
+          -87.5339
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://books.google.com/books?id=DDQdAAAAIBAJ&pg=PA1&vq=Austin",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%27ARLINGTON%27+AND+st_postyp%3D%27DR%27&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street vicinity · approximate Hargrove–Arlington junction; exact storefront unverified",
+        "propertySources": []
       }
     ],
     "defendants": []
@@ -1160,32 +1162,38 @@
   },
   {
     "id": "bs-0034",
-    "title": "A&P grocery store — Ferrell Cork",
+    "title": "Alberta A&P — Ferrell Cork",
     "year": 1973,
     "date": "1973-06-07",
-    "location": "Former A&P store, Tuscaloosa",
-    "status": "lead",
-    "summary": "Assistant manager Ferrell Cork was killed during a robbery at an A&P grocery store. The appellate opinion records a first-degree murder conviction and life sentence. The historical store address remains unverified.",
+    "location": "University Boulevard East, across from the former Leland Shopping Center",
+    "status": "area",
+    "summary": "The appellate opinion identifies the business as an A&P. The June 8, 1973 Tuscaloosa News identifies it as the Alberta City branch and places it across from Leland Shopping Center. The city’s corridor plan locates the former shopping center. The pin marks the nearby stretch of University Boulevard East; the A&P storefront and building footprint are not verified.",
     "sources": [
-      "https://openjurist.org/56/alaapp/394/rayford-v-state"
+      "https://openjurist.org/56/alaapp/394/rayford-v-state",
+      "https://books.google.com/books?id=2gMdAAAAIBAJ&pg=PA1&vq=Cork",
+      "https://books.google.com/books?id=2gMdAAAAIBAJ&pg=PA2&vq=Alberta%20City"
     ],
     "locationRole": "incident",
-    "coordinates": null,
+    "coordinates": [
+      33.2066,
+      -87.5024
+    ],
     "locations": [
       {
-        "label": "Former A&P grocery store",
+        "label": "Alberta A&P — Ferrell Cork",
         "role": "Reported location",
-        "location": "Tuscaloosa",
-        "status": "lead",
-        "coordinates": null,
-        "source": "https://openjurist.org/56/alaapp/394/rayford-v-state",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "location": "University Boulevard East, across from the former Leland Shopping Center",
+        "status": "area",
+        "coordinates": [
+          33.2066,
+          -87.5024
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://books.google.com/books?id=2gMdAAAAIBAJ&pg=PA2&vq=Alberta%20City",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%27UNIVERSITY%27+AND+st_postyp%3D%27BLVD%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+2400+AND+2799&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street segment · across from former Leland Shopping Center; no storefront confirmed",
+        "propertySources": [
+          "https://www.tuscaloosa.com/__aws/media/220824_plan_community_tuscaloosaforward.pdf?1510588377=#page=94"
+        ]
       }
     ],
     "defendants": []

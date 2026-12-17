@@ -106,7 +106,14 @@
         "location": "Hargrove Road and 10th Avenue, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/"
+        "source": "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -130,7 +137,14 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html"
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -154,7 +168,14 @@
         "location": "Tuscaloosa County",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html"
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html",
+        "referenceCoordinates": [
+          33.2301,
+          -87.5466
+        ],
+        "referenceLabel": "Tuscaloosa County",
+        "referenceSource": "https://findmyzipcode.org/county/tuscaloosa-county/",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -178,7 +199,14 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html"
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -202,7 +230,14 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -226,7 +261,14 @@
         "location": "Bucksville, Tuscaloosa County",
         "status": "lead",
         "coordinates": null,
-        "source": "https://hallapproved.com/al/cases/appeals/1978/1701094/"
+        "source": "https://hallapproved.com/al/cases/appeals/1978/1701094/",
+        "referenceCoordinates": [
+          33.27845,
+          -87.08555
+        ],
+        "referenceLabel": "Bucksville",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -266,7 +308,14 @@
           "https://tuscaloosathread.com/new-hookah-lounge-restaurant-and-bar-coming-soon-to-south-tuscaloosa/",
           "https://tuscaloosathread.com/1-fatally-shot-at-tuscaloosa-cru-lounge/",
           "https://tuscaloosathread.com/tuscaloosa-revokes-cru-lounge-business-license-after-murder/"
-        ]
+        ],
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ]
   },
@@ -326,7 +375,14 @@
         "location": "3000 block of 20th Street, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/"
+        "source": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -350,7 +406,14 @@
         "location": "600 block of 35th Avenue East, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/"
+        "source": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -374,7 +437,14 @@
         "location": "2200 block of Herman Avenue, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/"
+        "source": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -398,7 +468,14 @@
         "location": "2200 block of Reece Boulevard, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/"
+        "source": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -422,7 +499,14 @@
         "location": "3400 block of Greensboro Avenue, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/greensboro-avenue-shooting/"
+        "source": "https://tuscaloosathread.com/greensboro-avenue-shooting/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -446,7 +530,14 @@
         "location": "3100 block of 2nd Avenue, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/"
+        "source": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -470,7 +561,14 @@
         "location": "3400 block of Joyce Lewis Lane, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/"
+        "source": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -494,7 +592,14 @@
         "location": "2200 block of Reece Boulevard, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/"
+        "source": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -518,7 +623,14 @@
         "location": "12000 block of Bone Camp Road, Northport",
         "status": "area",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "referenceCoordinates": [
+          33.258184,
+          -87.598209
+        ],
+        "referenceLabel": "Northport",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -542,7 +654,14 @@
         "location": "Old Mill Trace subdivision, Cottondale",
         "status": "area",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "referenceCoordinates": [
+          33.18956,
+          -87.45167
+        ],
+        "referenceLabel": "Cottondale",
+        "referenceSource": "https://mapcarta.com/20459916",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -566,7 +685,14 @@
         "location": "US Highway 43, Northport",
         "status": "lead",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "referenceCoordinates": [
+          33.258184,
+          -87.598209
+        ],
+        "referenceLabel": "Northport",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -590,7 +716,14 @@
         "location": "Romulus, Black Warrior River",
         "status": "lead",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "referenceCoordinates": [
+          33.14762,
+          -87.75196
+        ],
+        "referenceLabel": "Romulus",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -620,7 +753,14 @@
         "propertySources": [
           "https://calendar.ua.edu/martha_parham_hall",
           "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
-        ]
+        ],
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       },
       {
         "label": "Woods Quad",
@@ -645,7 +785,14 @@
         "location": "Flatwoods Road vicinity, Northport — recovery location requires further verification",
         "status": "lead",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "referenceCoordinates": [
+          33.258184,
+          -87.598209
+        ],
+        "referenceLabel": "Northport",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "caseStatus": "Unsolved; sheriff reports no arrest.",
@@ -670,7 +817,14 @@
         "location": "Peterson, Black Warrior River",
         "status": "lead",
         "coordinates": null,
-        "source": "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher"
+        "source": "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher",
+        "referenceCoordinates": [
+          33.23262,
+          -87.42361
+        ],
+        "referenceLabel": "Peterson",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -694,7 +848,14 @@
         "location": "Alabama Highway 216, McCalla",
         "status": "lead",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "referenceCoordinates": [
+          33.30222,
+          -87.01944
+        ],
+        "referenceLabel": "McCalla",
+        "referenceSource": "https://en.wikipedia.org/wiki/McCalla%2C_Alabama",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -718,7 +879,14 @@
         "location": "Historic Tuscaloosa Country Club vicinity",
         "status": "lead",
         "coordinates": null,
-        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134"
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -742,7 +910,14 @@
         "location": "5500 block of 20th Avenue East, Tuscaloosa",
         "status": "area",
         "coordinates": null,
-        "source": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa"
+        "source": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -767,7 +942,14 @@
         "location": "Hargrove Road, Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1991/640-so-2d-982-0.html"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1991/640-so-2d-982-0.html",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -791,7 +973,14 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -815,7 +1004,14 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -840,7 +1036,14 @@
         "location": "Former H. P. Walker & Co. store, Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403"
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -865,7 +1068,14 @@
         "location": "Former Austin station near Hull's, Tuscaloosa County",
         "status": "lead",
         "coordinates": null,
-        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581"
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581",
+        "referenceCoordinates": [
+          33.2301,
+          -87.5466
+        ],
+        "referenceLabel": "Tuscaloosa County",
+        "referenceSource": "https://findmyzipcode.org/county/tuscaloosa-county/",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
@@ -893,7 +1103,14 @@
         "status": "area",
         "coordinates": null,
         "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
-        "coordinatePrecision": "Court opinion establishes street block; independently verified block coordinates pending."
+        "coordinatePrecision": "Court opinion establishes street block; independently verified block coordinates pending.",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": [
@@ -925,9 +1142,51 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://openjurist.org/56/alaapp/394/rayford-v-state"
+        "source": "https://openjurist.org/56/alaapp/394/rayford-v-state",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
     "defendants": []
+  },
+  {
+    "id": "bs-0035",
+    "title": "Regina Carol Quarles",
+    "year": 1978,
+    "location": "Tuscaloosa",
+    "status": "lead",
+    "summary": "An Alabama appellate opinion documents the first-degree murder conviction and life sentence of Mike Hayes in the death of Regina Carol Quarles. Witnesses identified the Super Market Disco as a location associated with the case. The historical club address remains unverified.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
+    ],
+    "locations": [
+      {
+        "label": "Former Super Market Disco",
+        "role": "Known location",
+        "location": "Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
+      }
+    ],
+    "defendants": [
+      {
+        "name": "Mike Hayes",
+        "status": "First-degree murder conviction; life sentence recorded in 1980 appellate opinion.",
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
+      }
+    ]
   }
 ]

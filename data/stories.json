@@ -1,0 +1,396 @@
+[
+  {
+    "id": "bs-0001",
+    "title": "Old County Jail",
+    "year": 1884,
+    "location": "2803 6th Street, Tuscaloosa",
+    "status": "site",
+    "summary": "Henry Burke was removed from the former jail in a racially motivated killing. The jail is an associated historical site, not a verified point of death.",
+    "sources": [
+      "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/",
+      "https://tavm.omeka.net/items/show/1983"
+    ],
+    "locationRole": "associated",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0002",
+    "title": "Classics Lounge",
+    "year": 1996,
+    "location": "613 37th Street, Tuscaloosa",
+    "status": "site",
+    "summary": "Joseph Todd Jowers was killed outside the former lounge. An indictment was reported in 2022; the final disposition has not been checked.",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder",
+      "https://www.wbrc.com/2022/12/23/arrest-made-26-year-old-cold-case/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0003",
+    "title": "Hargrove Road area",
+    "year": 2011,
+    "location": "Hargrove Road and 10th Avenue, Tuscaloosa",
+    "status": "area",
+    "summary": "Reporting identified this intersection in connection with the death of James Harry Johnson. It is not necessarily the precise location of death.",
+    "sources": [
+      "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0004",
+    "title": "Twilight Club",
+    "year": 1954,
+    "location": "Tuscaloosa",
+    "status": "lead",
+    "summary": "Officer James Clell Langford was killed at the club. Historical directory research is needed to establish its address.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0005",
+    "title": "Birmingham–Tuscaloosa Highway café",
+    "year": 1953,
+    "location": "Tuscaloosa County",
+    "status": "lead",
+    "summary": "The court opinion describes the death of Allison Bunn at a café. The specific property has not been established.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0006",
+    "title": "The Stand",
+    "year": 1954,
+    "location": "Tuscaloosa",
+    "status": "lead",
+    "summary": "A court opinion documents a homicide at this former restaurant. Street address remains unknown.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0007",
+    "title": "Elk’s Rest Club",
+    "year": 1973,
+    "location": "Tuscaloosa",
+    "status": "lead",
+    "summary": "Robert Hunter was killed at the club, according to an appellate opinion. The historic address remains unknown.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0008",
+    "title": "Wilkinson Trading Post",
+    "year": 1977,
+    "location": "Bucksville, Tuscaloosa County",
+    "status": "lead",
+    "summary": "An appellate opinion documents a homicide at the former trading post. Address verification is pending.",
+    "sources": [
+      "https://hallapproved.com/al/cases/appeals/1978/1701094/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0009",
+    "title": "CRU Lounge",
+    "year": 2024,
+    "location": "Highway 69 South area, Tuscaloosa",
+    "status": "lead",
+    "summary": "Reporting documents the death of Rashid Little outside the former establishment. Final legal disposition and exact address have not been checked.",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0010",
+    "title": "Embassy Suites – Howell Holland",
+    "year": 2024,
+    "location": "2410 University Boulevard, Tuscaloosa",
+    "status": "site",
+    "summary": "A fatal shooting outside the hotel was reported July 27. A murder charge was announced; final disposition not checked.",
+    "sources": [
+      "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0011",
+    "title": "December 2024 homicide",
+    "year": 2024,
+    "location": "3000 block of 20th Street, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0012",
+    "title": "December 2024 suspected homicide",
+    "year": 2024,
+    "location": "600 block of 35th Avenue East, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0013",
+    "title": "House party homicide",
+    "year": 2025,
+    "location": "2200 block of Herman Avenue, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0014",
+    "title": "April 2024 homicide",
+    "year": 2024,
+    "location": "2200 block of Reece Boulevard, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0015",
+    "title": "Storage venue homicide",
+    "year": 2025,
+    "location": "3400 block of Greensboro Avenue, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/greensboro-avenue-shooting/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0016",
+    "title": "April 2024 fatal shooting",
+    "year": 2024,
+    "location": "3100 block of 2nd Avenue, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0017",
+    "title": "Brittany Bolden homicide",
+    "year": 2024,
+    "location": "3400 block of Joyce Lewis Lane, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0018",
+    "title": "2025 Reece Boulevard homicide",
+    "year": 2025,
+    "location": "2200 block of Reece Boulevard, Tuscaloosa",
+    "status": "area",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "sources": [
+      "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0019",
+    "title": "Serafin Maldonado",
+    "year": 1999,
+    "location": "12000 block of Bone Camp Road, Northport",
+    "status": "area",
+    "summary": "Sheriff lists this as an unresolved homicide.",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/cold-cases"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0020",
+    "title": "Carrie Bowles",
+    "year": 1996,
+    "location": "Old Mill Trace subdivision, Cottondale",
+    "status": "area",
+    "summary": "Sheriff documents an unresolved homicide; narrative gives 1996 despite inconsistent heading.",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/cold-cases"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0021",
+    "title": "Jennifer Dorch",
+    "year": 1991,
+    "location": "US Highway 43, Northport",
+    "status": "lead",
+    "summary": "Sheriff documents an unresolved homicide. Highway segment not established.",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/cold-cases"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0022",
+    "title": "Romulus unidentified woman",
+    "year": 1982,
+    "location": "Romulus, Black Warrior River",
+    "status": "lead",
+    "summary": "Body recovery area only; homicide scene unknown.",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/cold-cases"
+    ],
+    "locationRole": "recovery",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0023",
+    "title": "Paula Ellis",
+    "year": 1973,
+    "location": "Flatwoods Road, Northport",
+    "status": "lead",
+    "summary": "Recovery area documented; location of homicide unknown.",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/cold-cases",
+      "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
+    ],
+    "locationRole": "recovery",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0024",
+    "title": "Chanda Fehler",
+    "year": 1987,
+    "location": "Peterson, Black Warrior River",
+    "status": "lead",
+    "summary": "Recovery area reported near former marina; homicide scene unknown.",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher"
+    ],
+    "locationRole": "recovery",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0025",
+    "title": "Acie and Carolyn Worthy",
+    "year": 1989,
+    "location": "Alabama Highway 216, McCalla",
+    "status": "lead",
+    "summary": "Sheriff documents an unresolved homicide; precise property not verified.",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/cold-cases"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0026",
+    "title": "Dennis Cross",
+    "year": 1933,
+    "location": "Historic Tuscaloosa Country Club vicinity",
+    "status": "lead",
+    "summary": "Archival newspaper describes body recovery near the club, not a verified homicide scene.",
+    "sources": [
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134"
+    ],
+    "locationRole": "recovery",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0027",
+    "title": "2026 suspected homicide",
+    "year": 2026,
+    "location": "5500 block of 20th Avenue East, Tuscaloosa",
+    "status": "area",
+    "summary": "Initial reporting describes a homicide investigation; disposition not checked.",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0028",
+    "title": "Austin’s Food Store — Patricia Reynolds",
+    "year": 1984,
+    "location": "Hargrove Road, Tuscaloosa",
+    "status": "lead",
+    "summary": "Court findings document a homicide at the former convenience store on December 30, 1984. Historic street number and site coordinates remain unverified.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1991/640-so-2d-982-0.html",
+      "https://law.justia.com/cases/federal/appellate-courts/ca11/13-13906/13-13906-2015-12-16.html"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0029",
+    "title": "Warehouse Groceries robbery",
+    "year": 1977,
+    "location": "Tuscaloosa",
+    "status": "lead",
+    "summary": "Court opinion documents a robbery and assault with intent to murder on February 16, 1977. Not classified as a confirmed homicide; historic address pending.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  },
+  {
+    "id": "bs-0030",
+    "title": "Jackson v. State homicide",
+    "year": 1988,
+    "location": "Tuscaloosa",
+    "status": "lead",
+    "summary": "A 1990 appellate opinion records a murder conviction from 1988 involving a drainage ditch. Exact incident date and location pending.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
+    ],
+    "locationRole": "unconfirmed_or_incident",
+    "coordinates": null
+  }
+]

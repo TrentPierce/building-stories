@@ -1037,20 +1037,20 @@
   {
     "id": "bs-0030",
     "title": "Jackson v. State homicide",
-    "year": 1988,
-    "location": "Tuscaloosa",
+    "year": 1986,
+    "location": "Near the end of 18th Street, Tuscaloosa; segment unverified",
     "status": "lead",
-    "summary": "A 1990 appellate opinion records a murder conviction from 1988 involving a drainage ditch. Exact incident date and location pending.",
+    "summary": "The appellate opinion places recovery in August 1986 near the end of 18th Street, by a drainage channel near a gas company. The jury verdict was in 1988. The exact recovery site and date of death remain unverified.",
     "sources": [
       "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
     ],
-    "locationRole": "unconfirmed_or_incident",
+    "locationRole": "recovery",
     "coordinates": null,
     "locations": [
       {
-        "label": "Jackson v. State homicide",
-        "role": "Reported location",
-        "location": "Tuscaloosa",
+        "label": "18th Street recovery area",
+        "role": "Recovery site",
+        "location": "Near the end of 18th Street, Tuscaloosa; segment unverified",
         "status": "lead",
         "coordinates": null,
         "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
@@ -1060,7 +1060,7 @@
         ],
         "referenceLabel": "Tuscaloosa",
         "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referencePrecision": "City reference only · 18th Street reported; exact segment unverified"
       }
     ],
     "defendants": []
@@ -1101,32 +1101,40 @@
   },
   {
     "id": "bs-0032",
-    "title": "Austin railway station — Deputy Sheriff Autrie",
+    "title": "Austin railway station — Deputy Sheriff Autrie (Awtrey)",
     "year": 1888,
-    "location": "Former Austin station near Hull's, Tuscaloosa County",
-    "status": "lead",
-    "summary": "The Tuskaloosa Gazette of February 2, 1888 reported that a deputy sheriff was killed at the former Austin station. Historic station coordinates and final case disposition remain unverified.",
+    "location": "Former Austin / later Phifer station vicinity, northeast of Hull",
+    "status": "area",
+    "summary": "The 1888 Tuskaloosa Gazette put the incident at Austin station about two miles toward Tuscaloosa from Hull. The University of Alabama historical atlas identifies Phifer as the later name of the Austin post office. A USGS railroad survey places the later Phifer crossing almost exactly two rail miles northeast of Hull. The pin marks that surveyed vicinity, not an established 1888 site. A follow-up report spells the deputy’s name Awtrey; the final court outcome is unverified.",
     "sources": [
-      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581"
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581",
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1563",
+      "https://alabamamaps.ua.edu/historicalplaces/text/TuscaloosaText.pdf#page=5",
+      "https://pubs.usgs.gov/bul/0551/report.pdf#page=27"
     ],
     "locationRole": "incident",
-    "coordinates": null,
+    "coordinates": [
+      33.077,
+      -87.582
+    ],
     "publicationDate": "1888-02-02",
     "locations": [
       {
-        "label": "Austin railway station — Deputy Sheriff Autrie",
-        "role": "Reported location",
-        "location": "Former Austin station near Hull's, Tuscaloosa County",
-        "status": "lead",
-        "coordinates": null,
-        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581",
-        "referenceCoordinates": [
-          33.2301,
-          -87.5466
+        "label": "Later surveyed Phifer crossing",
+        "role": "Associated site",
+        "location": "Former Austin / later Phifer station vicinity, northeast of Hull",
+        "coordinates": [
+          33.077,
+          -87.582
         ],
-        "referenceLabel": "Tuscaloosa County",
-        "referenceSource": "https://findmyzipcode.org/county/tuscaloosa-county/",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "status": "area",
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581",
+        "coordinateSource": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
+        "propertySources": [
+          "https://alabamamaps.ua.edu/historicalplaces/text/TuscaloosaText.pdf#page=5",
+          "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1563"
+        ],
+        "coordinatePrecision": "Historic station vicinity · later surveyed crossing, not the exact 1888 site"
       }
     ],
     "defendants": []
@@ -1508,5 +1516,44 @@
       -87.483338
     ],
     "status": "area"
+  },
+  {
+    "id": "bs-0043",
+    "title": "James A. Mansfield — restaurant near the railroad depot",
+    "year": 1912,
+    "location": "Alabama Great Southern Depot vicinity, Tuscaloosa",
+    "status": "area",
+    "summary": "A local reconstruction from historical records places Tuscaloosa police officer James A. Mansfield’s death at Tom Anderson’s restaurant near the Alabama Great Southern Depot. The current Amtrak depot is the map landmark, not the restaurant. Its exact footprint has not been verified. Tossie King was acquitted.",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/killer-tossie-king-tuscaloosas-most-prolific-murderer",
+      "https://www.odmp.org/officer/8530-officer-james-a-mansfield",
+      "https://tavm.omeka.net/items/show/2452",
+      "https://www.amtrak.com/stations/tcl"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.193428,
+      -87.560131
+    ],
+    "locations": [
+      {
+        "label": "Alabama Great Southern Depot landmark",
+        "role": "Associated site",
+        "location": "Depot near 2105 Greensboro Avenue, Tuscaloosa",
+        "status": "area",
+        "coordinates": [
+          33.193428,
+          -87.560131
+        ],
+        "source": "https://patch.com/alabama/tuscaloosa/killer-tossie-king-tuscaloosas-most-prolific-murderer",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2105+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Depot vicinity · exact restaurant footprint unverified",
+        "propertySources": [
+          "https://tavm.omeka.net/items/show/2452",
+          "https://www.amtrak.com/stations/tcl"
+        ]
+      }
+    ],
+    "defendants": []
   }
 ]

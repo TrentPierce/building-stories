@@ -52,7 +52,10 @@
       "https://www.wbrc.com/2022/12/23/arrest-made-26-year-old-cold-case/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.175436,
+      -87.546798
+    ],
     "defendants": [
       {
         "name": "Thomas Terry Johnson Jr.",
@@ -66,7 +69,10 @@
         "role": "Reported location",
         "location": "613 James I Harrison Jr Parkway, Tuscaloosa",
         "status": "site",
-        "coordinates": null,
+        "coordinates": [
+          33.175436,
+          -87.546798
+        ],
         "source": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder",
         "historicAddress": "613 37th Street",
         "presentUse": "Dave's Crimson Bar, documented December 2, 2026.",
@@ -75,7 +81,9 @@
           "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder",
           "https://www.bbb.org/us/al/tuscaloosa/profile/bar/daves-crimson-bar-0463-1000016269",
           "https://tuscaloosathread.com/fire-contained-daves-crimson-bar-tuscaloosa/"
-        ]
+        ],
+        "coordinatePrecision": "Commercial business map listing; not exact incident point",
+        "coordinateSource": "https://restaurantguru.com/Crimson-Bar-Tuscaloosa"
       }
     ]
   },
@@ -604,7 +612,7 @@
       {
         "label": "Martha Parham Hall",
         "role": "Known location",
-        "location": "Martha Parham Hall, University of Alabama, Tuscaloosa",
+        "location": "922 6th Avenue, University of Alabama, Tuscaloosa",
         "status": "site",
         "coordinates": null,
         "source": "https://www.tcsoal.org/solve-crime/cold-cases",
@@ -619,12 +627,17 @@
         "role": "Reported destination",
         "location": "Woods Quad, University of Alabama, Tuscaloosa",
         "status": "site",
-        "coordinates": null,
+        "coordinates": [
+          33.21289,
+          -87.5459
+        ],
         "source": "https://www.tcsoal.org/solve-crime/cold-cases",
         "presentUse": "University campus quadrangle",
         "propertySources": [
           "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
-        ]
+        ],
+        "coordinatePrecision": "Public campus quadrangle centroid; reported destination only",
+        "coordinateSource": "https://mapcarta.com/W235033049"
       },
       {
         "label": "Recovery area",
@@ -891,5 +904,30 @@
         "custodyLookup": "https://www.doc.alabama.gov/inmate/inmate-search/"
       }
     ]
+  },
+  {
+    "id": "bs-0034",
+    "title": "A&P grocery store — Ferrell Cork",
+    "year": 1973,
+    "date": "1973-06-07",
+    "location": "Former A&P store, Tuscaloosa",
+    "status": "lead",
+    "summary": "Assistant manager Ferrell Cork was killed during a robbery at an A&P grocery store. The appellate opinion records a first-degree murder conviction and life sentence. The historical store address remains unverified.",
+    "sources": [
+      "https://openjurist.org/56/alaapp/394/rayford-v-state"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Former A&P grocery store",
+        "role": "Reported location",
+        "location": "Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://openjurist.org/56/alaapp/394/rayford-v-state"
+      }
+    ],
+    "defendants": []
   }
 ]

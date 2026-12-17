@@ -392,5 +392,33 @@
     ],
     "locationRole": "unconfirmed_or_incident",
     "coordinates": null
+  },
+  {
+    "id": "bs-0031",
+    "title": "H. P. Walker & Co. — Lewis Brown",
+    "year": 1894,
+    "location": "Former H. P. Walker & Co. store, Tuscaloosa",
+    "status": "lead",
+    "summary": "The Tuscaloosa Weekly Times of December 5, 1894 reported that Lewis Brown, a hospital employee, was killed on the street outside the store. The reported shooter claimed self-defense; final disposition and historic street number are not established.",
+    "sources": [
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "publicationDate": "1894-12-05"
+  },
+  {
+    "id": "bs-0032",
+    "title": "Austin railway station — Deputy Sheriff Autrie",
+    "year": 1888,
+    "location": "Former Austin station near Hull's, Tuscaloosa County",
+    "status": "lead",
+    "summary": "The Tuskaloosa Gazette of February 2, 1888 reported that a deputy sheriff was killed at the former Austin station. Historic station coordinates and final case disposition remain unverified.",
+    "sources": [
+      "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "publicationDate": "1888-02-02"
   }
 ]

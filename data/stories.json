@@ -11,15 +11,31 @@
       "https://tavm.omeka.net/items/show/1983"
     ],
     "locationRole": "associated",
-    "coordinates": null,
+    "coordinates": [
+      33.207166666666666,
+      -87.57348333333333
+    ],
     "locations": [
       {
         "label": "Old County Jail",
         "role": "Associated site",
         "location": "2803 6th Street, Tuscaloosa",
         "status": "site",
-        "coordinates": null,
-        "source": "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/"
+        "coordinates": [
+          33.207166666666666,
+          -87.57348333333333
+        ],
+        "source": "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/",
+        "coordinatePrecision": "Historical marker adjacent to jail; not death site",
+        "coordinateSource": "https://www.hmdb.org/m.asp?m=144735",
+        "propertyHistory": "County jail 1856–1890; later boarding house and residence. Historical marker installed in 2017.",
+        "presentUse": "Surviving historic building and civil rights trail site; current interior use unverified.",
+        "propertySources": [
+          "https://tavm.omeka.net/items/show/1983",
+          "https://npgallery.nps.gov/AssetDetail/NRIS/79000404",
+          "https://civilrightstuscaloosa.org/trail/stop-2/",
+          "https://eji.org/news/eji-dedicates-marker-for-lynching-victims-in-tuscaloosa-alabama/"
+        ]
       }
     ],
     "defendants": []
@@ -28,7 +44,7 @@
     "id": "bs-0002",
     "title": "Classics Lounge",
     "year": 1996,
-    "location": "613 37th Street, Tuscaloosa",
+    "location": "613 James I Harrison Jr Parkway, Tuscaloosa",
     "status": "site",
     "summary": "Joseph Todd Jowers was killed outside the former lounge. An indictment was reported in 2022; the final disposition has not been checked.",
     "sources": [
@@ -48,10 +64,18 @@
       {
         "label": "Classics Lounge",
         "role": "Reported location",
-        "location": "613 37th Street, Tuscaloosa",
+        "location": "613 James I Harrison Jr Parkway, Tuscaloosa",
         "status": "site",
         "coordinates": null,
-        "source": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder"
+        "source": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder",
+        "historicAddress": "613 37th Street",
+        "presentUse": "Dave's Crimson Bar, documented December 2, 2026.",
+        "propertyHistory": "Classics Lounge in 1996; Crimson Bar documented in 2021; Dave's Crimson Bar documented in 2026.",
+        "propertySources": [
+          "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder",
+          "https://www.bbb.org/us/al/tuscaloosa/profile/bar/daves-crimson-bar-0463-1000016269",
+          "https://tuscaloosathread.com/fire-contained-daves-crimson-bar-tuscaloosa/"
+        ]
       }
     ]
   },
@@ -203,8 +227,8 @@
     "id": "bs-0009",
     "title": "CRU Lounge",
     "year": 2024,
-    "location": "Highway 69 South area, Tuscaloosa",
-    "status": "lead",
+    "location": "6571 Highway 69 South, Tuscaloosa",
+    "status": "site",
     "summary": "Rashid Little was killed outside CRU Lounge in 2024. Aaron Dewayne Hill was convicted of murder and sentenced to 33 years in 2026.",
     "sources": [
       "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
@@ -223,10 +247,18 @@
       {
         "label": "CRU Lounge",
         "role": "Reported location",
-        "location": "Highway 69 South area, Tuscaloosa",
-        "status": "lead",
+        "location": "6571 Highway 69 South, Tuscaloosa",
+        "status": "site",
         "coordinates": null,
-        "source": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
+        "source": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
+        "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024.",
+        "presentUse": "Patriot Park commercial property; successor tenant unverified.",
+        "propertySources": [
+          "https://tuscaloosathread.com/lucys-returns-on-69-south/",
+          "https://tuscaloosathread.com/new-hookah-lounge-restaurant-and-bar-coming-soon-to-south-tuscaloosa/",
+          "https://tuscaloosathread.com/1-fatally-shot-at-tuscaloosa-cru-lounge/",
+          "https://tuscaloosathread.com/tuscaloosa-revokes-cru-lounge-business-license-after-murder/"
+        ]
       }
     ]
   },
@@ -241,15 +273,28 @@
       "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.21011,
+      -87.56917
+    ],
     "locations": [
       {
         "label": "Embassy Suites – Howell Holland",
         "role": "Reported location",
         "location": "2410 University Boulevard, Tuscaloosa",
         "status": "site",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/"
+        "coordinates": [
+          33.21011,
+          -87.56917
+        ],
+        "source": "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/",
+        "coordinatePrecision": "Mapped hotel building centroid, not precise incident point",
+        "coordinateSource": "https://mapcarta.com/W338386950",
+        "presentUse": "Embassy Suites by Hilton Tuscaloosa Alabama Downtown",
+        "propertySources": [
+          "https://www.hilton.com/en/hotels/tclrtes-embassy-suites-tuscaloosa-alabama-downtown/",
+          "https://mapcarta.com/W338386950"
+        ]
       }
     ],
     "defendants": []
@@ -559,10 +604,15 @@
       {
         "label": "Martha Parham Hall",
         "role": "Known location",
-        "location": "University of Alabama campus, Tuscaloosa",
+        "location": "Martha Parham Hall, University of Alabama, Tuscaloosa",
         "status": "site",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "presentUse": "University building still listed; exact historic wing not established.",
+        "propertySources": [
+          "https://calendar.ua.edu/martha_parham_hall",
+          "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
+        ]
       },
       {
         "label": "Woods Quad",
@@ -570,15 +620,19 @@
         "location": "Woods Quad, University of Alabama, Tuscaloosa",
         "status": "site",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "presentUse": "University campus quadrangle",
+        "propertySources": [
+          "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
+        ]
       },
       {
         "label": "Recovery area",
         "role": "Recovery site",
-        "location": "Flatwoods Road area, Northport",
-        "status": "area",
+        "location": "Flatwoods Road vicinity, Northport — recovery location requires further verification",
+        "status": "lead",
         "coordinates": null,
-        "source": "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
       }
     ],
     "caseStatus": "Unsolved; sheriff reports no arrest.",

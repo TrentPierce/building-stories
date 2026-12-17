@@ -11,7 +11,18 @@
       "https://tavm.omeka.net/items/show/1983"
     ],
     "locationRole": "associated",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Old County Jail",
+        "role": "Associated site",
+        "location": "2803 6th Street, Tuscaloosa",
+        "status": "site",
+        "coordinates": null,
+        "source": "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0002",
@@ -25,7 +36,24 @@
       "https://www.wbrc.com/2022/12/23/arrest-made-26-year-old-cold-case/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "defendants": [
+      {
+        "name": "Thomas Terry Johnson Jr.",
+        "status": "Indicted for murder in December 2022; final disposition not verified",
+        "source": "https://www.wbrc.com/2022/12/23/arrest-made-26-year-old-cold-case/"
+      }
+    ],
+    "locations": [
+      {
+        "label": "Classics Lounge",
+        "role": "Reported location",
+        "location": "613 37th Street, Tuscaloosa",
+        "status": "site",
+        "coordinates": null,
+        "source": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder"
+      }
+    ]
   },
   {
     "id": "bs-0003",
@@ -38,7 +66,18 @@
       "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Hargrove Road area",
+        "role": "Reported location",
+        "location": "Hargrove Road and 10th Avenue, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0004",
@@ -51,7 +90,18 @@
       "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Twilight Club",
+        "role": "Reported location",
+        "location": "Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0005",
@@ -64,7 +114,18 @@
       "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Birmingham–Tuscaloosa Highway café",
+        "role": "Reported location",
+        "location": "Tuscaloosa County",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0006",
@@ -77,7 +138,18 @@
       "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "The Stand",
+        "role": "Reported location",
+        "location": "Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0007",
@@ -90,7 +162,18 @@
       "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Elk’s Rest Club",
+        "role": "Reported location",
+        "location": "Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0008",
@@ -103,7 +186,18 @@
       "https://hallapproved.com/al/cases/appeals/1978/1701094/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Wilkinson Trading Post",
+        "role": "Reported location",
+        "location": "Bucksville, Tuscaloosa County",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://hallapproved.com/al/cases/appeals/1978/1701094/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0009",
@@ -111,12 +205,30 @@
     "year": 2024,
     "location": "Highway 69 South area, Tuscaloosa",
     "status": "lead",
-    "summary": "Reporting documents the death of Rashid Little outside the former establishment. Final legal disposition and exact address have not been checked.",
+    "summary": "Rashid Little was killed outside CRU Lounge in 2024. Aaron Dewayne Hill was convicted of murder and sentenced to 33 years in 2026.",
     "sources": [
       "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "defendants": [
+      {
+        "name": "Aaron Dewayne Hill",
+        "status": "Convicted of murder in March 2026; sentenced to 33 years",
+        "source": "https://patch.com/alabama/tuscaloosa/former-security-guard-convicted-murder-cru-lounge-shooting-gets-33-years-prison",
+        "custodyLookup": "https://www.doc.alabama.gov/inmate/inmate-search/"
+      }
+    ],
+    "locations": [
+      {
+        "label": "CRU Lounge",
+        "role": "Reported location",
+        "location": "Highway 69 South area, Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
+      }
+    ]
   },
   {
     "id": "bs-0010",
@@ -129,7 +241,18 @@
       "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Embassy Suites – Howell Holland",
+        "role": "Reported location",
+        "location": "2410 University Boulevard, Tuscaloosa",
+        "status": "site",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0011",
@@ -142,7 +265,18 @@
       "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "December 2024 homicide",
+        "role": "Reported location",
+        "location": "3000 block of 20th Street, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0012",
@@ -155,7 +289,18 @@
       "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "December 2024 suspected homicide",
+        "role": "Reported location",
+        "location": "600 block of 35th Avenue East, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0013",
@@ -168,7 +313,18 @@
       "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "House party homicide",
+        "role": "Reported location",
+        "location": "2200 block of Herman Avenue, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0014",
@@ -181,7 +337,18 @@
       "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "April 2024 homicide",
+        "role": "Reported location",
+        "location": "2200 block of Reece Boulevard, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0015",
@@ -194,7 +361,18 @@
       "https://tuscaloosathread.com/greensboro-avenue-shooting/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Storage venue homicide",
+        "role": "Reported location",
+        "location": "3400 block of Greensboro Avenue, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/greensboro-avenue-shooting/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0016",
@@ -207,7 +385,18 @@
       "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "April 2024 fatal shooting",
+        "role": "Reported location",
+        "location": "3100 block of 2nd Avenue, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0017",
@@ -220,7 +409,18 @@
       "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Brittany Bolden homicide",
+        "role": "Reported location",
+        "location": "3400 block of Joyce Lewis Lane, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0018",
@@ -233,7 +433,18 @@
       "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "2025 Reece Boulevard homicide",
+        "role": "Reported location",
+        "location": "2200 block of Reece Boulevard, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0019",
@@ -246,7 +457,18 @@
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Serafin Maldonado",
+        "role": "Reported location",
+        "location": "12000 block of Bone Camp Road, Northport",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0020",
@@ -259,7 +481,18 @@
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Carrie Bowles",
+        "role": "Reported location",
+        "location": "Old Mill Trace subdivision, Cottondale",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0021",
@@ -272,7 +505,18 @@
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Jennifer Dorch",
+        "role": "Reported location",
+        "location": "US Highway 43, Northport",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0022",
@@ -285,7 +529,18 @@
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
     "locationRole": "recovery",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Romulus unidentified woman",
+        "role": "Recovery site",
+        "location": "Romulus, Black Warrior River",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0023",
@@ -299,7 +554,35 @@
       "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
     ],
     "locationRole": "recovery",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Martha Parham Hall",
+        "role": "Known location",
+        "location": "University of Alabama campus, Tuscaloosa",
+        "status": "site",
+        "coordinates": null,
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+      },
+      {
+        "label": "Woods Quad",
+        "role": "Reported destination",
+        "location": "Woods Quad, University of Alabama, Tuscaloosa",
+        "status": "site",
+        "coordinates": null,
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+      },
+      {
+        "label": "Recovery area",
+        "role": "Recovery site",
+        "location": "Flatwoods Road area, Northport",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
+      }
+    ],
+    "caseStatus": "Unsolved; sheriff reports no arrest.",
+    "defendants": []
   },
   {
     "id": "bs-0024",
@@ -312,7 +595,18 @@
       "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher"
     ],
     "locationRole": "recovery",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Chanda Fehler",
+        "role": "Recovery site",
+        "location": "Peterson, Black Warrior River",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0025",
@@ -325,7 +619,18 @@
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Acie and Carolyn Worthy",
+        "role": "Reported location",
+        "location": "Alabama Highway 216, McCalla",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0026",
@@ -338,7 +643,18 @@
       "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134"
     ],
     "locationRole": "recovery",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Dennis Cross",
+        "role": "Recovery site",
+        "location": "Historic Tuscaloosa Country Club vicinity",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0027",
@@ -351,7 +667,18 @@
       "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "2026 suspected homicide",
+        "role": "Reported location",
+        "location": "5500 block of 20th Avenue East, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0028",
@@ -365,7 +692,18 @@
       "https://law.justia.com/cases/federal/appellate-courts/ca11/13-13906/13-13906-2015-12-16.html"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Austin’s Food Store — Patricia Reynolds",
+        "role": "Reported location",
+        "location": "Hargrove Road, Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1991/640-so-2d-982-0.html"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0029",
@@ -378,7 +716,18 @@
       "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Warehouse Groceries robbery",
+        "role": "Reported location",
+        "location": "Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0030",
@@ -391,7 +740,18 @@
       "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Jackson v. State homicide",
+        "role": "Reported location",
+        "location": "Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0031",
@@ -405,7 +765,18 @@
     ],
     "locationRole": "incident",
     "coordinates": null,
-    "publicationDate": "1894-12-05"
+    "publicationDate": "1894-12-05",
+    "locations": [
+      {
+        "label": "H. P. Walker & Co. — Lewis Brown",
+        "role": "Reported location",
+        "location": "Former H. P. Walker & Co. store, Tuscaloosa",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403"
+      }
+    ],
+    "defendants": []
   },
   {
     "id": "bs-0032",
@@ -419,6 +790,17 @@
     ],
     "locationRole": "incident",
     "coordinates": null,
-    "publicationDate": "1888-02-02"
+    "publicationDate": "1888-02-02",
+    "locations": [
+      {
+        "label": "Austin railway station — Deputy Sheriff Autrie",
+        "role": "Reported location",
+        "location": "Former Austin station near Hull's, Tuscaloosa County",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581"
+      }
+    ],
+    "defendants": []
   }
 ]

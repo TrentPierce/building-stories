@@ -302,12 +302,13 @@
         "coordinates": null,
         "source": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
         "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024.",
-        "presentUse": "Patriot Park commercial property; successor tenant unverified.",
+        "presentUse": "Patriot Park commercial center; property manager lists the center at 6521–6571 Highway 69 South. Specific successor tenant unverified.",
         "propertySources": [
           "https://tuscaloosathread.com/lucys-returns-on-69-south/",
           "https://tuscaloosathread.com/new-hookah-lounge-restaurant-and-bar-coming-soon-to-south-tuscaloosa/",
           "https://tuscaloosathread.com/1-fatally-shot-at-tuscaloosa-cru-lounge/",
-          "https://tuscaloosathread.com/tuscaloosa-revokes-cru-lounge-business-license-after-murder/"
+          "https://tuscaloosathread.com/tuscaloosa-revokes-cru-lounge-business-license-after-murder/",
+          "https://www.pritchettmoorerentals.com/single-family"
         ],
         "referenceCoordinates": [
           33.234518,
@@ -455,9 +456,10 @@
     "year": 2024,
     "location": "2200 block of Reece Boulevard, Tuscaloosa",
     "status": "area",
-    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked. Police clarified that the incident occurred across from Hay Court, not at McKenzie Court.",
     "sources": [
-      "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/"
+      "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
+      "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-scene-shooting-mckenzie-court"
     ],
     "locationRole": "unconfirmed_or_incident",
     "coordinates": null,
@@ -470,12 +472,12 @@
         "coordinates": null,
         "source": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
         "referenceCoordinates": [
-          33.234518,
-          -87.527011
+          33.195675,
+          -87.593619
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referenceLabel": "Hay Court neighborhood",
+        "referenceSource": "https://topoquest.com/place/alabama/airport/tuscaloosa-regional-airport/129460",
+        "referencePrecision": "Neighborhood reference near reported Reece Boulevard block; not verified block midpoint"
       }
     ],
     "defendants": []
@@ -486,9 +488,10 @@
     "year": 2025,
     "location": "3400 block of Greensboro Avenue, Tuscaloosa",
     "status": "area",
-    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
+    "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked. Reporting identifies a storage-unit event venue and a separate April 2025 homicide there.",
     "sources": [
-      "https://tuscaloosathread.com/greensboro-avenue-shooting/"
+      "https://tuscaloosathread.com/greensboro-avenue-shooting/",
+      "https://www.wbrc.com/2025/10/05/man-charged-with-murder-after-admitting-shooting-his-victim/"
     ],
     "locationRole": "unconfirmed_or_incident",
     "coordinates": null,
@@ -745,14 +748,15 @@
       {
         "label": "Martha Parham Hall",
         "role": "Known location",
-        "location": "922 6th Avenue, University of Alabama, Tuscaloosa",
+        "location": "922 6th Avenue, Tuscaloosa (University of Alabama)",
         "status": "site",
         "coordinates": null,
         "source": "https://www.tcsoal.org/solve-crime/cold-cases",
         "presentUse": "University building still listed; exact historic wing not established.",
         "propertySources": [
           "https://calendar.ua.edu/martha_parham_hall",
-          "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
+          "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit",
+          "https://calendar.ua.edu/martha_parham_hall"
         ],
         "referenceCoordinates": [
           33.234518,
@@ -1188,5 +1192,36 @@
         "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
       }
     ]
+  },
+  {
+    "id": "bs-0036",
+    "title": "Autumn Mack — storage venue",
+    "year": 2025,
+    "date": "2025-04-19",
+    "location": "3400 block of Greensboro Avenue, Tuscaloosa",
+    "status": "area",
+    "summary": "Autumn Mack was killed at a storage-unit business. Reporting documents a murder charge against a man surnamed Knight; final disposition not verified. A separate October homicide was reported at the same venue.",
+    "sources": [
+      "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/",
+      "https://patch.com/alabama/tuscaloosa/man-charged-after-woman-killed-shooting-greensboro-avenue"
+    ],
+    "locations": [
+      {
+        "label": "Storage venue",
+        "role": "Reported location",
+        "location": "3400 block of Greensboro Avenue, Tuscaloosa",
+        "status": "area",
+        "coordinates": null,
+        "source": "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/",
+        "referenceCoordinates": [
+          33.234518,
+          -87.527011
+        ],
+        "referenceLabel": "Tuscaloosa",
+        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
+        "referencePrecision": "Locality reference only; street/block or incident point not established"
+      }
+    ],
+    "defendants": []
   }
 ]

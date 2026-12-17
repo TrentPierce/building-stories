@@ -89,31 +89,36 @@
   },
   {
     "id": "bs-0003",
-    "title": "Hargrove Road area",
+    "title": "James Harry Johnson — Hargrove Road area",
     "year": 2011,
     "location": "Hargrove Road and 10th Avenue, Tuscaloosa",
     "status": "area",
-    "summary": "Reporting identified this intersection in connection with the death of James Harry Johnson. It is not necessarily the precise location of death.",
+    "summary": "James Harry Johnson died near Sterling Crimson Apartments. Prosecutors identified the nearby Hargrove Road and 10th Avenue intersection in connection with the case. Ricky Crooks was convicted of manslaughter and sentenced to 30 years, according to WBRC. The pin is for the intersection area, not where Johnson was struck.",
     "sources": [
-      "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/"
+      "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/",
+      "https://www.wbrc.com/story/26794287/man-sentenced-to-30-years-for-manslaughter-in-ua-grad-students-death/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1934,
+      -87.5514
+    ],
     "locations": [
       {
-        "label": "Hargrove Road area",
-        "role": "Reported location",
+        "label": "Hargrove Road and 10th Avenue",
+        "role": "Associated site",
         "location": "Hargrove Road and 10th Avenue, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1934,
+          -87.5514
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://www.wbrc.com/story/26794287/man-sentenced-to-30-years-for-manslaughter-in-ua-grad-students-death/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27HARGROVE%25%27+AND+add_number%3D1000+AND+st_posdir+IS+NULL&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Intersection vicinity · public corner, not the point where Johnson was struck",
+        "propertySources": [
+          "https://www.alabcboard.gov/node/47651321"
+        ]
       }
     ],
     "defendants": []
@@ -284,7 +289,10 @@
       "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.14844,
+      -87.54445
+    ],
     "defendants": [
       {
         "name": "Aaron Dewayne Hill",
@@ -299,9 +307,12 @@
         "role": "Reported location",
         "location": "6571 Highway 69 South, Tuscaloosa",
         "status": "site",
-        "coordinates": null,
-        "source": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
-        "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024. County business property records also list Hot Wok Express at this street number; suite correspondence unverified. Former Lucy's listing specifies Suite A. Nearby business directory coordinates conflict, so no property coordinate is assigned from those listings.",
+        "coordinates": [
+          33.14844,
+          -87.54445
+        ],
+        "source": "https://tuscaloosathread.com/1-fatally-shot-at-tuscaloosa-cru-lounge/",
+        "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024. County business property records also list Hot Wok Express at this street number; suite correspondence unverified. Former Lucy's listing specifies Suite A. The map uses the county address point rather than a suite.",
         "presentUse": "Patriot Park commercial center; property manager lists the center at 6521–6571 Highway 69 South. Specific successor tenant unverified.",
         "propertySources": [
           "https://tuscaloosathread.com/lucys-returns-on-69-south/",
@@ -312,13 +323,8 @@
           "https://www.tuscco.com/wp-content/uploads/2026/05/2026-Business-Personal-Property-Valuation-Notices-Alphabetical-By-Customer-Name.pdf",
           "https://dinehere.us/AL/Tuscaloosa"
         ],
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
-        ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6571+AND+%28st_name+LIKE+%27%2569%25%27+OR+fullrdname+LIKE+%27%2569%25%27%29&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Commercial street address · suite and exact incident point not pinned"
       }
     ]
   },
@@ -370,22 +376,23 @@
       "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1942,
+      -87.5753
+    ],
     "locations": [
       {
         "label": "December 2024 homicide",
         "role": "Reported location",
         "location": "3000 block of 20th Street, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1942,
+          -87.5753
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2720TH%27+AND+st_postyp%3D%27ST%27+AND+add_number+BETWEEN+3000+AND+3099&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
     "defendants": []
@@ -401,22 +408,23 @@
       "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.2087,
+      -87.4917
+    ],
     "locations": [
       {
         "label": "December 2024 suspected homicide",
         "role": "Reported location",
         "location": "600 block of 35th Avenue East, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.2087,
+          -87.4917
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2735TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+600+AND+699&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
     "defendants": []
@@ -432,22 +440,23 @@
       "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1928,
+      -87.584
+    ],
     "locations": [
       {
         "label": "House party homicide",
         "role": "Reported location",
         "location": "2200 block of Herman Avenue, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1928,
+          -87.584
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27HERMAN%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
     "defendants": []
@@ -464,22 +473,23 @@
       "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-scene-shooting-mckenzie-court"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1919,
+      -87.5936
+    ],
     "locations": [
       {
         "label": "April 2024 homicide",
         "role": "Reported location",
         "location": "2200 block of Reece Boulevard, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
-        "referenceCoordinates": [
-          33.195675,
-          -87.593619
+        "coordinates": [
+          33.1919,
+          -87.5936
         ],
-        "referenceLabel": "Hay Court neighborhood",
-        "referenceSource": "https://topoquest.com/place/alabama/airport/tuscaloosa-regional-airport/129460",
-        "referencePrecision": "Neighborhood reference near reported Reece Boulevard block; not verified block midpoint"
+        "source": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25REECE%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
     "defendants": []
@@ -496,22 +506,26 @@
       "https://www.wbrc.com/2025/10/05/man-charged-with-murder-after-admitting-shooting-his-victim/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1804,
+      -87.551
+    ],
     "locations": [
       {
-        "label": "Storage venue homicide",
+        "label": "Storage facility on Greensboro Avenue",
         "role": "Reported location",
         "location": "3400 block of Greensboro Avenue, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/greensboro-avenue-shooting/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1804,
+          -87.551
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://tuscaloosathread.com/greensboro-avenue-shooting/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25GREENSBORO%25%27+AND+add_number+BETWEEN+3400+AND+3499&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Storage complex vicinity · individual unit not established",
+        "propertySources": [
+          "https://alison.legislature.state.al.us/files/pdf/eopa/audit_reports/25_x_3_25X-003-Lease%20Report.pdf#page=308"
+        ]
       }
     ],
     "defendants": []
@@ -527,22 +541,23 @@
       "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1815,
+      -87.5392
+    ],
     "locations": [
       {
         "label": "April 2024 fatal shooting",
         "role": "Reported location",
         "location": "3100 block of 2nd Avenue, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1815,
+          -87.5392
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%272ND%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir+IS+NULL+AND+add_number+BETWEEN+3100+AND+3199&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
     "defendants": []
@@ -551,29 +566,30 @@
     "id": "bs-0017",
     "title": "Brittany Bolden homicide",
     "year": 2024,
-    "location": "3400 block of Joyce Lewis Lane, Tuscaloosa",
+    "location": "3400 block of Joyce Lewis Avenue, Tuscaloosa",
     "status": "area",
     "summary": "Local reporting identifies this block in connection with a fatal shooting. Final legal classification and disposition not independently checked.",
     "sources": [
       "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1811,
+      -87.5942
+    ],
     "locations": [
       {
         "label": "Brittany Bolden homicide",
         "role": "Reported location",
-        "location": "3400 block of Joyce Lewis Lane, Tuscaloosa",
+        "location": "3400 block of Joyce Lewis Avenue, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1811,
+          -87.5942
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25JOYCE%25%27+AND+add_number+BETWEEN+3400+AND+3499&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address. Reporting uses “Lane”; the county lists “Avenue” for this block."
       }
     ],
     "defendants": []
@@ -589,22 +605,23 @@
       "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1919,
+      -87.5936
+    ],
     "locations": [
       {
         "label": "2025 Reece Boulevard homicide",
         "role": "Reported location",
         "location": "2200 block of Reece Boulevard, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/",
-        "referenceCoordinates": [
-          33.195675,
-          -87.593619
+        "coordinates": [
+          33.1919,
+          -87.5936
         ],
-        "referenceLabel": "Hay Court neighborhood",
-        "referenceSource": "https://topoquest.com/map/usgs-24k/alabama/tuscaloosa/46031",
-        "referencePrecision": "Neighborhood reference for reported Reece Boulevard block; not verified block midpoint"
+        "source": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25REECE%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
     "defendants": []
@@ -646,27 +663,28 @@
     "year": 1996,
     "location": "Old Mill Trace subdivision, Cottondale",
     "status": "area",
-    "summary": "Sheriff documents an unresolved homicide; narrative gives 1996 despite inconsistent heading.",
+    "summary": "The Sheriff's Office places the homicide in Old Mill Trace subdivision off Keenes Mill Road. Its case narrative gives 1996, though the heading says 1999. The pin is for the subdivision, not the home.",
     "sources": [
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.2024,
+      -87.4421
+    ],
     "locations": [
       {
-        "label": "Carrie Bowles",
+        "label": "Old Mill Trace subdivision",
         "role": "Reported location",
         "location": "Old Mill Trace subdivision, Cottondale",
         "status": "area",
-        "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
-        "referenceCoordinates": [
-          33.18956,
-          -87.45167
+        "coordinates": [
+          33.2024,
+          -87.4421
         ],
-        "referenceLabel": "Cottondale",
-        "referenceSource": "https://mapcarta.com/20459916",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25MILL+TRACE%25%27&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Subdivision vicinity · not the individual residence"
       }
     ],
     "defendants": []
@@ -919,22 +937,23 @@
       "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa"
     ],
     "locationRole": "unconfirmed_or_incident",
-    "coordinates": null,
+    "coordinates": [
+      33.1567,
+      -87.512
+    ],
     "locations": [
       {
         "label": "2026 suspected homicide",
         "role": "Reported location",
         "location": "5500 block of 20th Avenue East, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1567,
+          -87.512
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2720TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+5500+AND+5599&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
     "defendants": []
@@ -1100,34 +1119,33 @@
   {
     "id": "bs-0033",
     "title": "Kyzer homicide case",
-    "year": 1976,
-    "date": "1976-10-31",
+    "year": 1979,
     "location": "1200 block of 13th Avenue East, Tuscaloosa",
     "status": "area",
-    "summary": "Emily Diane Kyzer, Eunice Barringer and Richard Pyron were killed on October 31, 1976. Dudley Wayne Kyzer was convicted at a 1981 retrial after his original death sentence was reversed.",
+    "summary": "The appellate opinion identifies the residence on Thirteenth Avenue East. Dudley Wayne Kyzer was convicted on retrial after the first judgment was reversed. The public map shows the residential block.",
     "sources": [
       "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
       "https://law.justia.com/cases/alabama/supreme-court/1981/399-so-2d-330-1.html",
       "https://www.casemine.com/judgement/us/59148dceadd7b0493454968e"
     ],
     "locationRole": "incident",
-    "coordinates": null,
+    "coordinates": [
+      33.2013,
+      -87.5189
+    ],
     "locations": [
       {
         "label": "Residential incident area",
         "role": "Reported location",
         "location": "1200 block of 13th Avenue East, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
-        "coordinatePrecision": "Court opinion establishes street block; independently verified block coordinates pending.",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.2013,
+          -87.5189
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
+        "coordinatePrecision": "Street block · appellate opinion identifies the historical house number; the public pin shows the block",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2713TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+1200+AND+1299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250"
       }
     ],
     "defendants": [
@@ -1137,7 +1155,8 @@
         "source": "https://www.casemine.com/judgement/us/59148dceadd7b0493454968e",
         "custodyLookup": "https://www.doc.alabama.gov/inmate/inmate-search/"
       }
-    ]
+    ],
+    "yearLabel": "1979 appeal"
   },
   {
     "id": "bs-0034",
@@ -1175,27 +1194,36 @@
     "id": "bs-0035",
     "title": "Regina Carol Quarles",
     "year": 1978,
-    "location": "Tuscaloosa",
-    "status": "lead",
-    "summary": "An Alabama appellate opinion documents the first-degree murder conviction and life sentence of Mike Hayes in the death of Regina Carol Quarles. Witnesses identified the Super Market Disco as a location associated with the case. The historical club address remains unverified.",
+    "location": "Branscomb Apartments vicinity; disco address unverified",
+    "status": "area",
+    "summary": "The Alabama appellate court affirmed Mike Hayes’s first-degree murder conviction in the death of Regina Carol Quarles. The opinion describes the recovery area near the Branscomb Apartments access road off Highway 69 South. The Super Market Disco was associated with the case, but its address is still unverified. The recovery area is not established as the homicide site.",
     "sources": [
       "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
     ],
     "locations": [
+      {
+        "label": "Branscomb access-road vicinity",
+        "role": "Recovery site",
+        "location": "61st Street near Alabama Highway 69 South, Tuscaloosa",
+        "status": "area",
+        "coordinates": [
+          33.1532,
+          -87.5445
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2761ST%27+AND+st_postyp%3D%27ST%27+AND+add_number+BETWEEN+500+AND+699&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Recovery vicinity · not the precise recovery point",
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html",
+        "propertySources": [
+          "https://tcba1.wildapricot.org/event-569062"
+        ]
+      },
       {
         "label": "Former Super Market Disco",
         "role": "Known location",
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
-        ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
       }
     ],
     "defendants": [
@@ -1204,6 +1232,10 @@
         "status": "First-degree murder conviction; life sentence recorded in 1980 appellate opinion.",
         "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
       }
+    ],
+    "coordinates": [
+      33.1532,
+      -87.5445
     ]
   },
   {
@@ -1220,21 +1252,26 @@
     ],
     "locations": [
       {
-        "label": "Storage venue",
+        "label": "Storage facility on Greensboro Avenue",
         "role": "Reported location",
         "location": "3400 block of Greensboro Avenue, Tuscaloosa",
         "status": "area",
-        "coordinates": null,
-        "source": "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/",
-        "referenceCoordinates": [
-          33.234518,
-          -87.527011
+        "coordinates": [
+          33.1804,
+          -87.551
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "source": "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25GREENSBORO%25%27+AND+add_number+BETWEEN+3400+AND+3499&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+        "coordinatePrecision": "Storage complex vicinity · individual unit not established",
+        "propertySources": [
+          "https://alison.legislature.state.al.us/files/pdf/eopa/audit_reports/25_x_3_25X-003-Lease%20Report.pdf#page=308"
+        ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "coordinates": [
+      33.1804,
+      -87.551
+    ]
   }
 ]

@@ -4,7 +4,7 @@ A historical property archive for Tuscaloosa County, Alabama.
 
 ## Prototype
 
-Serve the repository over HTTP (GitHub Pages or a local static server); `index.html` fetches `data/stories.json`. The JSON is the canonical collection, with stable IDs, source URLs, location role and nullable coordinates. Leaflet and OpenStreetMap require an internet connection. The initial collection contains 32 stories and research leads; the source links and geographic classifications require ongoing review. Only documented public sites are eligible for on-demand geocoding; approximate areas and unresolved leads are not automatically pinned.
+Serve the repository over HTTP (GitHub Pages or a local static server); `index.html` fetches `data/stories.json`. The JSON is the canonical collection, with stable IDs, source URLs, location role and nullable coordinates. Leaflet and OpenStreetMap require an internet connection. Saved coordinates load at startup; no live geocoding is used. Street-block pins use several county address points to represent the block, not individual residences. Shared locations use one marker with a story count. Locality pins remain optional and are not incident pins. Each newly mapped location links to its incident and coordinate sources.
 
 ## Research priorities
 
@@ -22,4 +22,4 @@ Record incident dates, source URLs, location roles, confidence, and historical a
 
 ## Hosting
 
-GitHub Pages can serve the root of the main branch where supported by the repository's visibility and account plan. Hosting has not been enabled by this commit.
+GitHub Pages serves the root of main at https://trentpierce.github.io/building-stories/.

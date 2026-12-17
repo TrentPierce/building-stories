@@ -996,11 +996,13 @@
     "id": "bs-0029",
     "title": "Warehouse Groceries robbery",
     "year": 1977,
-    "location": "Tuscaloosa",
+    "location": "Skyland Boulevard, Tuscaloosa",
     "status": "lead",
-    "summary": "Court opinion documents a robbery and assault with intent to murder on February 16, 1977. Not classified as a confirmed homicide; historic address pending.",
+    "summary": "Two appellate opinions and the February 19, 1977 Tuscaloosa News document the Warehouse Groceries robbery and place the store on Skyland Boulevard. The block and street number are unverified. This is a robbery record, not a homicide.",
     "sources": [
-      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html"
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html",
+      "https://openjurist.org/364/so2d/717/williams-v-state-1102647",
+      "https://books.google.com/books?id=-YM1AAAAIBAJ&pg=PA2&vq=Warehouse%20Groceries"
     ],
     "locationRole": "unconfirmed_or_incident",
     "coordinates": null,
@@ -1008,17 +1010,17 @@
       {
         "label": "Warehouse Groceries robbery",
         "role": "Reported location",
-        "location": "Tuscaloosa",
+        "location": "Skyland Boulevard, Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html",
+        "source": "https://books.google.com/books?id=-YM1AAAAIBAJ&pg=PA2&vq=Warehouse%20Groceries",
         "referenceCoordinates": [
           33.234518,
           -87.527011
         ],
         "referenceLabel": "Tuscaloosa",
         "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referencePrecision": "City reference only · Skyland Boulevard verified; store block unknown"
       }
     ],
     "defendants": []
@@ -1122,9 +1124,9 @@
     "id": "bs-0033",
     "title": "Kyzer homicide case",
     "year": 1979,
-    "location": "1200 block of 13th Avenue East, Tuscaloosa",
-    "status": "area",
-    "summary": "The appellate opinion identifies the residence on Thirteenth Avenue East. Dudley Wayne Kyzer was convicted on retrial after the first judgment was reversed. The public map shows the residential block.",
+    "location": "1232 13th Avenue East, Tuscaloosa",
+    "status": "verified",
+    "summary": "The Alabama Court of Criminal Appeals identifies 1232 Thirteenth Avenue East as the historical address. The county address-point layer matches that street number. The pin identifies the historical address, not the age or identity of any building or occupant there today.",
     "sources": [
       "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
       "https://law.justia.com/cases/alabama/supreme-court/1981/399-so-2d-330-1.html",
@@ -1132,22 +1134,23 @@
     ],
     "locationRole": "incident",
     "coordinates": [
-      33.2013,
-      -87.5189
+      33.201104,
+      -87.518961
     ],
     "locations": [
       {
-        "label": "Residential incident area",
-        "role": "Reported location",
-        "location": "1200 block of 13th Avenue East, Tuscaloosa",
-        "status": "area",
+        "label": "Court-documented historical address",
+        "role": "Incident site",
+        "location": "1232 13th Avenue East, Tuscaloosa",
+        "status": "verified",
         "coordinates": [
-          33.2013,
-          -87.5189
+          33.201104,
+          -87.518961
         ],
         "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
-        "coordinatePrecision": "Street block · appellate opinion identifies the historical house number; the public pin shows the block",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2713TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+1200+AND+1299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250"
+        "coordinatePrecision": "Exact historical street address · matched to the county address point",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2713TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number%3D1232&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326",
+        "historicAddress": "1232 13th Avenue East, Tuscaloosa"
       }
     ],
     "defendants": [
@@ -1281,5 +1284,102 @@
       33.1804,
       -87.551
     ]
+  },
+  {
+    "id": "bs-0037",
+    "title": "Wagon Wheel Café — Clarence E. Thomas",
+    "year": 1970,
+    "location": "U.S. Highway 82 toward Montgomery, Tuscaloosa County",
+    "status": "lead",
+    "summary": "The appellate opinion names the Wagon Wheel as a café and filling station with living quarters. Contemporary Tuscaloosa News coverage also places Thomas’s business on the Montgomery Highway. Neither source gives a street number or a site that can be matched to a modern parcel.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html",
+      "https://books.google.com/books?id=ZcoyAAAAIBAJ&pg=PA2&vq=Clarence%20Thomas"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Wagon Wheel Café — Clarence E. Thomas",
+        "role": "Incident site",
+        "location": "U.S. Highway 82 toward Montgomery, Tuscaloosa County",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html",
+        "referenceCoordinates": [
+          33.2301,
+          -87.5466
+        ],
+        "referenceLabel": "Tuscaloosa County",
+        "referenceSource": "https://findmyzipcode.org/county/tuscaloosa-county/",
+        "referencePrecision": "County reference only · exact property not established"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0038",
+    "title": "Montgomery Store — Lillian Montgomery",
+    "year": 1977,
+    "location": "U.S. Highway 82 toward Montgomery, Tuscaloosa County",
+    "status": "lead",
+    "summary": "The appellate opinion identifies the Montgomery Store on U.S. 82. Contemporary Tuscaloosa News reporting identifies the residence above the store, but gives a rural mailing address rather than a street number. The location of the former building remains unverified.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html",
+      "https://books.google.com/books?id=CyEfAAAAIBAJ&pg=PA12&vq=Montgomery%20Store",
+      "https://books.google.com/books?id=DCEfAAAAIBAJ&pg=PA34&vq=Lillian%20Montgomery"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Montgomery Store — Lillian Montgomery",
+        "role": "Incident site",
+        "location": "U.S. Highway 82 toward Montgomery, Tuscaloosa County",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html",
+        "referenceCoordinates": [
+          33.2301,
+          -87.5466
+        ],
+        "referenceLabel": "Tuscaloosa County",
+        "referenceSource": "https://findmyzipcode.org/county/tuscaloosa-county/",
+        "referencePrecision": "County reference only · exact property not established"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0039",
+    "title": "Cathy Gilliam — New Lexington",
+    "year": 1990,
+    "location": "New Lexington, Tuscaloosa County",
+    "status": "lead",
+    "summary": "The appellate record places Gilliam’s abduction in New Lexington and records Roy Edward Perkins’s capital-murder conviction. The map point is the USGS location for the community, not a residence or the homicide site.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1999/cr-93-1931-0.html",
+      "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/152656"
+    ],
+    "locationRole": "associated",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Cathy Gilliam — New Lexington",
+        "role": "Associated location",
+        "location": "New Lexington, Tuscaloosa County",
+        "status": "lead",
+        "coordinates": null,
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1999/cr-93-1931-0.html",
+        "referenceCoordinates": [
+          33.5623346,
+          -87.6575106
+        ],
+        "referenceLabel": "New Lexington",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/152656",
+        "referencePrecision": "Community reference only · not the abduction or homicide site"
+      }
+    ],
+    "defendants": []
   }
 ]

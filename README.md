@@ -18,7 +18,7 @@ Serve the repository over HTTP (GitHub Pages or a local static server); `index.h
 - [Tuscaloosa County Sheriff's Office cold cases](https://www.tcsoal.org/solve-crime/cold-cases)
 - [Library of Congress Sanborn maps](https://www.loc.gov/collections/sanborn-maps/)
 
-Record incident dates, source URLs, location roles, confidence, and historical address evidence. Distinguish incident scenes from recovery sites. Avoid identifying current private residents; use block-level locations for occupied private residences. Do not assume current buildings are the original structures. Preserve source discrepancies and check copyright before reproducing archival images.
+Record incident dates, source URLs, location roles, confidence, and historical address evidence. Distinguish incident scenes from recovery sites. Do not identify current private residents or infer anything about them from a historical event. Use block-level locations by default for residences. A historical address explicitly requested for inclusion may be mapped at address level when a public primary record and the county address layer independently confirm it. Do not assume current buildings are the original structures. Preserve source discrepancies and check copyright before reproducing archival images.
 
 ## Hosting
 

@@ -301,7 +301,7 @@
         "status": "site",
         "coordinates": null,
         "source": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
-        "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024. County business property records also list Hot Wok Express at this street number; suite correspondence unverified.",
+        "propertyHistory": "Former Moe's Original BBQ Hillcrest location; Lucy's Old Country Cooking in 2021; CRU Lounge in 2023–2024. CRU license revoked February 2024. County business property records also list Hot Wok Express at this street number; suite correspondence unverified. Former Lucy's listing specifies Suite A. Nearby business directory coordinates conflict, so no property coordinate is assigned from those listings.",
         "presentUse": "Patriot Park commercial center; property manager lists the center at 6521–6571 Highway 69 South. Specific successor tenant unverified.",
         "propertySources": [
           "https://tuscaloosathread.com/lucys-returns-on-69-south/",
@@ -309,7 +309,8 @@
           "https://tuscaloosathread.com/1-fatally-shot-at-tuscaloosa-cru-lounge/",
           "https://tuscaloosathread.com/tuscaloosa-revokes-cru-lounge-business-license-after-murder/",
           "https://www.pritchettmoorerentals.com/single-family",
-          "https://www.tuscco.com/wp-content/uploads/2026/05/2026-Business-Personal-Property-Valuation-Notices-Alphabetical-By-Customer-Name.pdf"
+          "https://www.tuscco.com/wp-content/uploads/2026/05/2026-Business-Personal-Property-Valuation-Notices-Alphabetical-By-Customer-Name.pdf",
+          "https://dinehere.us/AL/Tuscaloosa"
         ],
         "referenceCoordinates": [
           33.234518,
@@ -891,12 +892,18 @@
         "coordinates": null,
         "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134",
         "referenceCoordinates": [
-          33.234518,
-          -87.527011
+          33.20762,
+          -87.58612
         ],
-        "referenceLabel": "Tuscaloosa",
-        "referenceSource": "https://tools.paintmaps.com/map-cropping/US/4-102085553/samples",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referenceLabel": "Historic Tuscaloosa Country Club grounds",
+        "referenceSource": "https://topoquest.com/map/usgs-24k/alabama/tuscaloosa/46031",
+        "referencePrecision": "Mapped historical club locality; recovery point within vicinity unknown",
+        "historicAddress": "3700 6th Street (later club directory)",
+        "propertySources": [
+          "https://www.golfalabama.com/golfcourses/country-club-of-tuscaloosa",
+          "https://stillmannews.wordpress.com/2014/10/03/golf-at-tuscaloosa-country-club-option-for-stillman-community/"
+        ],
+        "propertyHistory": "Golf course listed as opened in 1920; later directories identify the club at 3700 6th Street."
       }
     ],
     "defendants": []

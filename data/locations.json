@@ -1,0 +1,1562 @@
+[
+  {
+    "id": "bs-0001-loc-1",
+    "storyId": "bs-0001",
+    "label": "Old County Jail",
+    "role": "Associated site",
+    "precision": "site",
+    "coordinates": [
+      33.20699614,
+      -87.57350694
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "old-county-jail",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0001-loc-2",
+    "storyId": "bs-0001",
+    "label": "First Presbyterian Church grounds",
+    "role": "Associated historical site",
+    "precision": "address",
+    "coordinates": [
+      33.2053156,
+      -87.5673498
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "first-presbyterian",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0002-loc-1",
+    "storyId": "bs-0002",
+    "label": "Classics Lounge",
+    "role": "Reported location",
+    "precision": "site",
+    "coordinates": [
+      33.175436,
+      -87.546798
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0003-loc-1",
+    "storyId": "bs-0003",
+    "label": "Hargrove Road and 10th Avenue",
+    "role": "Associated site",
+    "precision": "area",
+    "coordinates": [
+      33.1934,
+      -87.5514
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0004-loc-1",
+    "storyId": "bs-0004",
+    "label": "Twilight Club",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0005-loc-1",
+    "storyId": "bs-0005",
+    "label": "Birmingham–Tuscaloosa Highway café",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0006-loc-1",
+    "storyId": "bs-0006",
+    "label": "The Stand",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0007-loc-1",
+    "storyId": "bs-0007",
+    "label": "Elk’s Rest Club",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0008-loc-1",
+    "storyId": "bs-0008",
+    "label": "Wilkinson Trading Post",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.2784478,
+      -87.0855503
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0009-loc-1",
+    "storyId": "bs-0009",
+    "label": "CRU Lounge",
+    "role": "Incident site",
+    "precision": "site",
+    "coordinates": [
+      33.14844,
+      -87.54445
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0010-loc-1",
+    "storyId": "bs-0010",
+    "label": "Embassy Suites – Howell Holland",
+    "role": "Reported location",
+    "precision": "site",
+    "coordinates": [
+      33.21011,
+      -87.56917
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0011-loc-1",
+    "storyId": "bs-0011",
+    "label": "December 2024 homicide",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1942,
+      -87.5753
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0012-loc-1",
+    "storyId": "bs-0012",
+    "label": "December 2024 suspected homicide",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.2087,
+      -87.4917
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0013-loc-1",
+    "storyId": "bs-0013",
+    "label": "House party homicide",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1928,
+      -87.584
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0014-loc-1",
+    "storyId": "bs-0014",
+    "label": "April 2024 homicide",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1919,
+      -87.5936
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0015-loc-1",
+    "storyId": "bs-0015",
+    "label": "Storage complex at 3401 Greensboro Avenue",
+    "role": "Reported location",
+    "precision": "address",
+    "coordinates": [
+      33.18025097,
+      -87.55146749
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0016-loc-1",
+    "storyId": "bs-0016",
+    "label": "April 2024 fatal shooting",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1815,
+      -87.5392
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0017-loc-1",
+    "storyId": "bs-0017",
+    "label": "Brittany Bolden homicide",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1811,
+      -87.5942
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0018-loc-1",
+    "storyId": "bs-0018",
+    "label": "2025 Reece Boulevard homicide",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1919,
+      -87.5936
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0019-loc-1",
+    "storyId": "bs-0019",
+    "label": "Bone Camp Road address-range vicinity",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.347476,
+      -87.620366
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0020-loc-1",
+    "storyId": "bs-0020",
+    "label": "Old Mill Trace subdivision",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.2024,
+      -87.4421
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0021-loc-1",
+    "storyId": "bs-0021",
+    "label": "Jennifer Dorch",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0022-loc-1",
+    "storyId": "bs-0022",
+    "label": "Slaughter Creek and Robinson Bend vicinity",
+    "role": "Recovery site",
+    "precision": "area",
+    "coordinates": [
+      33.159565,
+      -87.703621
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0023-loc-1",
+    "storyId": "bs-0023",
+    "label": "Martha Parham Hall",
+    "role": "Known location",
+    "precision": "site",
+    "coordinates": [
+      33.2065691,
+      -87.5451363
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0023-loc-2",
+    "storyId": "bs-0023",
+    "label": "Woods Quad",
+    "role": "Reported destination",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0023-loc-3",
+    "storyId": "bs-0023",
+    "label": "Recovery area",
+    "role": "Recovery site",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0024-loc-1",
+    "storyId": "bs-0024",
+    "label": "Chanda Fehler",
+    "role": "Recovery site",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.2326174,
+      -87.423614
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0025-loc-1",
+    "storyId": "bs-0025",
+    "label": "Acie and Carolyn Worthy",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.278723,
+      -87.15128
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0026-loc-1",
+    "storyId": "bs-0026",
+    "label": "Former Tuscaloosa Country Club",
+    "role": "Recovery site",
+    "precision": "area",
+    "coordinates": [
+      33.206699,
+      -87.584543
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0027-loc-1",
+    "storyId": "bs-0027",
+    "label": "2026 suspected homicide",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1567,
+      -87.512
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0028-loc-1",
+    "storyId": "bs-0028",
+    "label": "Austin’s Food Store No. 6 — Patricia Reynolds",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.1883,
+      -87.5339
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0029-loc-1",
+    "storyId": "bs-0029",
+    "label": "Warehouse Groceries robbery",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0030-loc-1",
+    "storyId": "bs-0030",
+    "label": "18th Street recovery vicinity",
+    "role": "Recovery site",
+    "precision": "area",
+    "coordinates": [
+      33.19665,
+      -87.5684
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0031-loc-1",
+    "storyId": "bs-0031",
+    "label": "H. P. Walker & Co. — Lewis Brown",
+    "role": "Reported location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0032-loc-1",
+    "storyId": "bs-0032",
+    "label": "Later surveyed Phifer crossing",
+    "role": "Associated site",
+    "precision": "area",
+    "coordinates": [
+      33.077,
+      -87.582
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0033-loc-1",
+    "storyId": "bs-0033",
+    "label": "Court-documented historical address",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.201104,
+      -87.518961
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0034-loc-1",
+    "storyId": "bs-0034",
+    "label": "Alberta A&P — Ferrell Cork",
+    "role": "Reported location",
+    "precision": "area",
+    "coordinates": [
+      33.2066,
+      -87.5024
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0035-loc-1",
+    "storyId": "bs-0035",
+    "label": "Branscomb access-road vicinity",
+    "role": "Recovery site",
+    "precision": "area",
+    "coordinates": [
+      33.1532,
+      -87.5445
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0035-loc-2",
+    "storyId": "bs-0035",
+    "label": "Former Supermarket Disco",
+    "role": "Associated site",
+    "precision": "area",
+    "coordinates": [
+      33.17512,
+      -87.54838
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0036-loc-1",
+    "storyId": "bs-0036",
+    "label": "Storage complex at 3401 Greensboro Avenue",
+    "role": "Reported location",
+    "precision": "address",
+    "coordinates": [
+      33.18025097,
+      -87.55146749
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0037-loc-1",
+    "storyId": "bs-0037",
+    "label": "Wagon Wheel Café — Clarence E. Thomas",
+    "role": "Incident site",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0038-loc-1",
+    "storyId": "bs-0038",
+    "label": "Montgomery Store — Lillian Montgomery",
+    "role": "Incident site",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0039-loc-1",
+    "storyId": "bs-0039",
+    "label": "Cathy Gilliam — New Lexington",
+    "role": "Associated location",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.5623346,
+      -87.6575106
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0040-loc-1",
+    "storyId": "bs-0040",
+    "label": "Dudley Road rail vicinity",
+    "role": "Recovery site",
+    "precision": "area",
+    "coordinates": [
+      33.1607144,
+      -87.2999468
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0041-loc-1",
+    "storyId": "bs-0041",
+    "label": "Former Old Bull Slough Road vicinity",
+    "role": "Recovery site",
+    "precision": "area",
+    "coordinates": [
+      33.3849,
+      -87.5698
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0042-loc-1",
+    "storyId": "bs-0042",
+    "label": "Lake Nicol Dam vicinity",
+    "role": "Recovery site",
+    "precision": "area",
+    "coordinates": [
+      33.290117,
+      -87.483338
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0043-loc-1",
+    "storyId": "bs-0043",
+    "label": "Alabama Great Southern Depot landmark",
+    "role": "Associated site",
+    "precision": "area",
+    "coordinates": [
+      33.193428,
+      -87.560131
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0044-loc-1",
+    "storyId": "bs-0044",
+    "label": "Sanders Ferry Road near Royal Pines",
+    "role": "Recovery area",
+    "precision": "area",
+    "coordinates": [
+      33.1834,
+      -87.624383
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0045-loc-1",
+    "storyId": "bs-0045",
+    "label": "Abernant community",
+    "role": "Last known area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.2903926,
+      -87.198053
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0046-loc-1",
+    "storyId": "bs-0046",
+    "label": "Bridge Avenue riverfront, Northport",
+    "role": "Affected area",
+    "precision": "area",
+    "coordinates": [
+      33.2154,
+      -87.573483
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "bridge-riverfront",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0046-loc-2",
+    "storyId": "bs-0046",
+    "label": "Ralph community",
+    "role": "Affected area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.0420679,
+      -87.7689003
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0046-loc-3",
+    "storyId": "bs-0046",
+    "label": "Fosters community",
+    "role": "Affected area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.0948441,
+      -87.6858428
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0047-loc-1",
+    "storyId": "bs-0047",
+    "label": "Manderson Landing riverfront reference",
+    "role": "Associated site",
+    "precision": "area",
+    "coordinates": [
+      33.22119,
+      -87.54432
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0048-loc-1",
+    "storyId": "bs-0048",
+    "label": "Capitol Park, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "site",
+    "coordinates": [
+      33.207619,
+      -87.574451
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "old-capitol",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0049-loc-1",
+    "storyId": "bs-0049",
+    "label": "First African Baptist Church, 2621 Stillman Boulevard",
+    "role": "Incident site",
+    "precision": "site",
+    "coordinates": [
+      33.20471084,
+      -87.57046613
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "first-african",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0050-loc-1",
+    "storyId": "bs-0050",
+    "label": "Rotunda interpretive plaque at Gorgas Library",
+    "role": "Interpretive marker",
+    "precision": "site",
+    "coordinates": [
+      33.211467,
+      -87.546183
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "rotunda-gorgas",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0051-loc-1",
+    "storyId": "bs-0051",
+    "label": "No. 5 mine surface address, 12972 Lock 17 Road",
+    "role": "Associated site",
+    "precision": "site",
+    "coordinates": [
+      33.280832,
+      -87.304799
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0052-loc-1",
+    "storyId": "bs-0052",
+    "label": "Holt Lake marina near the end of Recreation Area Road",
+    "role": "Affected site",
+    "precision": "site",
+    "coordinates": [
+      33.251398,
+      -87.428562
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0053-loc-1",
+    "storyId": "bs-0053",
+    "label": "Northport riverfront near Bridge Avenue",
+    "role": "Affected area",
+    "precision": "area",
+    "coordinates": [
+      33.2154,
+      -87.573483
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "bridge-riverfront",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0054-loc-1",
+    "storyId": "bs-0054",
+    "label": "Court-record incident address (as reported)",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.19843124,
+      -87.57956413
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0055-loc-1",
+    "storyId": "bs-0055",
+    "label": "Englewood Village shopping-center vicinity",
+    "role": "Affected area",
+    "precision": "area",
+    "coordinates": [
+      33.1173,
+      -87.5529
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0055-loc-2",
+    "storyId": "bs-0055",
+    "label": "Surveyed track start, west of Hull",
+    "role": "Storm-track reference",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.0537,
+      -87.654
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0055-loc-3",
+    "storyId": "bs-0055",
+    "label": "Surveyed track end, east-northeast of Cottondale",
+    "role": "Storm-track reference",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.201,
+      -87.4049
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0056-loc-1",
+    "storyId": "bs-0056",
+    "label": "Hull station road crossing",
+    "role": "Historical landmark",
+    "precision": "area",
+    "coordinates": [
+      33.05397,
+      -87.60256
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0056-loc-2",
+    "storyId": "bs-0056",
+    "label": "Crossing north of the Englewood station sign",
+    "role": "Historical landmark",
+    "precision": "area",
+    "coordinates": [
+      33.1115,
+      -87.57917
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0057-loc-1",
+    "storyId": "bs-0057",
+    "label": "Reported battlefield area south of Vance",
+    "role": "Incident area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.1742847,
+      -87.2336092
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0058-loc-1",
+    "storyId": "bs-0058",
+    "label": "Mercedes-Benz plant campus, 1 Mercedes Drive",
+    "role": "Public landmark",
+    "precision": "site",
+    "coordinates": [
+      33.184965,
+      -87.260224
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "mercedes-vance",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0058-loc-2",
+    "storyId": "bs-0058",
+    "label": "Mercedes-Benz Visitor Center and Museum",
+    "role": "Public visit site",
+    "precision": "address",
+    "coordinates": [
+      33.189954,
+      -87.250949
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "mercedes-visitor",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0059-loc-1",
+    "storyId": "bs-0059",
+    "label": "Cottondale factory village",
+    "role": "Associated site",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.189563,
+      -87.4516703
+    ],
+    "propertyId": "cottondale-mills",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0060-loc-1",
+    "storyId": "bs-0060",
+    "label": "Former foundry grounds, 1700 Holt Road NE",
+    "role": "Historical landmark",
+    "precision": "site",
+    "coordinates": [
+      33.23658,
+      -87.505909
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "central-foundry-holt",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0061-loc-1",
+    "storyId": "bs-0061",
+    "label": "Holt community",
+    "role": "Associated site",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.2340066,
+      -87.4844489
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0063-loc-1",
+    "storyId": "bs-0063",
+    "label": "Former Elrod ballfield vicinity",
+    "role": "Recovery vicinity",
+    "precision": "area",
+    "coordinates": [
+      33.255679,
+      -87.792475
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0064-loc-1",
+    "storyId": "bs-0064",
+    "label": "Samantha community",
+    "role": "Incident area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.422337,
+      -87.6052856
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0065-loc-1",
+    "storyId": "bs-0065",
+    "label": "Kellerman community",
+    "role": "Associated site",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.34067,
+      -87.3047221
+    ],
+    "propertyId": "kellerman-town",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0066-loc-1",
+    "storyId": "bs-0066",
+    "label": "Hull, south Tuscaloosa County",
+    "role": "Affected area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.0537336,
+      -87.571673
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0067-loc-1",
+    "storyId": "bs-0067",
+    "label": "15239 Highway 69 South, Tuscaloosa County",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.0413574,
+      -87.5859302
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0068-loc-1",
+    "storyId": "bs-0068",
+    "label": "7836 Highway 69 South, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.1355204,
+      -87.5461342
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0069-loc-1",
+    "storyId": "bs-0069",
+    "label": "Off Maxwell Loop Road, south Tuscaloosa County",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.0835,
+      -87.56608
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0070-loc-1",
+    "storyId": "bs-0070",
+    "label": "1400 block of Maxwell Circle, south Tuscaloosa County",
+    "role": "Incident area",
+    "precision": "area",
+    "coordinates": [
+      33.11227,
+      -87.55682
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0071-loc-1",
+    "storyId": "bs-0071",
+    "label": "9700 block of Charolais Drive, Hinton Place",
+    "role": "Incident area",
+    "precision": "area",
+    "coordinates": [
+      33.11721,
+      -87.54255
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0072-loc-1",
+    "storyId": "bs-0072",
+    "label": "9770 Highway 69 South, Suite K, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.1170496,
+      -87.552888
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0073-loc-1",
+    "storyId": "bs-0073",
+    "label": "1800 block of Englewood Drive, Tuscaloosa County",
+    "role": "Incident area",
+    "precision": "area",
+    "coordinates": [
+      33.11475,
+      -87.56085
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0074-loc-1",
+    "storyId": "bs-0074",
+    "label": "Englewood Village Drive crash location",
+    "role": "Incident area",
+    "precision": "area",
+    "coordinates": [
+      33.11665,
+      -87.55497222
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0075-loc-1",
+    "storyId": "bs-0075",
+    "label": "300 Bobby Miller Parkway, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "site",
+    "coordinates": [
+      33.1223267,
+      -87.5375071
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0076-loc-1",
+    "storyId": "bs-0076",
+    "label": "Alabama 69 South near milepost 137, Tuscaloosa County",
+    "role": "Incident area",
+    "precision": "area",
+    "coordinates": [
+      33.08124683,
+      -87.5607086
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0077-loc-1",
+    "storyId": "bs-0077",
+    "label": "1615 McFarland Boulevard North, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.2339965,
+      -87.540456
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0078-loc-1",
+    "storyId": "bs-0078",
+    "label": "9916 U.S. Highway 11 North, Cottondale",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.170382,
+      -87.403513
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0079-loc-1",
+    "storyId": "bs-0079",
+    "label": "3212 East McFarland Boulevard, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.1797513,
+      -87.5257124
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0080-loc-1",
+    "storyId": "bs-0080",
+    "label": "15301 U.S. Highway 11, Coaling",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.170255,
+      -87.342896
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0081-loc-1",
+    "storyId": "bs-0081",
+    "label": "4419 U.S. Highway 43 North, Northport",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.2515067,
+      -87.6028232
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0082-loc-1",
+    "storyId": "bs-0082",
+    "label": "6520 Hargrove Road East, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.1465126,
+      -87.4732539
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0083-loc-1",
+    "storyId": "bs-0083",
+    "label": "11573 U.S. Highway 82 East, Duncanville",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.090074,
+      -87.457836
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0084-loc-1",
+    "storyId": "bs-0084",
+    "label": "220 Paul W. Bryant Drive East, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.2057834,
+      -87.533814
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0085-loc-1",
+    "storyId": "bs-0085",
+    "label": "1855 Fairlawn Road, Tuscaloosa",
+    "role": "Refinery response address",
+    "precision": "address",
+    "coordinates": [
+      33.201414,
+      -87.610285
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0086-loc-1",
+    "storyId": "bs-0086",
+    "label": "1855 Fairlawn Road, Tuscaloosa",
+    "role": "Facility address",
+    "precision": "address",
+    "coordinates": [
+      33.201414,
+      -87.610285
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0087-loc-1",
+    "storyId": "bs-0087",
+    "label": "Runway 04 near Taxiway A1",
+    "role": "Estimated stopping point",
+    "precision": "area",
+    "coordinates": [
+      33.222675,
+      -87.60622
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0088-loc-1",
+    "storyId": "bs-0088",
+    "label": "Open field near Biscayne Hills, Tuscaloosa County",
+    "role": "Recovery area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.2473398,
+      -87.5925076
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0089-loc-1",
+    "storyId": "bs-0089",
+    "label": "Flatwoods, Tuscaloosa County",
+    "role": "Incident area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.2545619,
+      -87.5719514
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0090-loc-1",
+    "storyId": "bs-0090",
+    "label": "205 McFarland Circle North, Tuscaloosa",
+    "role": "Incident site",
+    "precision": "address",
+    "coordinates": [
+      33.2336486,
+      -87.5375433
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0091-loc-1",
+    "storyId": "bs-0091",
+    "label": "Black Warrior River by Burchfield Branch Park, north of Brookwood",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.440037,
+      -87.372142
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0092-loc-1",
+    "storyId": "bs-0092",
+    "label": "Van de Graaff Arboretum near Runway 30, Northport",
+    "role": "Incident site",
+    "precision": "site",
+    "coordinates": [
+      33.222778,
+      -87.599723
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0093-loc-1",
+    "storyId": "bs-0093",
+    "label": "Utility easement northeast of Northport",
+    "role": "Incident site",
+    "precision": "site",
+    "coordinates": [
+      33.45111,
+      -87.387496
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0094-loc-1",
+    "storyId": "bs-0094",
+    "label": "Near Runway 22 and Taxiway A, Tuscaloosa airport",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.22362,
+      -87.60524
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0095-loc-1",
+    "storyId": "bs-0095",
+    "label": "Talladega National Forest near Duncanville",
+    "role": "Incident site",
+    "precision": "site",
+    "coordinates": [
+      33.04972,
+      -87.4225
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0096-loc-1",
+    "storyId": "bs-0096",
+    "label": "Runway 22, Tuscaloosa airport",
+    "role": "Estimated incident area",
+    "precision": "area",
+    "coordinates": [
+      33.224426,
+      -87.608152
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0097-loc-1",
+    "storyId": "bs-0097",
+    "label": "Unidentified construction landfill, Tuscaloosa area",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0098-loc-1",
+    "storyId": "bs-0098",
+    "label": "East of Tuscaloosa",
+    "role": "Estimated incident area",
+    "precision": "area",
+    "coordinates": [
+      33.219615,
+      -87.479591
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0099-loc-1",
+    "storyId": "bs-0099",
+    "label": "Unidentified heliport, Coaling",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.1590078,
+      -87.340834
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0100-loc-1",
+    "storyId": "bs-0100",
+    "label": "About 1.5 miles short of former Runway 29, Tuscaloosa",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.220667,
+      -87.611333
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0101-loc-1",
+    "storyId": "bs-0101",
+    "label": "Beside a runway, Tuscaloosa airport",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.220667,
+      -87.611333
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0102-loc-1",
+    "storyId": "bs-0102",
+    "label": "Short of Runway 04, Tuscaloosa airport",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.21015,
+      -87.619178
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0103-loc-1",
+    "storyId": "bs-0103",
+    "label": "Van de Graaff Field, now Tuscaloosa National Airport",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.220667,
+      -87.611333
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0104-loc-1",
+    "storyId": "bs-0104",
+    "label": "Van de Graaff Field, now Tuscaloosa National Airport",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.220667,
+      -87.611333
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0105-loc-1",
+    "storyId": "bs-0105",
+    "label": "Airspace above Tuscaloosa airport",
+    "role": "Reported area",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.220667,
+      -87.611333
+    ],
+    "propertyId": null,
+    "publicVisit": false
+  }
+]

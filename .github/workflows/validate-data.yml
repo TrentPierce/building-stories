@@ -1,0 +1,35 @@
+name: Validate story database
+
+on:
+  pull_request:
+    paths: ['data/**', 'scripts/**', 'research/**', 'assets/js/**', 'index.html', '.github/workflows/validate-data.yml']
+  push:
+    branches: [main]
+    paths: ['data/**', 'scripts/**', 'research/**', 'assets/js/**', 'index.html', '.github/workflows/validate-data.yml']
+  workflow_dispatch:
+    inputs:
+      audit_links:
+        description: 'Check external source availability (warnings only)'
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Validate database and test failure handling
+        run: |
+          node --check assets/js/app.js
+          node scripts/build-indexes.cjs --check
+          node scripts/validate-data.cjs --self-test
+      - name: Audit external links
+        if: github.event_name == 'workflow_dispatch' && inputs.audit_links
+        run: node scripts/validate-data.cjs --links

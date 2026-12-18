@@ -1,0 +1,19 @@
+{
+  "civil_rights": "Civil rights & law",
+  "homicide": "Historical criminal cases",
+  "robbery": "Robberies",
+  "missing": "Missing persons",
+  "weather": "Tornadoes & severe weather",
+  "flood": "Floods & water",
+  "industrial": "Industrial history",
+  "fire": "Fires",
+  "railroad": "Railroads",
+  "military": "Military history",
+  "business": "Historic businesses",
+  "transport": "Transportation",
+  "other_crime": "Other crimes",
+  "aviation": "Aviation",
+  "landmark": "Historic buildings",
+  "lost": "Lost places",
+  "local_history": "Local history"
+}

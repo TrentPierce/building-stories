@@ -1,0 +1,194 @@
+[
+  {
+    "id": "old-county-jail",
+    "name": "Old Tuscaloosa County Jail",
+    "presentUse": "The building is an exterior Civil Rights Trail stop; public interior access is not established.",
+    "timeline": [
+      {
+        "dateLabel": "1856–1890",
+        "text": "Used as the county jail. Afterward it served as a boarding house and private residence.",
+        "source": "https://civilrightstuscaloosa.org/trail/stop-2/"
+      },
+      {
+        "dateLabel": "1979",
+        "text": "The National Register nomination documents the building’s architecture and later V.F.W. use.",
+        "source": "https://npgallery.nps.gov/GetAsset/6bebac0a-a426-421e-888a-f9bfaea6b702#page=4"
+      }
+    ]
+  },
+  {
+    "id": "first-presbyterian",
+    "name": "First Presbyterian Church",
+    "presentUse": "Active church; the present sanctuary is later than the historical event.",
+    "timeline": [
+      {
+        "dateLabel": "1830",
+        "text": "The congregation’s first church building occupied this site.",
+        "source": "https://tavm.omeka.net/items/show/520"
+      },
+      {
+        "dateLabel": "1922",
+        "text": "The later sanctuary reused the site of the original church.",
+        "source": "https://tavm.omeka.net/items/show/520"
+      }
+    ]
+  },
+  {
+    "id": "bridge-riverfront",
+    "name": "Northport riverfront near Bridge Avenue",
+    "presentUse": "General historic riverfront area; no specific demolished building is asserted.",
+    "timeline": [
+      {
+        "dateLabel": "1932",
+        "text": "The tornado damaged the riverfront district and surrounding communities.",
+        "source": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42"
+      }
+    ]
+  },
+  {
+    "id": "old-capitol",
+    "name": "Old Alabama Capitol and Alabama Central Female College",
+    "presentUse": "Public outdoor park preserving remains and interpretive displays.",
+    "timeline": [
+      {
+        "dateLabel": "1820s–1840s",
+        "text": "The building served as Alabama’s state capitol before government moved to Montgomery.",
+        "source": "https://www.tcpara.org/p/capitol-park"
+      },
+      {
+        "dateLabel": "1903",
+        "text": "The former capitol was in use by Alabama Central Female College.",
+        "source": "https://tavm.omeka.net/items/show/1154"
+      },
+      {
+        "dateLabel": "1923",
+        "text": "Fire left ruins, now interpreted at Capitol Park.",
+        "source": "https://www.tcpara.org/p/capitol-park"
+      }
+    ]
+  },
+  {
+    "id": "first-african",
+    "name": "First African Baptist Church",
+    "presentUse": "Active congregation; public trail interpretation is exterior.",
+    "timeline": [
+      {
+        "dateLabel": "1866",
+        "text": "The congregation formed after the Civil War.",
+        "source": "https://www.thefirstafricanbaptistchurch.com/our-history"
+      },
+      {
+        "dateLabel": "1907",
+        "text": "The present brick sanctuary was erected; the church expanded in the 1950s.",
+        "source": "https://www.thefirstafricanbaptistchurch.com/our-history"
+      },
+      {
+        "dateLabel": "1964",
+        "text": "The church was a center of the local voting and civil rights campaign.",
+        "source": "https://civilrightstuscaloosa.org/trail/stop-16/"
+      }
+    ]
+  },
+  {
+    "id": "rotunda-gorgas",
+    "name": "Rotunda site and Gorgas Library",
+    "presentUse": "Read the interpretive plaque on the Gorgas Library exterior steps; the Rotunda is gone.",
+    "timeline": [
+      {
+        "dateLabel": "1859",
+        "text": "The early campus photograph shows the original Rotunda from the President’s Mansion.",
+        "source": "https://studyingslavery.ua.edu/s/uastudyingslavery/media/67"
+      },
+      {
+        "dateLabel": "1865",
+        "text": "The original Rotunda was destroyed in the campus fire.",
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83"
+      },
+      {
+        "dateLabel": "Twentieth century",
+        "text": "The library and plaza later occupied the location. The on-site plaque interprets the earlier building.",
+        "source": "https://www.lib.ua.edu/libraries/gorgas/history-of-gorgas/"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-vance",
+    "name": "Mercedes-Benz production campus",
+    "presentUse": "Active plant; not a general public destination.",
+    "timeline": [
+      {
+        "dateLabel": "1993",
+        "text": "Mercedes-Benz selected the Tuscaloosa County site for passenger-vehicle manufacturing.",
+        "source": "https://mbusi.com/about/corporate-info/"
+      },
+      {
+        "dateLabel": "1997",
+        "text": "Production began with the M-Class sport-utility vehicle.",
+        "source": "https://mbusi.com/about/corporate-info/"
+      }
+    ]
+  },
+  {
+    "id": "mercedes-visitor",
+    "name": "Mercedes-Benz Visitor Center and Museum",
+    "presentUse": "Visitor center is separate from plant operations; check operator for current availability.",
+    "timeline": [
+      {
+        "dateLabel": "Public interpretation",
+        "text": "The company lists the visitor center at 11 Mercedes Drive, separate from the plant at 1 Mercedes Drive.",
+        "source": "https://mbusi.com/visitorcenter/vc-location/"
+      }
+    ]
+  },
+  {
+    "id": "cottondale-mills",
+    "name": "Tuscaloosa Mills company village",
+    "presentUse": "A surviving factory footprint has not been verified; there is no factory visit pin.",
+    "timeline": [
+      {
+        "dateLabel": "Circa 1900",
+        "text": "The archival factory picture documents the mill in Cottondale.",
+        "source": "https://tavm.omeka.net/items/show/276"
+      },
+      {
+        "dateLabel": "1919",
+        "text": "The sale offered the mill along with company-village property. The Rosedale hosiery mill is a separate site.",
+        "source": "https://patch.com/alabama/tuscaloosa/historic-tuscaloosas-memory-week-rosenau-hosiery-mills"
+      }
+    ]
+  },
+  {
+    "id": "central-foundry-holt",
+    "name": "Central Foundry grounds",
+    "presentUse": "Former industrial grounds; public access has not been established.",
+    "timeline": [
+      {
+        "dateLabel": "Early twentieth century",
+        "text": "The foundry developed with Holt’s iron industry.",
+        "source": "https://tavm.omeka.net/items/show/109"
+      },
+      {
+        "dateLabel": "Later industrial use",
+        "text": "HAER documented the foundry, its layout, and aerial property context.",
+        "source": "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "kellerman-town",
+    "name": "Historic Kellerman mining community",
+    "presentUse": "Historic town removed by later mining; use the virtual reconstruction rather than attempting a site visit.",
+    "timeline": [
+      {
+        "dateLabel": "1938",
+        "text": "Period aerials document buildings and landscape before removal.",
+        "source": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=80"
+      },
+      {
+        "dateLabel": "Virtual reconstruction",
+        "text": "The author compared historical aerials and GIS to reconstruct the lost town.",
+        "source": "https://storymaps.arcgis.com/stories/a6b768ed2ca5414c8de03cf686d69d36"
+      }
+    ]
+  }
+]

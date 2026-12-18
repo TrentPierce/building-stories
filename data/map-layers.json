@@ -1,0 +1,21 @@
+{
+  "layers": [
+    {
+      "label": "1971 USGS Tuscaloosa topo",
+      "service": "https://historical1.arcgis.com/arcgis/rest/services/USA_Historical_Topo_Maps/ImageServer",
+      "source": "https://historical1.arcgis.com/arcgis/rest/services/USA_Historical_Topo_Maps/ImageServer/11007",
+      "rasterId": 11007,
+      "minZoom": 11,
+      "bounds": [
+        [
+          33.125,
+          -87.625
+        ],
+        [
+          33.25,
+          -87.5
+        ]
+      ]
+    }
+  ]
+}

@@ -58,3 +58,11 @@ The published HTML includes a `noindex, nofollow` directive. Crawlers must be ab
 ## Editorial and coordinate audit (v0.23)
 
 The [story-by-story audit](AUDIT-2026-12-18.md) records the removed reopening entry and unsupported pins, editorial flags, evidence-backed GPS changes and unresolved locations. Generic city/county placeholders are not scene pins. Named community, airfield and other reference points are off by default and can be shown explicitly. The map distinguishes historical incident sites from separate public visiting locations or interpretive markers. Read the source and check public access before visiting.
+
+## Explorer and review workflow (v0.26)
+
+- Desktop map and independently scrolling cards; mobile map, expandable/drag-resizable story sheet; category, era, exact year range, community, viewport, and chronological controls.
+- Category markers distinguish documented features, estimates, and opt-in reference locations. Count clusters are navigational only. The map offers street, satellite and a USGS 1971 Tuscaloosa quadrangle overlay with limited coverage. Map imagery is supplied by the named providers.
+- Nearby public history shows only locations with verified access notes. Distance is straight-line. The browser requests location only on click; coordinates are held in page memory and not included in requests or written to storage. Clearing Nearby, reset, or locking clears the position.
+- Archival comparisons distinguish historic and later images. Reuse requires item-level rights evidence; otherwise only an archive link appears. Google Street View opens in its own tab at eligible public sites. Its capture date and availability can vary.
+- Edit `data/stories.json` and `data/properties.json`; record any open issues in the [research bench](research/README.md). Run `node scripts/build-indexes.cjs` to regenerate categories, location, media and source indexes plus the structured queue. Validate with `node scripts/validate-data.cjs --self-test`. Run `node scripts/validate-data.cjs --links` to check external URLs without treating transient HTTP failures as bad evidence.

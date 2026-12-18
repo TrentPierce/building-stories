@@ -1,0 +1,3565 @@
+[
+  {
+    "url": "https://civilrightstuscaloosa.org/trail/stop-2/",
+    "host": "civilrightstuscaloosa.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "property history",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/1983",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/520",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://pcusa.org/es/congregation/first-church-tuscaloosa-al",
+    "host": "pcusa.org",
+    "roles": [
+      "geographic evidence",
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/6bebac0a-a426-421e-888a-f9bfaea6b702#page=4",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2803%20AND%20st_name%3D'6TH'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/AssetDetail/NRIS/79000404",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://eji.org/news/eji-dedicates-marker-for-lynching-victims-in-tuscaloosa-alabama/",
+    "host": "eji.org",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/1c4a1130-3f50-40aa-b160-37aae339d7d7#page=1",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/2469",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0001"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0002"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2022/12/23/arrest-made-26-year-old-cold-case/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0002"
+    ]
+  },
+  {
+    "url": "https://restaurantguru.com/Crimson-Bar-Tuscaloosa",
+    "host": "restaurantguru.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0002"
+    ]
+  },
+  {
+    "url": "https://www.bbb.org/us/al/tuscaloosa/profile/bar/daves-crimson-bar-0463-1000016269",
+    "host": "www.bbb.org",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0002"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/fire-contained-daves-crimson-bar-tuscaloosa/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0002"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/26794287/man-sentenced-to-30-years-for-manslaughter-in-ua-grad-students-death/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0003"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/15483382/man-charged-in-fatal-shooting-of-ua-student/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0003"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27HARGROVE%25%27+AND+add_number%3D1000+AND+st_posdir+IS+NULL&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0003"
+    ]
+  },
+  {
+    "url": "https://www.alabcboard.gov/node/47651321",
+    "host": "www.alabcboard.gov",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0003"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0004"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0005"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0006"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0007"
+    ]
+  },
+  {
+    "url": "https://hallapproved.com/al/cases/appeals/1978/1701094/",
+    "host": "hallapproved.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0008"
+    ]
+  },
+  {
+    "url": "https://hallapproved.com/al/cases/appeals/1979/1132917/",
+    "host": "hallapproved.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0008"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/157903",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0008"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
+    "host": "patch.com",
+    "roles": [
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2026/05/01/former-bar-security-guard-sentenced-33-years-prison-connection-tuscaloosa-shooting/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/1-fatally-shot-at-tuscaloosa-cru-lounge/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "property history"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6571+AND+%28st_name+LIKE+%27%2569%25%27+OR+fullrdname+LIKE+%27%2569%25%27%29&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/lucys-returns-on-69-south/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/new-hookah-lounge-restaurant-and-bar-coming-soon-to-south-tuscaloosa/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/tuscaloosa-revokes-cru-lounge-business-license-after-murder/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://www.pritchettmoorerentals.com/single-family",
+    "host": "www.pritchettmoorerentals.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://www.tuscco.com/wp-content/uploads/2026/05/2026-Business-Personal-Property-Valuation-Notices-Alphabetical-By-Customer-Name.pdf",
+    "host": "www.tuscco.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://dinehere.us/AL/Tuscaloosa",
+    "host": "dinehere.us",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0009"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0010"
+    ]
+  },
+  {
+    "url": "https://mapcarta.com/W338386950",
+    "host": "mapcarta.com",
+    "roles": [
+      "geographic evidence",
+      "property history"
+    ],
+    "stories": [
+      "bs-0010"
+    ]
+  },
+  {
+    "url": "https://www.hilton.com/en/hotels/tclrtes-embassy-suites-tuscaloosa-alabama-downtown/",
+    "host": "www.hilton.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0010"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0011"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2720TH%27+AND+st_postyp%3D%27ST%27+AND+add_number+BETWEEN+3000+AND+3099&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0011"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0012"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2735TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+600+AND+699&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0012"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0013"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27HERMAN%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0013"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0014"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-scene-shooting-mckenzie-court",
+    "host": "patch.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0014"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25REECE%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0014",
+      "bs-0018"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/greensboro-avenue-shooting/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0015"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2025/10/05/man-charged-with-murder-after-admitting-shooting-his-victim/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0015"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/one-dead-following-shooting-greensboro-avenue",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0015",
+      "bs-0036"
+    ]
+  },
+  {
+    "url": "https://alison.legislature.state.al.us/files/pdf/eopa/audit_reports/25_x_3_25X-003-Lease%20Report.pdf#page=308",
+    "host": "alison.legislature.state.al.us",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0015",
+      "bs-0036"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D3401+AND+fullrdname+LIKE+%27%25GREENSBORO%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0015",
+      "bs-0036"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0016"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%272ND%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir+IS+NULL+AND+add_number+BETWEEN+3100+AND+3199&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0016"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0017"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25JOYCE%25%27+AND+add_number+BETWEEN+3400+AND+3499&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0017"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0018"
+    ]
+  },
+  {
+    "url": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "host": "www.tcsoal.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0019",
+      "bs-0020",
+      "bs-0021",
+      "bs-0022",
+      "bs-0023",
+      "bs-0025",
+      "bs-0040",
+      "bs-0045"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'BONE%20CAMP'%20AND%20add_number%20BETWEEN%2012000%20AND%2012999&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0019"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25MILL+TRACE%25%27&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0020"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/investigators-still-working-identify-victim-1982-cold-case",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0022"
+    ]
+  },
+  {
+    "url": "https://topoquest.com/map/usgs-24k/alabama/coker/9482",
+    "host": "topoquest.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0022"
+    ]
+  },
+  {
+    "url": "https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/USTopo/PDF/AL/AL_Coker_20110928_TM_geo.pdf#page=1",
+    "host": "prd-tnm.s3.amazonaws.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0022"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit",
+    "host": "patch.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0023"
+    ]
+  },
+  {
+    "url": "https://comm.sl.ua.edu/about/contact-us/",
+    "host": "comm.sl.ua.edu",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0023"
+    ]
+  },
+  {
+    "url": "https://calendar.ua.edu/martha_parham_hall",
+    "host": "calendar.ua.edu",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0023"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0024"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/152878",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0024"
+    ]
+  },
+  {
+    "url": "https://www.openstreetmap.org/node/64336902",
+    "host": "www.openstreetmap.org",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0025"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1844",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0026"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/2134",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0026"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/2595",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0026"
+    ]
+  },
+  {
+    "url": "https://assets.caboosecms.com/media/556943_cultural-analysis-and-future-growth.pdf?1536691911=#page=44",
+    "host": "assets.caboosecms.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0026"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D3700%20AND%20st_name%3D'6TH'%20AND%20st_postyp%3D'ST'&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0026"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0027"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2720TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+5500+AND+5599&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0027"
+    ]
+  },
+  {
+    "url": "https://openjurist.org/640/so2d/982/mcwilliams-v-state-1797431",
+    "host": "openjurist.org",
+    "roles": [
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0028"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=DDQdAAAAIBAJ&pg=PA1&vq=Austin",
+    "host": "books.google.com",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0028"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%27ARLINGTON%27+AND+st_postyp%3D%27DR%27&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0028"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0029"
+    ]
+  },
+  {
+    "url": "https://openjurist.org/364/so2d/717/williams-v-state-1102647",
+    "host": "openjurist.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0029"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=-YM1AAAAIBAJ&pg=PA2&vq=Warehouse%20Groceries",
+    "host": "books.google.com",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0029"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1978/357-so-2d-390-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0029"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "incident",
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0030"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=5jgdAAAAIBAJ&pg=PA2&vq=Wilson+359",
+    "host": "books.google.com",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0030"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=5DgdAAAAIBAJ&pg=PA2&vq=Wilson+359",
+    "host": "books.google.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0030"
+    ]
+  },
+  {
+    "url": "https://www.openstreetmap.org/way/1500953889",
+    "host": "www.openstreetmap.org",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0030"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0031"
+    ]
+  },
+  {
+    "url": "https://ldsgenealogy.com/AL/books/Tuscaloosa-city-directory-1902-1903-part-7.htm",
+    "host": "ldsgenealogy.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0031"
+    ]
+  },
+  {
+    "url": "https://ldsgenealogy.com/AL/books/Tuscaloosa-city-directory-1902-1903-part-8.htm",
+    "host": "ldsgenealogy.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0031"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0032"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1563",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0032"
+    ]
+  },
+  {
+    "url": "https://alabamamaps.ua.edu/historicalplaces/text/TuscaloosaText.pdf#page=5",
+    "host": "alabamamaps.ua.edu",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0032"
+    ]
+  },
+  {
+    "url": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
+    "host": "pubs.usgs.gov",
+    "roles": [
+      "geographic evidence",
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0032",
+      "bs-0056"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0033"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/supreme-court/1981/399-so-2d-330-1.html",
+    "host": "law.justia.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0033"
+    ]
+  },
+  {
+    "url": "https://www.casemine.com/judgement/us/59148dceadd7b0493454968e",
+    "host": "www.casemine.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0033"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2713TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number%3D1232&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0033"
+    ]
+  },
+  {
+    "url": "https://openjurist.org/56/alaapp/394/rayford-v-state",
+    "host": "openjurist.org",
+    "roles": [
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0034"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=2gMdAAAAIBAJ&pg=PA1&vq=Cork",
+    "host": "books.google.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0034"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=2gMdAAAAIBAJ&pg=PA2&vq=Alberta%20City",
+    "host": "books.google.com",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0034"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%27UNIVERSITY%27+AND+st_postyp%3D%27BLVD%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+2400+AND+2799&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0034"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosa.com/__aws/media/220824_plan_community_tuscaloosaforward.pdf?1510588377=#page=94",
+    "host": "www.tuscaloosa.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0034"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0035"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=O0ggAAAAIBAJ&pg=PA15&vq=Supermarket+Disco",
+    "host": "books.google.com",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0035"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2761ST%27+AND+st_postyp%3D%27ST%27+AND+add_number+BETWEEN+500+AND+699&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0035"
+    ]
+  },
+  {
+    "url": "https://tcba1.wildapricot.org/event-569062",
+    "host": "tcba1.wildapricot.org",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0035"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'GREENSBORO'%20AND%20st_postyp%3D'AVE'%20AND%20add_number%20BETWEEN%203700%20AND%203719&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0035"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0036"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/man-charged-after-woman-killed-shooting-greensboro-avenue",
+    "host": "patch.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0036"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0037"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=ZcoyAAAAIBAJ&pg=PA2&vq=Clarence%20Thomas",
+    "host": "books.google.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0037"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0038"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=CyEfAAAAIBAJ&pg=PA12&vq=Montgomery%20Store",
+    "host": "books.google.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0038"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=DCEfAAAAIBAJ&pg=PA34&vq=Lillian%20Montgomery",
+    "host": "books.google.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0038"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1999/cr-93-1931-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0039"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/152656",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0039"
+    ]
+  },
+  {
+    "url": "https://safetydata.fra.dot.gov/OfficeofSafety/PublicSite/Crossing/XingRangeResults.aspx?MultiPart=Yes&Start=173541&from=000000&n=Previous&numrow=20&to=999999&xing=&xingpos=1&xingstatus=%25&xingtype=3",
+    "host": "safetydata.fra.dot.gov",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0040"
+    ]
+  },
+  {
+    "url": "https://safetydata.fra.dot.gov/OfficeofSafety/PublicSite/Crossing/Crossing.aspx?phasetype=C&rpttype=I&txtcrossingnum=725427G#page=1",
+    "host": "safetydata.fra.dot.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0040"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-i-murder-rev-francis-craven",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0041"
+    ]
+  },
+  {
+    "url": "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-2.21.18.pdf#page=20",
+    "host": "www.tuscco.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0041"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'HILLTOP'%20AND%20st_postyp%3D'LOOP'%20AND%20post_comm%20LIKE%20'NORTHPORT%25'&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0041"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/21797560/alabama-man-charged-in-35-year-old-strangulation/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0042"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=O0ggAAAAIBAJ&pg=PA81&vq=Quarles",
+    "host": "books.google.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0042"
+    ]
+  },
+  {
+    "url": "https://pubs.usgs.gov/of/1990/0163/ofr19900163.pdf#page=24",
+    "host": "pubs.usgs.gov",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0042"
+    ]
+  },
+  {
+    "url": "https://www.topoquest.com/place/alabama/dam/lake-nicol-dam/131403",
+    "host": "www.topoquest.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0042"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/killer-tossie-king-tuscaloosas-most-prolific-murderer",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0043"
+    ]
+  },
+  {
+    "url": "https://www.odmp.org/officer/8530-officer-james-a-mansfield",
+    "host": "www.odmp.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0043"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/2452",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0043"
+    ]
+  },
+  {
+    "url": "https://www.amtrak.com/stations/tcl",
+    "host": "www.amtrak.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0043"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2105+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0043"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1998/cr-95-1226-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0044"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/2024/cr-2024-0013.html",
+    "host": "law.justia.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0044"
+    ]
+  },
+  {
+    "url": "https://www.openstreetmap.org/node/64468427",
+    "host": "www.openstreetmap.org",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0044"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosa.com/__aws/media/12245181_s-23-22-royal-pines-longleaf.pdf",
+    "host": "www.tuscaloosa.com",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0044"
+    ]
+  },
+  {
+    "url": "https://www.tcsoal.org/solve-crime/missing-persons",
+    "host": "www.tcsoal.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0045"
+    ]
+  },
+  {
+    "url": "https://www.namus.gov/MissingPersons/Case#/2351/details?nav",
+    "host": "www.namus.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0045"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/112892",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0045"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0046"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/1263",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "historical location",
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0046"
+    ]
+  },
+  {
+    "url": "https://www.hmdb.org/m.asp?m=35679",
+    "host": "www.hmdb.org",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0046",
+      "bs-0053"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153104",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0046"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/156372",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0046"
+    ]
+  },
+  {
+    "url": "https://www.alabamahistory.net/copy-of-tallapoosa",
+    "host": "www.alabamahistory.net",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0047",
+      "bs-0057"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/article/the-bryce-hospital-coal-mine-disaster/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0047"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/black-miners-history-tuscaloosa/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0047"
+    ]
+  },
+  {
+    "url": "https://www.openstreetmap.org/way/455440039",
+    "host": "www.openstreetmap.org",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0047"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/922",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0047"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/540",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/pictures/item/al0771/",
+    "host": "www.loc.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/article/capitol-at-tuscaloosa/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://www.tcpara.org/p/capitol-park",
+    "host": "www.tcpara.org",
+    "roles": [
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/1154",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://topoquest.com/place/alabama/park/capitol-park/147939",
+    "host": "topoquest.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/item/2010637729/",
+    "host": "www.loc.gov",
+    "roles": [
+      "property history"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/2587",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/item/2010637733/",
+    "host": "www.loc.gov",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0048"
+    ]
+  },
+  {
+    "url": "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
+    "host": "home.nps.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0049"
+    ]
+  },
+  {
+    "url": "https://www.hmdb.org/m.asp?m=144855",
+    "host": "www.hmdb.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0049"
+    ]
+  },
+  {
+    "url": "https://www.thefirstafricanbaptistchurch.com/our-history",
+    "host": "www.thefirstafricanbaptistchurch.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0049"
+    ]
+  },
+  {
+    "url": "https://civilrightstuscaloosa.org/trail/stop-16/",
+    "host": "civilrightstuscaloosa.org",
+    "roles": [
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0049"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2621%20AND%20st_name%3D'STILLMAN'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0049"
+    ]
+  },
+  {
+    "url": "https://civilrightstuscaloosa.org/wp-content/uploads/2023/03/BloodyTuesday-MLK_press-release.pdf#page=1",
+    "host": "civilrightstuscaloosa.org",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0049"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "geographic evidence",
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0050"
+    ]
+  },
+  {
+    "url": "https://guides.lib.ua.edu/digital-collections/university-history",
+    "host": "guides.lib.ua.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0050"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/1070",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0050"
+    ]
+  },
+  {
+    "url": "https://studyingslavery.ua.edu/s/uastudyingslavery/media/67",
+    "host": "studyingslavery.ua.edu",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0050"
+    ]
+  },
+  {
+    "url": "https://www.lib.ua.edu/libraries/gorgas/history-of-gorgas/",
+    "host": "www.lib.ua.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0050"
+    ]
+  },
+  {
+    "url": "https://arlweb.msha.gov/fatals/2001/jwr5/jwr5home.htm",
+    "host": "arlweb.msha.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0051"
+    ]
+  },
+  {
+    "url": "https://fmshrc.gov/sites/default/files/decisions/commission/se2003-160-08302006.html",
+    "host": "fmshrc.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0051"
+    ]
+  },
+  {
+    "url": "https://downloads.regulations.gov/EPA-HQ-OLEM-2020-0107-1013/content.pdf#page=2",
+    "host": "downloads.regulations.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0051"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D12972%20AND%20st_name%20LIKE%20'%25LOCK%2017%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0051"
+    ]
+  },
+  {
+    "url": "https://www.weather.gov/bmx/event_04272011tuscbirm",
+    "host": "www.weather.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0052"
+    ]
+  },
+  {
+    "url": "https://www.eaglecovemarine.com/location",
+    "host": "www.eaglecovemarine.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0052"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/528",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0052"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11912%20AND%20st_name%3D'RECREATION%20AREA'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0052"
+    ]
+  },
+  {
+    "url": "https://pubs.usgs.gov/publication/ofr811057",
+    "host": "pubs.usgs.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0053"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/546",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0053"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/suspect-claims-self-defense-2019-shooting-death-tpd-investigator",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0054"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2019/09/17/police-officer-shot-tuscaloosa/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0054"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/judge-pronounces-life-sentence-man-convicted-killing-tpd-investigator-judge",
+    "host": "patch.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0054"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1709%20AND%20st_name%3D'33RD'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0054"
+    ]
+  },
+  {
+    "url": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=7",
+    "host": "www.depts.ttu.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0055"
+    ]
+  },
+  {
+    "url": "https://www.weather.gov/index.php/bmx/event_12162000tuscaloosa",
+    "host": "www.weather.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0055"
+    ]
+  },
+  {
+    "url": "https://www.baptistpress.com/resource-library/news/12-dead-dozens-injured-following-alabama-tornado/",
+    "host": "www.baptistpress.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0055"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/tuscaloosa-tornado-2000/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0055"
+    ]
+  },
+  {
+    "url": "https://www.weather.gov/bmx/tornadodb_2000",
+    "host": "www.weather.gov",
+    "roles": [
+      "geographic evidence",
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0055"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0055"
+    ]
+  },
+  {
+    "url": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=10",
+    "host": "www.depts.ttu.edu",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0055"
+    ]
+  },
+  {
+    "url": "https://alabamamaps.ua.edu/historicalplaces/text/TuscaloosaText.pdf#page=3",
+    "host": "alabamamaps.ua.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0056",
+      "bs-0059"
+    ]
+  },
+  {
+    "url": "https://www.hmdb.org/m.asp?m=215683",
+    "host": "www.hmdb.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0057"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/article/vance/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0057"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/158947",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0057"
+    ]
+  },
+  {
+    "url": "https://mbusi.com/about/corporate-info/",
+    "host": "mbusi.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0058"
+    ]
+  },
+  {
+    "url": "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-5244.html",
+    "host": "group.mercedes-benz.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0058"
+    ]
+  },
+  {
+    "url": "https://mbusi.com/visitorcenter/vc-location/",
+    "host": "mbusi.com",
+    "roles": [
+      "historical location",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0058"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11%20AND%20st_name%3D%27MERCEDES%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0058"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1%20AND%20st_name%20LIKE%20'%25MERCEDES%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0058"
+    ]
+  },
+  {
+    "url": "https://www.bridgemanimages.com/fr/noartistknown/the-mercedes-benz-m-class-all-activity-vehicle-production-facility-shown-may-22-was-ceremonially-o/photograph/asset/7630764",
+    "host": "www.bridgemanimages.com",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0058"
+    ]
+  },
+  {
+    "url": "https://media.mercedes-benz.com/en/article/2fc442e0-24de-4dc4-a7df-edf3255a7ad0",
+    "host": "media.mercedes-benz.com",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0058"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/276",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "historical location",
+      "incident",
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0059"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/historic-tuscaloosas-memory-week-rosenau-hosiery-mills",
+    "host": "patch.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0059"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116690",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0059"
+    ]
+  },
+  {
+    "url": "https://loc.gov/pictures/item/al1112/",
+    "host": "loc.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0060"
+    ]
+  },
+  {
+    "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf",
+    "host": "tile.loc.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0060"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/663",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0060"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/109",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0060"
+    ]
+  },
+  {
+    "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf#page=1",
+    "host": "tile.loc.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0060"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1700%20AND%20st_name%20LIKE%20'%25HOLT%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0060"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/resource/hhh.al1112.photos/?sp=8",
+    "host": "www.loc.gov",
+    "roles": [
+      "media archive"
+    ],
+    "stories": [
+      "bs-0060"
+    ]
+  },
+  {
+    "url": "https://www.govinfo.gov/content/pkg/USREPORTS-439/pdf/USREPORTS-439-60.pdf#page=1",
+    "host": "www.govinfo.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0061"
+    ]
+  },
+  {
+    "url": "https://www.oyez.org/cases/1978/77-515",
+    "host": "www.oyez.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0061"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/120295",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0061"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/19968931/tuscaloosa-police-solve-25-year-old-cold-case/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "incident",
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0063"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/21087775/tuscaloosa-cold-case-unit-charges-man-in-1987-murder/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0063"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-ii-secrets-suspects",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0063"
+    ]
+  },
+  {
+    "url": "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-20110216.pdf#page=13",
+    "host": "www.tuscco.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0063"
+    ]
+  },
+  {
+    "url": "https://www.topoquest.com/map/usgs-24k/alabama/elrod/14214",
+    "host": "www.topoquest.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0063"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1974/304-so-2d-911-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0064"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/157010",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0064"
+    ]
+  },
+  {
+    "url": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150",
+    "host": "digitalarchives.aum.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0065"
+    ]
+  },
+  {
+    "url": "https://labor.alabama.gov/Inspections/Mining/Directory_of_Mine_Maps_2013.pdf#page=108",
+    "host": "labor.alabama.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0065"
+    ]
+  },
+  {
+    "url": "https://storymaps.arcgis.com/stories/a6b768ed2ca5414c8de03cf686d69d36",
+    "host": "storymaps.arcgis.com",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0065"
+    ]
+  },
+  {
+    "url": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=80",
+    "host": "digitalarchives.aum.edu",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0065"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/121109",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0065"
+    ]
+  },
+  {
+    "url": "https://www.weather.gov/index.php/bmx/tornadodb_1904",
+    "host": "www.weather.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0066"
+    ]
+  },
+  {
+    "url": "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_rottweiler_ver01/data/sn83045462/0028065551A/1904012201/0296.pdf#page=1",
+    "host": "tile.loc.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0066"
+    ]
+  },
+  {
+    "url": "https://www.weather.gov/bmx/event_01221904",
+    "host": "www.weather.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0066"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/159826",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0066"
+    ]
+  },
+  {
+    "url": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
+    "host": "archives.fbi.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0067",
+      "bs-0078",
+      "bs-0079",
+      "bs-0080"
+    ]
+  },
+  {
+    "url": "https://www.justice.gov/archive/usao/aln/News/May%202012/May%207%2C%20Tuscaloosa%20Brothers.html",
+    "host": "www.justice.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0067"
+    ]
+  },
+  {
+    "url": "https://alabcboard.gov/node/47629881",
+    "host": "alabcboard.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0067"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15239%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0067"
+    ]
+  },
+  {
+    "url": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
+    "host": "www.justice.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0068",
+      "bs-0081",
+      "bs-0082",
+      "bs-0083"
+    ]
+  },
+  {
+    "url": "https://www.govinfo.gov/app/details/USCOURTS-alnd-7_18-cr-00400",
+    "host": "www.govinfo.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0068"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D7836%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0068"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/23830294/3-suspects-arrested-in-tuscaloosa-co-dog-fighting-bust/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0069"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20LOOP%20RD%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0069"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2021/06/24/man-shot-tuscaloosa-neighborhood/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0070"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/maxwell-circle-shooting-arrest/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0070"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20CIR%25'%20AND%20add_number%20BETWEEN%201400%20AND%201499&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0070"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/police-identify-suspect-mother-son-killed-murder-suicide/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0071"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2022/01/06/3-dead-including-mother-child-tuscaloosa-co-murder-suicide/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0071"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'CHAROLAIS'%20AND%20add_number%20BETWEEN%209700%20AND%209799&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0071"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2022/07/17/multiple-people-injured-after-car-crashes-into-tuscaloosa-restaurant/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0072"
+    ]
+  },
+  {
+    "url": "https://www.alabcboard.gov/node/47632166",
+    "host": "www.alabcboard.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0072"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/tuscaloosa-man-charged-after-crashing-mexican-restaurant",
+    "host": "patch.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0072"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20fullrdname%20LIKE%20'%2569%20S%20K%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0072"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/no-injuries-after-saturday-night-shooting-englewood-drive",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0073"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25ENGLEWOOD%20DR%25'%20AND%20add_number%20BETWEEN%201800%20AND%201899&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0073"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-identify-woman-killed-hit-run-thursday",
+    "host": "patch.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0074"
+    ]
+  },
+  {
+    "url": "https://www.wvtm13.com/article/woman-killed-hit-run-tuscaloosa/61109087",
+    "host": "www.wvtm13.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0074"
+    ]
+  },
+  {
+    "url": "https://crashapi.nhtsa.dot.gov/crashes/GetCaseDetails?stateCase=10376&caseYear=2024&state=1&format=json",
+    "host": "crashapi.nhtsa.dot.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0074"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/teenager-charged-with-felony-assault-for-shooting-at-tuscaloosa-activity-center/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0075"
+    ]
+  },
+  {
+    "url": "https://www.wvtm13.com/article/shooting-bobby-miller-center-tuscaloosa-county-police-1741999799/64191847",
+    "host": "www.wvtm13.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0075"
+    ]
+  },
+  {
+    "url": "https://www.tcpara.org/p/miller-activity-center",
+    "host": "www.tcpara.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0075"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D300%20AND%20st_name%20LIKE%20'%25BOBBY%20MILLER%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0075"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2026/08/14/motorcyclist-killed-when-thrown-bike-tuscaloosa-county-road/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0076"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/motorcyclist-killed-teen-hurt-69-south/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0076"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/LZzQi3xDiclG6XvQ/ArcGIS/rest/services/ALDOT_Mile_Marker/FeatureServer/0/query?f=json&where=Milepost%3D137&geometry=-87.70%2C32.97%2C-87.47%2C33.18&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=RouteId%2CMilepost",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0076"
+    ]
+  },
+  {
+    "url": "https://archives.fbi.gov/archives/birmingham/press-releases/2009/bh052709.htm",
+    "host": "archives.fbi.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0077"
+    ]
+  },
+  {
+    "url": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies",
+    "host": "archives.fbi.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0077",
+      "bs-0090"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1615+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0077"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9916+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0078"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D3212+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0079"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15301+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0080"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D4419+AND+fullrdname+LIKE+%27%2543%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0081"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6520+AND+fullrdname+LIKE+%27%25HARGROVE%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0082"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11573+AND+fullrdname+LIKE+%27%2582%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0083"
+    ]
+  },
+  {
+    "url": "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-sentenced-20-years-prison-hostage-taking-bank-robbery",
+    "host": "www.justice.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0084"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/34248294/police-file-additional-charges-against-suspect-in-tuscaloosa-credit-union-hostage-situation/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0084"
+    ]
+  },
+  {
+    "url": "https://uafacilities.ua.edu/wp-content/uploads/2016/11/2016-Building-Reps.pdf#page=1",
+    "host": "uafacilities.ua.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0084"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D220+AND+fullrdname+LIKE+%27%25BRYANT%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0084"
+    ]
+  },
+  {
+    "url": "https://response.epa.gov/site/site_profile.aspx?site_id=8661",
+    "host": "response.epa.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0085"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosanews.com/article/20130617/NEWS/130619792?tc=ar&tc=cr",
+    "host": "www.tuscaloosanews.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0085"
+    ]
+  },
+  {
+    "url": "https://adem.alabama.gov/counties/tuscaloosa",
+    "host": "adem.alabama.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0085",
+      "bs-0086"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1855+AND+fullrdname+LIKE+%27%25FAIRLAWN%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0085",
+      "bs-0086"
+    ]
+  },
+  {
+    "url": "https://www.osha.gov/news/newsreleases/atlanta/20191002",
+    "host": "www.osha.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0086"
+    ]
+  },
+  {
+    "url": "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1389177.015",
+    "host": "www.osha.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0086"
+    ]
+  },
+  {
+    "url": "https://www.osha.gov/sites/default/files/citations/HuntRefiningCompany_1389177_0924_19.pdf#page=1",
+    "host": "www.osha.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0086"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/98914/pdf",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0087"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/98914/pdf#page=8",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0087"
+    ]
+  },
+  {
+    "url": "https://airport.tuscaloosa.com/contact",
+    "host": "airport.tuscaloosa.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0087"
+    ]
+  },
+  {
+    "url": "https://assets.caboosecms.com/media/11658171_amp01-without-appendices---tcl-airport-master-plan-update---draft-final-document-20211202.pdf?1643405103=#page=42",
+    "host": "assets.caboosecms.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0087"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/98914/pdf#page=5",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0087"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/98914/pdf#page=6",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0087"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1992/cr-90-421-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0088"
+    ]
+  },
+  {
+    "url": "https://peoplelegacy.com/freda_elledge_rosborough-1u0s2f1",
+    "host": "peoplelegacy.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0088"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/147882",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0088"
+    ]
+  },
+  {
+    "url": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1982/426-so-2d-497-0.html",
+    "host": "law.justia.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0089"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/148147",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0089"
+    ]
+  },
+  {
+    "url": "https://api.fdic.gov/banks/sod?filters=YEAR%3A%5B2009%20TO%202010%5D%20AND%20ADDRESBR%3A%22205%20McFarland%20Circle%20North%22&fields=NAMEFULL,ADDRESBR,CITYBR,YEAR&limit=10",
+    "host": "api.fdic.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0090"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D205+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence"
+    ],
+    "stories": [
+      "bs-0090"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/193809/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0091"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/2024/02/16/plane-crashes-into-river-tuscaloosa-co/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0091"
+    ]
+  },
+  {
+    "url": "https://www.sam.usace.army.mil/Portals/46/docs/navigation/BWT/Nav%20Charts%202013/Navigation%20Chart%2046.pdf#page=1",
+    "host": "www.sam.usace.army.mil",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0091"
+    ]
+  },
+  {
+    "url": "https://www.recreation.gov/api/camps/campgrounds/233946",
+    "host": "www.recreation.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0091"
+    ]
+  },
+  {
+    "url": "https://www.sam.usace.army.mil/Portals/46/docs/navigation/OP-TN/docs/Navigation%20Bulletin%2024-23%20%28BWT%20Bankhead%20Closure%20CANCELLED%29.pdf?ver=R93j3DswPREkferuDBJFfw%3D%3D#page=1",
+    "host": "www.sam.usace.army.mil",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0091"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/93824/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0092"
+    ]
+  },
+  {
+    "url": "https://www.wbrc.com/story/32754983/plane-crash-in-tuscaloosa-co-kills-6-people/",
+    "host": "www.wbrc.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0092"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/93824/pdf#page=6",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0092"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0093"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=4",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0093"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/75979/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0094"
+    ]
+  },
+  {
+    "url": "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1",
+    "host": "www.faa.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0094",
+      "bs-0102"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=.PDF&FileName=TCL+Airport+Manager+Report-Redacted.PDF&ID=40329942#page=2",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0094"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0095"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=7",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0095"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0096"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=7",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0096"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/48828/pdf#page=3",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0097"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153742",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0097"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0098"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=2",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0098"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=4",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0098"
+    ]
+  },
+  {
+    "url": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-AAB-89-13-OCR.pdf#page=82",
+    "host": "libraryonline.erau.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0099"
+    ]
+  },
+  {
+    "url": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116314",
+    "host": "edits.nationalmap.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0099"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/7681/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0100"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/7681/pdf#page=4",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0100"
+    ]
+  },
+  {
+    "url": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-AAB-89-05-OCR.pdf#page=24",
+    "host": "libraryonline.erau.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0100"
+    ]
+  },
+  {
+    "url": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83",
+    "host": "aeronav.faa.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0100",
+      "bs-0101",
+      "bs-0103",
+      "bs-0104",
+      "bs-0105"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/6040/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0101"
+    ]
+  },
+  {
+    "url": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-07-OCR.pdf#page=102",
+    "host": "libraryonline.erau.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0102"
+    ]
+  },
+  {
+    "url": "https://baaa-acro.com/sites/default/files/2019-06/N8210Q.pdf",
+    "host": "baaa-acro.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0102"
+    ]
+  },
+  {
+    "url": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-02-OCR.pdf#page=92",
+    "host": "libraryonline.erau.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0103"
+    ]
+  },
+  {
+    "url": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-72-06-OCR.pdf#page=86",
+    "host": "libraryonline.erau.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0104"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/90946/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0105"
+    ]
+  }
+]

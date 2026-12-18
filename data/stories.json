@@ -11,7 +11,8 @@
       "https://tavm.omeka.net/items/show/1983",
       "https://civilrightstuscaloosa.org/trail/stop-2/",
       "https://tavm.omeka.net/items/show/520",
-      "https://pcusa.org/es/congregation/first-church-tuscaloosa-al"
+      "https://pcusa.org/es/congregation/first-church-tuscaloosa-al",
+      "https://npgallery.nps.gov/GetAsset/6bebac0a-a426-421e-888a-f9bfaea6b702#page=4"
     ],
     "locationRole": "associated",
     "coordinates": [
@@ -40,7 +41,14 @@
           "https://eji.org/news/eji-dedicates-marker-for-lynching-victims-in-tuscaloosa-alabama/"
         ],
         "precisionClass": "site",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20699614,-87.57350694"
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20699614%2C-87.57350694",
+        "propertyId": "old-county-jail",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://civilrightstuscaloosa.org/trail/stop-2/",
+          "note": "Read the exterior trail interpretation from the public sidewalk. No interior access assumed."
+        }
       },
       {
         "label": "First Presbyterian Church grounds",
@@ -59,37 +67,39 @@
           "https://pcusa.org/es/congregation/first-church-tuscaloosa-al"
         ],
         "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2053156,-87.5673498"
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2053156,-87.5673498",
+        "propertyId": "first-presbyterian"
       }
     ],
     "defendants": [],
     "incidentSource": "https://civilrightstuscaloosa.org/trail/stop-2/",
     "category": "civil_rights",
     "tags": [
-      "civil_rights"
+      "civil_rights",
+      "landmark"
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": [
+    "media": [],
+    "historicalPhotos": [
       {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://tavm.omeka.net/items/show/1983",
-        "rights": "Consult archive for reproduction rights; linked only"
+        "title": "Old Jail exterior survey",
+        "dateLabel": "August 1979",
+        "attribution": "Greg Brough / Tuscaloosa County Preservation Authority, via NPS",
+        "archiveUrl": "https://npgallery.nps.gov/GetAsset/1c4a1130-3f50-40aa-b160-37aae339d7d7#page=1",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
       },
       {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://tavm.omeka.net/items/show/520",
-        "rights": "Consult archive for reproduction rights; linked only"
-      },
-      {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://npgallery.nps.gov/AssetDetail/NRIS/79000404",
-        "rights": "Consult archive for reproduction rights; linked only"
+        "title": "First Presbyterian Church exterior",
+        "dateLabel": "1937",
+        "attribution": "Tuscaloosa Area Virtual Museum",
+        "archiveUrl": "https://tavm.omeka.net/items/show/2469",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
       }
-    ]
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0002",
@@ -145,7 +155,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0003",
@@ -190,7 +201,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0004",
@@ -223,7 +235,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0005",
@@ -256,7 +269,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0006",
@@ -289,7 +303,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0007",
@@ -322,7 +337,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0008",
@@ -364,7 +380,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0009",
@@ -428,7 +445,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0010",
@@ -474,7 +492,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0011",
@@ -515,8 +534,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0012",
@@ -557,8 +577,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0013",
@@ -599,8 +620,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0014",
@@ -642,8 +664,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0015",
@@ -691,7 +714,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0016",
@@ -732,8 +756,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0017",
@@ -774,8 +799,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0018",
@@ -816,8 +842,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0019",
@@ -858,7 +885,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0020",
@@ -899,7 +927,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0021",
@@ -932,7 +961,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0022",
@@ -978,7 +1008,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0023",
@@ -1007,8 +1038,7 @@
         "presentUse": "University building still listed; exact historic wing not established.",
         "propertySources": [
           "https://calendar.ua.edu/martha_parham_hall",
-          "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit",
-          "https://calendar.ua.edu/martha_parham_hall"
+          "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
         ],
         "coordinateSource": "https://comm.sl.ua.edu/about/contact-us/",
         "coordinatePrecision": "University-linked Google Maps building point; not exact incident point",
@@ -1047,7 +1077,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0024",
@@ -1087,7 +1118,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0025",
@@ -1127,7 +1159,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0026",
@@ -1175,7 +1208,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0027",
@@ -1216,8 +1250,9 @@
       "homicide"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0028",
@@ -1260,7 +1295,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0029",
@@ -1296,7 +1332,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0030",
@@ -1343,7 +1380,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0031",
@@ -1379,7 +1417,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0032",
@@ -1428,7 +1467,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0033",
@@ -1480,7 +1520,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0034",
@@ -1527,7 +1568,8 @@
     ],
     "datePrecision": "day",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0035",
@@ -1596,7 +1638,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0036",
@@ -1644,7 +1687,8 @@
     ],
     "datePrecision": "day",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0037",
@@ -1678,7 +1722,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0038",
@@ -1713,7 +1758,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0039",
@@ -1754,7 +1800,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0040",
@@ -1800,7 +1847,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0041",
@@ -1845,7 +1893,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0042",
@@ -1891,7 +1940,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0043",
@@ -1939,7 +1989,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0044",
@@ -1984,7 +2035,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0045",
@@ -2026,7 +2078,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0046",
@@ -2058,7 +2111,8 @@
         "coordinateSource": "https://www.hmdb.org/m.asp?m=35679",
         "coordinatePrecision": "Historic river approach · one part of the affected area",
         "propertySources": [],
-        "precisionClass": "area"
+        "precisionClass": "area",
+        "propertyId": "bridge-riverfront"
       },
       {
         "label": "Ralph community",
@@ -2104,20 +2158,18 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": [
+    "media": [],
+    "historicalPhotos": [
       {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42",
-        "rights": "Consult archive for reproduction rights; linked only"
-      },
-      {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://tavm.omeka.net/items/show/1263",
-        "rights": "Consult archive for reproduction rights; linked only"
+        "title": "Northport tornado damage from the air",
+        "dateLabel": "1932",
+        "attribution": "106th Observation Squadron, Alabama National Guard / TAVM",
+        "archiveUrl": "https://tavm.omeka.net/items/show/1263",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
       }
-    ]
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0047",
@@ -2161,7 +2213,19 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Bryce Hospital grounds, not the mine",
+        "dateLabel": "Date not supplied",
+        "attribution": "Tuscaloosa News Archive / TAVM",
+        "archiveUrl": "https://tavm.omeka.net/items/show/922",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
+      }
+    ],
+    "researchNote": "The marker tells the mine disaster and is near Manderson Landing. The pin remains a nearby landmark; do not treat it as a shaft or marker coordinate.",
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0048",
@@ -2173,7 +2237,9 @@
     "sources": [
       "https://tavm.omeka.net/items/show/540",
       "https://www.loc.gov/pictures/item/al0771/",
-      "https://encyclopediaofalabama.org/article/capitol-at-tuscaloosa/"
+      "https://encyclopediaofalabama.org/article/capitol-at-tuscaloosa/",
+      "https://www.tcpara.org/p/capitol-park",
+      "https://tavm.omeka.net/items/show/1154"
     ],
     "locationRole": "incident",
     "coordinates": [
@@ -2197,18 +2263,45 @@
           "https://www.loc.gov/item/2010637729/"
         ],
         "precisionClass": "site",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.207619,-87.574451"
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.207619%2C-87.574451",
+        "propertyId": "old-capitol",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://www.tcpara.org/p/capitol-park",
+          "note": "Public park and outdoor ruins. Check PARA for access and park hours."
+        }
       }
     ],
     "defendants": [],
     "incidentSource": "https://tavm.omeka.net/items/show/540",
     "category": "fire",
     "tags": [
-      "fire"
+      "fire",
+      "landmark"
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Old Capitol decorated for a wedding",
+        "dateLabel": "October 9, 1918",
+        "attribution": "Pam and Clif Penick / TAVM",
+        "archiveUrl": "https://tavm.omeka.net/items/show/2587",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
+      },
+      {
+        "title": "Capitol Park’s reconstructed architectural features",
+        "dateLabel": "March 4, 2010",
+        "attribution": "Carol M. Highsmith / Library of Congress",
+        "archiveUrl": "https://www.loc.gov/item/2010637733/",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "later"
+      }
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0049",
@@ -2219,7 +2312,9 @@
     "summary": "Police attacked civil rights demonstrators at First African Baptist Church during protests against segregation. The church served as a gathering point for the campaign. A federal judge subsequently ordered Tuscaloosa County to remove discriminatory signs at the courthouse. The map identifies the church where the attack took place.",
     "sources": [
       "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
-      "https://www.hmdb.org/m.asp?m=144855"
+      "https://www.hmdb.org/m.asp?m=144855",
+      "https://www.thefirstafricanbaptistchurch.com/our-history",
+      "https://civilrightstuscaloosa.org/trail/stop-16/"
     ],
     "locationRole": "incident",
     "coordinates": [
@@ -2241,18 +2336,37 @@
         "coordinatePrecision": "Documented incident building · church address point",
         "propertySources": [],
         "precisionClass": "site",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20471084,-87.57046613"
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20471084%2C-87.57046613",
+        "propertyId": "first-african",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://civilrightstuscaloosa.org/trail/stop-16/",
+          "note": "Exterior trail stop only; check with the congregation before entering."
+        }
       }
     ],
     "defendants": [],
     "incidentSource": "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
     "category": "civil_rights",
     "tags": [
-      "civil_rights"
+      "civil_rights",
+      "landmark"
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Installation of T. Y. Rogers; not a Bloody Tuesday photograph",
+        "dateLabel": "March 1964",
+        "attribution": "Tuscaloosa Civil Rights History and Reconciliation Foundation; photo credit on the archive page",
+        "archiveUrl": "https://civilrightstuscaloosa.org/wp-content/uploads/2023/03/BloodyTuesday-MLK_press-release.pdf#page=1",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
+      }
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0050",
@@ -2264,7 +2378,9 @@
     "sources": [
       "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
       "https://guides.lib.ua.edu/digital-collections/university-history",
-      "https://tavm.omeka.net/items/show/1070"
+      "https://tavm.omeka.net/items/show/1070",
+      "https://studyingslavery.ua.edu/s/uastudyingslavery/media/67",
+      "https://www.lib.ua.edu/libraries/gorgas/history-of-gorgas/"
     ],
     "locationRole": "incident",
     "coordinates": [
@@ -2285,18 +2401,37 @@
         "coordinateSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
         "coordinatePrecision": "University plaque coordinates · historic Rotunda footprint not surveyed for this map",
         "precisionClass": "site",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.211467,-87.546183"
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.211467%2C-87.546183",
+        "propertyId": "rotunda-gorgas",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
+          "note": "Outdoor campus plaza and plaque. The footprint itself is not an independently plotted coordinate."
+        }
       }
     ],
     "defendants": [],
     "incidentSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
     "category": "fire",
     "tags": [
-      "fire"
+      "fire",
+      "landmark"
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Early campus view showing the Rotunda",
+        "dateLabel": "1859",
+        "attribution": "University of Alabama Libraries Special Collections",
+        "archiveUrl": "https://studyingslavery.ua.edu/s/uastudyingslavery/media/67",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
+      }
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0051",
@@ -2341,7 +2476,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0052",
@@ -2393,7 +2529,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0053",
@@ -2425,25 +2562,31 @@
         "coordinateSource": "https://www.hmdb.org/m.asp?m=35679",
         "coordinatePrecision": "Shared riverfront reference · see USGS for flood extent",
         "propertySources": [],
-        "precisionClass": "area"
+        "precisionClass": "area",
+        "propertyId": "bridge-riverfront"
       }
     ],
     "defendants": [],
     "incidentSource": "https://pubs.usgs.gov/publication/ofr811057",
-    "category": "weather",
+    "category": "flood",
     "tags": [
+      "flood",
       "weather"
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": [
+    "media": [],
+    "historicalPhotos": [
       {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://tavm.omeka.net/items/show/546",
-        "rights": "Consult archive for reproduction rights; linked only"
+        "title": "Flooded Northport home; regional context, not the riverfront pin",
+        "dateLabel": "April 13, 1979",
+        "attribution": "Bruce Davis / TAVM",
+        "archiveUrl": "https://tavm.omeka.net/items/show/546",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
       }
-    ]
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0054",
@@ -2486,7 +2629,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0055",
@@ -2570,7 +2714,18 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Englewood Village Market Place wall damage, figures 4–5",
+        "dateLabel": "December 2000",
+        "attribution": "Texas Tech Wind Engineering Research Center",
+        "archiveUrl": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=10",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
+      }
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0056",
@@ -2636,7 +2791,8 @@
     ],
     "datePrecision": "documentary-year",
     "editorialStatus": "research",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0057",
@@ -2680,7 +2836,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0058",
@@ -2717,7 +2874,7 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1%20AND%20st_name%20LIKE%20'%25MERCEDES%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
         "coordinatePrecision": "Documented industrial campus · site address point",
         "precisionClass": "site",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.184965,-87.260224"
+        "propertyId": "mercedes-vance"
       },
       {
         "label": "Mercedes-Benz Visitor Center and Museum",
@@ -2732,18 +2889,45 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11%20AND%20st_name%3D%27MERCEDES%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
         "coordinatePrecision": "Documented visitor center address · not the production site",
         "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.189954,-87.250949"
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.189954%2C-87.250949",
+        "propertyId": "mercedes-visitor",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://mbusi.com/visitorcenter/vc-location/",
+          "note": "Visitor center only. Check operator for current hours and tour arrangements; no plant access is implied."
+        }
       }
     ],
     "defendants": [],
     "incidentSource": "https://mbusi.com/about/corporate-info/",
     "category": "business",
     "tags": [
-      "business"
+      "business",
+      "landmark"
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "M-Class plant opening in Vance",
+        "dateLabel": "May 22, 1997",
+        "attribution": "Bridgeman Images",
+        "archiveUrl": "https://www.bridgemanimages.com/fr/noartistknown/the-mercedes-benz-m-class-all-activity-vehicle-production-facility-shown-may-22-was-ceremonially-o/photograph/asset/7630764",
+        "rights": "Licensed archive, link only",
+        "phase": "then"
+      },
+      {
+        "title": "Launch-era M-Class and its prototype program",
+        "dateLabel": "1996–1997",
+        "attribution": "Mercedes-Benz Classic Archive",
+        "archiveUrl": "https://media.mercedes-benz.com/en/article/2fc442e0-24de-4dc4-a7df-edf3255a7ad0",
+        "rights": "Manufacturer archive, link only",
+        "phase": "then"
+      }
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0059",
@@ -2776,7 +2960,8 @@
         "referenceLabel": "Cottondale, Tuscaloosa County",
         "referencePrecision": "Community reference · factory footprint still unverified",
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116690",
-        "precisionClass": "locality"
+        "precisionClass": "locality",
+        "propertyId": "cottondale-mills"
       }
     ],
     "defendants": [],
@@ -2784,18 +2969,23 @@
     "incidentSource": "https://tavm.omeka.net/items/show/276",
     "category": "business",
     "tags": [
-      "business"
+      "business",
+      "lost"
     ],
     "datePrecision": "documentary-year",
     "editorialStatus": "published",
-    "media": [
+    "media": [],
+    "historicalPhotos": [
       {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://tavm.omeka.net/items/show/276",
-        "rights": "Consult archive for reproduction rights; linked only"
+        "title": "Tuscaloosa Mills factory",
+        "dateLabel": "Circa 1900",
+        "attribution": "Tuscaloosa News Archive / TAVM",
+        "archiveUrl": "https://tavm.omeka.net/items/show/276",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
       }
-    ]
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0060",
@@ -2810,7 +3000,9 @@
     "sources": [
       "https://loc.gov/pictures/item/al1112/",
       "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf",
-      "https://tavm.omeka.net/items/show/663"
+      "https://tavm.omeka.net/items/show/663",
+      "https://tavm.omeka.net/items/show/109",
+      "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf#page=1"
     ],
     "locationRole": "associated",
     "coordinates": [
@@ -2831,7 +3023,7 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1700%20AND%20st_name%20LIKE%20'%25HOLT%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
         "coordinatePrecision": "Documented industrial property · individual structure not pinpointed",
         "precisionClass": "site",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.23658,-87.505909"
+        "propertyId": "central-foundry-holt"
       }
     ],
     "defendants": [],
@@ -2839,30 +3031,31 @@
     "incidentSource": "https://loc.gov/pictures/item/al1112/",
     "category": "business",
     "tags": [
-      "business"
+      "business",
+      "landmark"
     ],
     "datePrecision": "documentary-year",
     "editorialStatus": "published",
-    "media": [
+    "media": [],
+    "historicalPhotos": [
       {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://loc.gov/pictures/item/al1112/",
-        "rights": "Consult archive for reproduction rights; linked only"
+        "title": "Holt foundry operating",
+        "dateLabel": "1904",
+        "attribution": "Tuscaloosa Area Virtual Museum",
+        "archiveUrl": "https://tavm.omeka.net/items/show/109",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
       },
       {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf",
-        "rights": "Consult archive for reproduction rights; linked only"
-      },
-      {
-        "kind": "archive-record",
-        "title": "Historical archive record",
-        "url": "https://tavm.omeka.net/items/show/663",
-        "rights": "Consult archive for reproduction rights; linked only"
+        "title": "Aerial view of the foundry grounds",
+        "dateLabel": "HAER survey; not a 1901 photograph",
+        "attribution": "Historic American Engineering Record / Library of Congress",
+        "archiveUrl": "https://www.loc.gov/resource/hhh.al1112.photos/?sp=8",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
       }
-    ]
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0061",
@@ -2873,7 +3066,7 @@
     ],
     "location": "Holt, Tuscaloosa County",
     "status": "lead",
-    "summary": "Residents of unincorporated Holt challenged Tuscaloosa’s exercise of some municipal powers beyond its city limits while Holt residents could not vote in city elections. The U.S. Supreme Court rejected that constitutional challenge in 1978. The marker identifies the community at issue, not a courthouse or meeting place.",
+    "summary": "Residents of unincorporated Holt challenged Tuscaloosa’s exercise of some municipal powers beyond its city limits while Holt residents could not vote in city elections. The U.S. Supreme Court rejected that constitutional challenge in 1978. The marker identifies the community at issue, not a courthouse or meeting place. The dispute illustrates the difference between private residents’ representation and a nearby municipality’s authority. It is a community-wide legal story, not a confirmed court or meeting-site destination.",
     "sources": [
       "https://www.govinfo.gov/content/pkg/USREPORTS-439/pdf/USREPORTS-439-60.pdf#page=1",
       "https://www.oyez.org/cases/1978/77-515"
@@ -2906,7 +3099,9 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "researchNote": "Read the Supreme Court decision for the historical jurisdiction and its limits; the 1978 ruling is not a statement of present-day boundaries or current rules.",
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0063",
@@ -2957,7 +3152,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0064",
@@ -3000,7 +3196,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0065",
@@ -3015,7 +3212,8 @@
     "sources": [
       "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150",
       "https://labor.alabama.gov/Inspections/Mining/Directory_of_Mine_Maps_2013.pdf#page=108",
-      "https://storymaps.arcgis.com/stories/a6b768ed2ca5414c8de03cf686d69d36"
+      "https://storymaps.arcgis.com/stories/a6b768ed2ca5414c8de03cf686d69d36",
+      "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=80"
     ],
     "locationRole": "associated",
     "coordinates": null,
@@ -3033,18 +3231,39 @@
         "referenceLabel": "Kellerman, Tuscaloosa County",
         "referencePrecision": "Community reference · not a mine shaft",
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/121109",
-        "precisionClass": "locality"
+        "precisionClass": "locality",
+        "propertyId": "kellerman-town"
       }
     ],
     "defendants": [],
     "incidentSource": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150",
     "category": "business",
     "tags": [
-      "business"
+      "business",
+      "lost"
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Historic Kellerman aerial imagery",
+        "dateLabel": "1938",
+        "attribution": "Joshua Byrd’s Auburn University at Montgomery thesis",
+        "archiveUrl": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=80",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "then"
+      },
+      {
+        "title": "Town layout reconstructed from records",
+        "dateLabel": "2021 research; not an original photograph",
+        "attribution": "Joshua Byrd / ArcGIS StoryMaps",
+        "archiveUrl": "https://storymaps.arcgis.com/stories/a6b768ed2ca5414c8de03cf686d69d36",
+        "rights": "Archive link only; reuse terms not verified",
+        "phase": "later"
+      }
+    ],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0066",
@@ -3092,7 +3311,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0067",
@@ -3144,7 +3364,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0068",
@@ -3195,7 +3416,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0069",
@@ -3241,8 +3463,9 @@
       "Highway 69 South"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0070",
@@ -3291,8 +3514,9 @@
       "Highway 69 South"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0071",
@@ -3342,7 +3566,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0072",
@@ -3394,7 +3619,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0073",
@@ -3442,8 +3668,9 @@
       "Highway 69 South"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0074",
@@ -3494,7 +3721,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0075",
@@ -3545,7 +3773,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0076",
@@ -3595,8 +3824,9 @@
       "Highway 69 South"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0077",
@@ -3626,8 +3856,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1615+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2339965,-87.540456"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3643,7 +3872,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0078",
@@ -3671,8 +3901,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9916+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.170382,-87.403513"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3689,7 +3918,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0079",
@@ -3717,8 +3947,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D3212+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.1797513,-87.5257124"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3735,7 +3964,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0080",
@@ -3763,8 +3993,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15301+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.170255,-87.342896"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3781,7 +4010,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0081",
@@ -3809,8 +4039,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D4419+AND+fullrdname+LIKE+%27%2543%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2515067,-87.6028232"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3827,7 +4056,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0082",
@@ -3855,8 +4085,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6520+AND+fullrdname+LIKE+%27%25HARGROVE%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.1465126,-87.4732539"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3873,7 +4102,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0083",
@@ -3901,8 +4131,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11573+AND+fullrdname+LIKE+%27%2582%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.090074,-87.457836"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3919,7 +4148,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0084",
@@ -3949,8 +4179,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D220+AND+fullrdname+LIKE+%27%25BRYANT%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact historical incident address · county address point",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2057834,-87.533814"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -3966,7 +4195,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0085",
@@ -3996,8 +4226,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1855+AND+fullrdname+LIKE+%27%25FAIRLAWN%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact documented facility address · release point not specified",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.201414,-87.610285"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -4013,7 +4242,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0086",
@@ -4044,8 +4274,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1855+AND+fullrdname+LIKE+%27%25FAIRLAWN%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
         "coordinatePrecision": "Exact documented facility address · on-site location not plotted",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.201414,-87.610285"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -4062,7 +4291,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0087",
@@ -4124,7 +4354,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "review",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0088",
@@ -4168,7 +4399,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0089",
@@ -4210,7 +4442,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0090",
@@ -4240,8 +4473,7 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D205+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
         "coordinatePrecision": "Exact historical branch address · FDIC records and county GIS",
-        "precisionClass": "address",
-        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2336486,-87.5375433"
+        "precisionClass": "address"
       }
     ],
     "coordinates": [
@@ -4257,7 +4489,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0091",
@@ -4318,7 +4551,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0092",
@@ -4380,7 +4614,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0093",
@@ -4438,7 +4673,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0094",
@@ -4496,7 +4732,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0095",
@@ -4554,7 +4791,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0096",
@@ -4611,8 +4849,9 @@
       "N2243M"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0097",
@@ -4662,8 +4901,9 @@
       "MIA00LA114"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0098",
@@ -4721,8 +4961,9 @@
       "N4405E"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0099",
@@ -4775,7 +5016,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0100",
@@ -4833,7 +5075,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0101",
@@ -4890,8 +5133,9 @@
       "ATL83LA148"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0102",
@@ -4949,7 +5193,8 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0103",
@@ -5004,8 +5249,9 @@
       "N9234U"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0104",
@@ -5060,8 +5306,9 @@
       "N8172M"
     ],
     "datePrecision": "year",
-    "editorialStatus": "review",
-    "media": []
+    "editorialStatus": "research",
+    "media": [],
+    "lastVerified": "2026-12-18"
   },
   {
     "id": "bs-0105",
@@ -5116,6 +5363,7 @@
     ],
     "datePrecision": "year",
     "editorialStatus": "published",
-    "media": []
+    "media": [],
+    "lastVerified": "2026-12-18"
   }
 ]

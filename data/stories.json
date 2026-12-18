@@ -38,7 +38,9 @@
           "https://npgallery.nps.gov/AssetDetail/NRIS/79000404",
           "https://civilrightstuscaloosa.org/trail/stop-2/",
           "https://eji.org/news/eji-dedicates-marker-for-lynching-victims-in-tuscaloosa-alabama/"
-        ]
+        ],
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20699614,-87.57350694"
       },
       {
         "label": "First Presbyterian Church grounds",
@@ -55,11 +57,39 @@
         "propertySources": [
           "https://tavm.omeka.net/items/show/520",
           "https://pcusa.org/es/congregation/first-church-tuscaloosa-al"
-        ]
+        ],
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2053156,-87.5673498"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://civilrightstuscaloosa.org/trail/stop-2/"
+    "incidentSource": "https://civilrightstuscaloosa.org/trail/stop-2/",
+    "category": "civil_rights",
+    "tags": [
+      "civil_rights"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": [
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://tavm.omeka.net/items/show/1983",
+        "rights": "Consult archive for reproduction rights; linked only"
+      },
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://tavm.omeka.net/items/show/520",
+        "rights": "Consult archive for reproduction rights; linked only"
+      },
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://npgallery.nps.gov/AssetDetail/NRIS/79000404",
+        "rights": "Consult archive for reproduction rights; linked only"
+      }
+    ]
   },
   {
     "id": "bs-0002",
@@ -104,10 +134,18 @@
           "https://tuscaloosathread.com/fire-contained-daves-crimson-bar-tuscaloosa/"
         ],
         "coordinatePrecision": "Commercial business map listing; not exact incident point",
-        "coordinateSource": "https://restaurantguru.com/Crimson-Bar-Tuscaloosa"
+        "coordinateSource": "https://restaurantguru.com/Crimson-Bar-Tuscaloosa",
+        "precisionClass": "site"
       }
     ],
-    "incidentSource": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder"
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0003",
@@ -140,11 +178,19 @@
         "coordinatePrecision": "Intersection vicinity · public corner, not the point where Johnson was struck",
         "propertySources": [
           "https://www.alabcboard.gov/node/47651321"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.wbrc.com/story/26794287/man-sentenced-to-30-years-for-manslaughter-in-ua-grad-students-death/"
+    "incidentSource": "https://www.wbrc.com/story/26794287/man-sentenced-to-30-years-for-manslaughter-in-ua-grad-students-death/",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0004",
@@ -165,11 +211,19 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html"
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0005",
@@ -190,11 +244,19 @@
         "location": "Tuscaloosa County",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html"
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0006",
@@ -215,11 +277,19 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html"
+        "source": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0007",
@@ -240,11 +310,19 @@
         "location": "Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0008",
@@ -273,12 +351,20 @@
         ],
         "referenceLabel": "Bucksville",
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/157903",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referencePrecision": "Locality reference only; street/block or incident point not established",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
     "incidentSource": "https://hallapproved.com/al/cases/appeals/1978/1701094/",
-    "caseStatus": "The first conviction was reversed and remanded. A later appeal affirmed the conviction after retrial. The trading post address is still unverified."
+    "caseStatus": "The first conviction was reversed and remanded. A later appeal affirmed the conviction after retrial. The trading post address is still unverified.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0009",
@@ -327,13 +413,22 @@
           "https://dinehere.us/AL/Tuscaloosa"
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6571+AND+%28st_name+LIKE+%27%2569%25%27+OR+fullrdname+LIKE+%27%2569%25%27%29&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Commercial street address · suite and exact incident point not pinned"
+        "coordinatePrecision": "Commercial street address · suite and exact incident point not pinned",
+        "precisionClass": "site"
       }
     ],
     "keywords": [
       "Highway 69 South"
     ],
-    "incidentSource": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
+    "category": "homicide",
+    "tags": [
+      "homicide",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0010",
@@ -367,11 +462,19 @@
         "propertySources": [
           "https://www.hilton.com/en/hotels/tclrtes-embassy-suites-tuscaloosa-alabama-downtown/",
           "https://mapcarta.com/W338386950"
-        ]
+        ],
+        "precisionClass": "site"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/"
+    "incidentSource": "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0011",
@@ -400,12 +503,20 @@
         ],
         "source": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2720TH%27+AND+st_postyp%3D%27ST%27+AND+add_number+BETWEEN+3000+AND+3099&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address"
+        "coordinatePrecision": "Street block · approximate center, not an individual address",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/",
-    "editorialReview": "Brief recent report without developed place history."
+    "editorialReview": "Brief recent report without developed place history.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0012",
@@ -434,12 +545,20 @@
         ],
         "source": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2735TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+600+AND+699&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address"
+        "coordinatePrecision": "Street block · approximate center, not an individual address",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/",
-    "editorialReview": "Brief recent report without developed place history."
+    "editorialReview": "Brief recent report without developed place history.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0013",
@@ -468,12 +587,20 @@
         ],
         "source": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27HERMAN%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address"
+        "coordinatePrecision": "Street block · approximate center, not an individual address",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/",
-    "editorialReview": "Brief recent report without developed place history."
+    "editorialReview": "Brief recent report without developed place history.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0014",
@@ -503,12 +630,20 @@
         ],
         "source": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25REECE%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address"
+        "coordinatePrecision": "Street block · approximate center, not an individual address",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/",
-    "editorialReview": "Brief recent report; shared block is not a particular venue."
+    "editorialReview": "Brief recent report; shared block is not a particular venue.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0015",
@@ -544,11 +679,19 @@
         "propertySources": [
           "https://patch.com/alabama/tuscaloosa/one-dead-following-shooting-greensboro-avenue",
           "https://alison.legislature.state.al.us/files/pdf/eopa/audit_reports/25_x_3_25X-003-Lease%20Report.pdf#page=308"
-        ]
+        ],
+        "precisionClass": "address"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://tuscaloosathread.com/greensboro-avenue-shooting/"
+    "incidentSource": "https://tuscaloosathread.com/greensboro-avenue-shooting/",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0016",
@@ -577,12 +720,20 @@
         ],
         "source": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%272ND%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir+IS+NULL+AND+add_number+BETWEEN+3100+AND+3199&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address"
+        "coordinatePrecision": "Street block · approximate center, not an individual address",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/",
-    "editorialReview": "Brief recent report without developed place history."
+    "editorialReview": "Brief recent report without developed place history.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0017",
@@ -611,12 +762,20 @@
         ],
         "source": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25JOYCE%25%27+AND+add_number+BETWEEN+3400+AND+3499&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address. Reporting uses “Lane”; the county lists “Avenue” for this block."
+        "coordinatePrecision": "Street block · approximate center, not an individual address. Reporting uses “Lane”; the county lists “Avenue” for this block.",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/",
-    "editorialReview": "Recent case; current card needs more historical context."
+    "editorialReview": "Recent case; current card needs more historical context.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0018",
@@ -645,12 +804,20 @@
         ],
         "source": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25REECE%25%27+AND+add_number+BETWEEN+2200+AND+2299&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address"
+        "coordinatePrecision": "Street block · approximate center, not an individual address",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/",
-    "editorialReview": "Brief recent report; shared block is not a particular venue."
+    "editorialReview": "Brief recent report; shared block is not a particular venue.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0019",
@@ -679,11 +846,19 @@
         ],
         "source": "https://www.tcsoal.org/solve-crime/cold-cases",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'BONE%20CAMP'%20AND%20add_number%20BETWEEN%2012000%20AND%2012999&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Road segment · representative center of current addresses in the sheriff’s reported range; not an individual property"
+        "coordinatePrecision": "Road segment · representative center of current addresses in the sheriff’s reported range; not an individual property",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0020",
@@ -712,11 +887,19 @@
         ],
         "source": "https://www.tcsoal.org/solve-crime/cold-cases",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name+LIKE+%27%25MILL+TRACE%25%27&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Subdivision vicinity · not the individual residence"
+        "coordinatePrecision": "Subdivision vicinity · not the individual residence",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0021",
@@ -737,11 +920,19 @@
         "location": "US Highway 43, Northport",
         "status": "lead",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0022",
@@ -775,11 +966,19 @@
         "coordinatePrecision": "Creek-mouth vicinity · the precise recovery point is unverified",
         "propertySources": [
           "https://topoquest.com/map/usgs-24k/alabama/coker/9482"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0023",
@@ -812,7 +1011,8 @@
           "https://calendar.ua.edu/martha_parham_hall"
         ],
         "coordinateSource": "https://comm.sl.ua.edu/about/contact-us/",
-        "coordinatePrecision": "University-linked Google Maps building point; not exact incident point"
+        "coordinatePrecision": "University-linked Google Maps building point; not exact incident point",
+        "precisionClass": "site"
       },
       {
         "label": "Woods Quad",
@@ -825,7 +1025,8 @@
         "propertySources": [
           "https://patch.com/alabama/tuscaloosa/how-unsolved-murder-spawned-tuscaloosa-metro-homicide-unit"
         ],
-        "coordinatePrecision": "Not mapped · intended destination, not a confirmed visit"
+        "coordinatePrecision": "Not mapped · intended destination, not a confirmed visit",
+        "precisionClass": "locality"
       },
       {
         "label": "Recovery area",
@@ -833,12 +1034,20 @@
         "location": "Flatwoods Road vicinity, Northport — recovery location requires further verification",
         "status": "lead",
         "coordinates": null,
-        "source": "https://www.tcsoal.org/solve-crime/cold-cases"
+        "source": "https://www.tcsoal.org/solve-crime/cold-cases",
+        "precisionClass": "locality"
       }
     ],
     "caseStatus": "Unsolved; sheriff reports no arrest.",
     "defendants": [],
-    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0024",
@@ -866,11 +1075,19 @@
         ],
         "referenceLabel": "Peterson",
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/152878",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referencePrecision": "Locality reference only; street/block or incident point not established",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher"
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0025",
@@ -898,11 +1115,19 @@
         ],
         "referenceLabel": "Alabama 216, Tuscaloosa County side",
         "referenceSource": "https://www.openstreetmap.org/node/64336902",
-        "referencePrecision": "Road-corridor reference only · not the property or an inferred direction from I‑59/20"
+        "referencePrecision": "Road-corridor reference only · not the property or an inferred direction from I‑59/20",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0026",
@@ -938,11 +1163,19 @@
         "propertySources": [
           "https://tavm.omeka.net/items/show/2595",
           "https://assets.caboosecms.com/media/556943_cultural-analysis-and-future-growth.pdf?1536691911=#page=44"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1844"
+    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1844",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0027",
@@ -971,12 +1204,20 @@
         ],
         "source": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2720TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number+BETWEEN+5500+AND+5599&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
-        "coordinatePrecision": "Street block · approximate center, not an individual address"
+        "coordinatePrecision": "Street block · approximate center, not an individual address",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa",
-    "editorialReview": "Early investigation report without developed place history."
+    "editorialReview": "Early investigation report without developed place history.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0028",
@@ -1007,11 +1248,19 @@
         "source": "https://books.google.com/books?id=DDQdAAAAIBAJ&pg=PA1&vq=Austin",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%27ARLINGTON%27+AND+st_postyp%3D%27DR%27&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
         "coordinatePrecision": "Street vicinity · approximate Hargrove–Arlington junction; exact storefront unverified",
-        "propertySources": []
+        "propertySources": [],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://openjurist.org/640/so2d/982/mcwilliams-v-state-1797431"
+    "incidentSource": "https://openjurist.org/640/so2d/982/mcwilliams-v-state-1797431",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0029",
@@ -1035,11 +1284,19 @@
         "location": "Skyland Boulevard, Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://books.google.com/books?id=-YM1AAAAIBAJ&pg=PA2&vq=Warehouse%20Groceries"
+        "source": "https://books.google.com/books?id=-YM1AAAAIBAJ&pg=PA2&vq=Warehouse%20Groceries",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0030",
@@ -1074,11 +1331,19 @@
         "propertySources": [
           "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
           "https://books.google.com/books?id=5DgdAAAAIBAJ&pg=PA2&vq=Wilson+359"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0031",
@@ -1102,11 +1367,19 @@
         "location": "Former H. P. Walker & Co. store, Tuscaloosa",
         "status": "lead",
         "coordinates": null,
-        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403"
+        "source": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403"
+    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0032",
@@ -1143,16 +1416,24 @@
           "https://alabamamaps.ua.edu/historicalplaces/text/TuscaloosaText.pdf#page=5",
           "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1563"
         ],
-        "coordinatePrecision": "Historic station vicinity · later surveyed crossing, not the exact 1888 site"
+        "coordinatePrecision": "Historic station vicinity · later surveyed crossing, not the exact 1888 site",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581"
+    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0033",
     "title": "Kyzer homicide case",
-    "year": 1979,
+    "year": 1976,
     "location": "1232 13th Avenue East, Tuscaloosa",
     "status": "verified",
     "summary": "The Alabama Court of Criminal Appeals identifies 1232 Thirteenth Avenue East as the historical address. The county address-point layer matches that street number. The pin identifies the historical address, not the age or identity of any building or occupant there today.",
@@ -1179,7 +1460,8 @@
         "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
         "coordinatePrecision": "Exact historical street address · matched to the county address point",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D%2713TH%27+AND+st_postyp%3D%27AVE%27+AND+st_posdir%3D%27E%27+AND+add_number%3D1232&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326",
-        "historicAddress": "1232 13th Avenue East, Tuscaloosa"
+        "historicAddress": "1232 13th Avenue East, Tuscaloosa",
+        "precisionClass": "address"
       }
     ],
     "defendants": [
@@ -1190,8 +1472,15 @@
         "custodyLookup": "https://www.doc.alabama.gov/inmate/inmate-search/"
       }
     ],
-    "yearLabel": "1979 appeal",
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html"
+    "yearLabel": "1976 incident; 1979 appeal",
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0034",
@@ -1226,11 +1515,19 @@
         "coordinatePrecision": "Street segment · across from former Leland Shopping Center; no storefront confirmed",
         "propertySources": [
           "https://www.tuscaloosa.com/__aws/media/220824_plan_community_tuscaloosaforward.pdf?1510588377=#page=94"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://openjurist.org/56/alaapp/394/rayford-v-state"
+    "incidentSource": "https://openjurist.org/56/alaapp/394/rayford-v-state",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "day",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0035",
@@ -1258,7 +1555,8 @@
         "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html",
         "propertySources": [
           "https://tcba1.wildapricot.org/event-569062"
-        ]
+        ],
+        "precisionClass": "area"
       },
       {
         "label": "Former Supermarket Disco",
@@ -1272,7 +1570,8 @@
         "source": "https://books.google.com/books?id=O0ggAAAAIBAJ&pg=PA15&vq=Supermarket+Disco",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'GREENSBORO'%20AND%20st_postyp%3D'AVE'%20AND%20add_number%20BETWEEN%203700%20AND%203719&outFields=add_number%2Cfullrdname%2Cpost_comm&returnGeometry=true&outSR=4326",
         "coordinatePrecision": "Historical street block · the original paper gives a street number; the current county map does not show that number",
-        "historicAddress": "3710 Greensboro Road, as printed in the Tuscaloosa News"
+        "historicAddress": "3710 Greensboro Road, as printed in the Tuscaloosa News",
+        "precisionClass": "area"
       }
     ],
     "defendants": [
@@ -1289,7 +1588,15 @@
     "keywords": [
       "Highway 69 South"
     ],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0036",
@@ -1321,7 +1628,8 @@
         "propertySources": [
           "https://patch.com/alabama/tuscaloosa/one-dead-following-shooting-greensboro-avenue",
           "https://alison.legislature.state.al.us/files/pdf/eopa/audit_reports/25_x_3_25X-003-Lease%20Report.pdf#page=308"
-        ]
+        ],
+        "precisionClass": "address"
       }
     ],
     "defendants": [],
@@ -1329,7 +1637,14 @@
       33.18025097,
       -87.55146749
     ],
-    "incidentSource": "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/"
+    "incidentSource": "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "day",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0037",
@@ -1351,11 +1666,19 @@
         "location": "U.S. Highway 82 toward Montgomery, Tuscaloosa County",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0038",
@@ -1378,11 +1701,19 @@
         "location": "U.S. Highway 82 toward Montgomery, Tuscaloosa County",
         "status": "lead",
         "coordinates": null,
-        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html"
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0039",
@@ -1411,11 +1742,19 @@
         ],
         "referenceLabel": "New Lexington",
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/search/names/152656",
-        "referencePrecision": "Community reference only · not the abduction or homicide site"
+        "referencePrecision": "Community reference only · not the abduction or homicide site",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1999/cr-93-1931-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1999/cr-93-1931-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0040",
@@ -1443,7 +1782,8 @@
         "coordinatePrecision": "Federal railroad crossing coordinate · not the precise recovery point",
         "propertySources": [
           "https://safetydata.fra.dot.gov/OfficeofSafety/PublicSite/Crossing/XingRangeResults.aspx?MultiPart=Yes&Start=173541&from=000000&n=Previous&numrow=20&to=999999&xing=&xingpos=1&xingstatus=%25&xingtype=3"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
@@ -1453,7 +1793,14 @@
       -87.2999468
     ],
     "status": "area",
-    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0041",
@@ -1480,7 +1827,8 @@
         "coordinatePrecision": "Neighborhood vicinity · old road alignment and exact recovery point not pinned",
         "propertySources": [
           "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-2.21.18.pdf#page=20"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
@@ -1490,7 +1838,14 @@
       -87.5698
     ],
     "status": "area",
-    "incidentSource": "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-i-murder-rev-francis-craven"
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-i-murder-rev-francis-craven",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0042",
@@ -1518,7 +1873,8 @@
         "coordinatePrecision": "Dam vicinity · exact recovery point unverified",
         "propertySources": [
           "https://pubs.usgs.gov/of/1990/0163/ofr19900163.pdf#page=24"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
@@ -1528,7 +1884,14 @@
       -87.483338
     ],
     "status": "area",
-    "incidentSource": "https://www.wbrc.com/story/21797560/alabama-man-charged-in-35-year-old-strangulation/"
+    "incidentSource": "https://www.wbrc.com/story/21797560/alabama-man-charged-in-35-year-old-strangulation/",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0043",
@@ -1564,11 +1927,19 @@
         "propertySources": [
           "https://tavm.omeka.net/items/show/2452",
           "https://www.amtrak.com/stations/tcl"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://patch.com/alabama/tuscaloosa/killer-tossie-king-tuscaloosas-most-prolific-murderer"
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/killer-tossie-king-tuscaloosas-most-prolific-murderer",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0044",
@@ -1601,11 +1972,19 @@
         "coordinatePrecision": "Road-junction reference · exact 1993 recovery spot unverified",
         "propertySources": [
           "https://www.tuscaloosa.com/__aws/media/12245181_s-23-22-royal-pines-longleaf.pdf"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1998/cr-95-1226-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1998/cr-95-1226-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0045",
@@ -1634,12 +2013,20 @@
         ],
         "referenceLabel": "Abernant, Tuscaloosa County",
         "referencePrecision": "Community reference only · no verified incident site",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/112892"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/112892",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
     "incidentSource": "https://www.tcsoal.org/solve-crime/missing-persons",
-    "editorialReview": "Missing-person research, not a documented visit location."
+    "editorialReview": "Missing-person research, not a documented visit location.",
+    "category": "missing",
+    "tags": [
+      "missing"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0046",
@@ -1670,7 +2057,8 @@
         ],
         "coordinateSource": "https://www.hmdb.org/m.asp?m=35679",
         "coordinatePrecision": "Historic river approach · one part of the affected area",
-        "propertySources": []
+        "propertySources": [],
+        "precisionClass": "area"
       },
       {
         "label": "Ralph community",
@@ -1684,7 +2072,8 @@
         ],
         "referenceLabel": "Ralph, Tuscaloosa County",
         "referencePrecision": "Community reference along reported route · not a surveyed touchdown point",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153104"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153104",
+        "precisionClass": "locality"
       },
       {
         "label": "Fosters community",
@@ -1698,7 +2087,8 @@
         ],
         "referenceLabel": "Fosters, Tuscaloosa County",
         "referencePrecision": "Community reference along reported route · not a surveyed touchdown point",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/156372"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/156372",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
@@ -1707,7 +2097,27 @@
       "Ralph",
       "Fosters"
     ],
-    "incidentSource": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42"
+    "incidentSource": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42",
+    "category": "weather",
+    "tags": [
+      "weather"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": [
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42",
+        "rights": "Consult archive for reproduction rights; linked only"
+      },
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://tavm.omeka.net/items/show/1263",
+        "rights": "Consult archive for reproduction rights; linked only"
+      }
+    ]
   },
   {
     "id": "bs-0047",
@@ -1739,11 +2149,19 @@
         ],
         "coordinateSource": "https://www.openstreetmap.org/way/455440039",
         "coordinatePrecision": "Nearby public landmark · not the shaft or marker position",
-        "propertySources": []
+        "propertySources": [],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.alabamahistory.net/copy-of-tallapoosa"
+    "incidentSource": "https://www.alabamahistory.net/copy-of-tallapoosa",
+    "category": "industrial",
+    "tags": [
+      "industrial"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0048",
@@ -1777,11 +2195,20 @@
         "coordinatePrecision": "Documented public park · park reference at historic site",
         "propertySources": [
           "https://www.loc.gov/item/2010637729/"
-        ]
+        ],
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.207619,-87.574451"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://tavm.omeka.net/items/show/540"
+    "incidentSource": "https://tavm.omeka.net/items/show/540",
+    "category": "fire",
+    "tags": [
+      "fire"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0049",
@@ -1812,11 +2239,20 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2621%20AND%20st_name%3D'STILLMAN'&outFields=fullrdname&returnGeometry=true&outSR=4326",
         "coordinatePrecision": "Documented incident building · church address point",
-        "propertySources": []
+        "propertySources": [],
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20471084,-87.57046613"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm"
+    "incidentSource": "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
+    "category": "civil_rights",
+    "tags": [
+      "civil_rights"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0050",
@@ -1847,11 +2283,20 @@
         ],
         "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
         "coordinateSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
-        "coordinatePrecision": "University plaque coordinates · historic Rotunda footprint not surveyed for this map"
+        "coordinatePrecision": "University plaque coordinates · historic Rotunda footprint not surveyed for this map",
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.211467,-87.546183"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83"
+    "incidentSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
+    "category": "fire",
+    "tags": [
+      "fire"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0051",
@@ -1883,11 +2328,20 @@
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D12972%20AND%20st_name%20LIKE%20'%25LOCK%2017%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
         "coordinatePrecision": "Documented industrial address · underground site not plotted",
-        "propertySources": []
+        "propertySources": [],
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.280832,-87.304799"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://arlweb.msha.gov/fatals/2001/jwr5/jwr5home.htm"
+    "incidentSource": "https://arlweb.msha.gov/fatals/2001/jwr5/jwr5home.htm",
+    "category": "industrial",
+    "tags": [
+      "industrial"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0052",
@@ -1921,7 +2375,9 @@
         "coordinatePrecision": "Documented storm damage site · marina address point",
         "propertySources": [
           "https://www.eaglecovemarine.com/location"
-        ]
+        ],
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.251398,-87.428562"
       }
     ],
     "defendants": [],
@@ -1930,7 +2386,14 @@
       "Holt",
       "Cottondale"
     ],
-    "incidentSource": "https://www.weather.gov/bmx/event_04272011tuscbirm"
+    "incidentSource": "https://www.weather.gov/bmx/event_04272011tuscbirm",
+    "category": "weather",
+    "tags": [
+      "weather"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0053",
@@ -1961,11 +2424,26 @@
         ],
         "coordinateSource": "https://www.hmdb.org/m.asp?m=35679",
         "coordinatePrecision": "Shared riverfront reference · see USGS for flood extent",
-        "propertySources": []
+        "propertySources": [],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://pubs.usgs.gov/publication/ofr811057"
+    "incidentSource": "https://pubs.usgs.gov/publication/ofr811057",
+    "category": "weather",
+    "tags": [
+      "weather"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": [
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://tavm.omeka.net/items/show/546",
+        "rights": "Consult archive for reproduction rights; linked only"
+      }
+    ]
   },
   {
     "id": "bs-0054",
@@ -1996,11 +2474,19 @@
         ],
         "source": "https://patch.com/alabama/tuscaloosa/suspect-claims-self-defense-2019-shooting-death-tpd-investigator",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1709%20AND%20st_name%3D'33RD'&outFields=fullrdname&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Exact historical incident address · matched to the county address point"
+        "coordinatePrecision": "Exact historical incident address · matched to the county address point",
+        "precisionClass": "address"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://patch.com/alabama/tuscaloosa/suspect-claims-self-defense-2019-shooting-death-tpd-investigator"
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/suspect-claims-self-defense-2019-shooting-death-tpd-investigator",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0055",
@@ -2038,7 +2524,8 @@
         "location": "Englewood Village shopping-center vicinity",
         "source": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=7",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Shopping-center vicinity · current building footprint not established as the 2000 structure"
+        "coordinatePrecision": "Shopping-center vicinity · current building footprint not established as the 2000 structure",
+        "precisionClass": "area"
       },
       {
         "label": "Surveyed track start, west of Hull",
@@ -2052,7 +2539,8 @@
         ],
         "referenceLabel": "Surveyed track start, west of Hull",
         "referenceSource": "https://www.weather.gov/bmx/tornadodb_2000",
-        "referencePrecision": "NWS surveyed track endpoint · not a damage address or visit destination"
+        "referencePrecision": "NWS surveyed track endpoint · not a damage address or visit destination",
+        "precisionClass": "locality"
       },
       {
         "label": "Surveyed track end, east-northeast of Cottondale",
@@ -2066,14 +2554,23 @@
         ],
         "referenceLabel": "Surveyed track end, east-northeast of Cottondale",
         "referenceSource": "https://www.weather.gov/bmx/tornadodb_2000",
-        "referencePrecision": "NWS surveyed track endpoint · not a damage address or visit destination"
+        "referencePrecision": "NWS surveyed track endpoint · not a damage address or visit destination",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
     "keywords": [
       "Highway 69 South"
     ],
-    "incidentSource": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=7"
+    "incidentSource": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=7",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0056",
@@ -2107,7 +2604,8 @@
         "location": "Hull station road crossing",
         "source": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
         "coordinateSource": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
-        "coordinatePrecision": "Historic surveyed track crossing · not a current station building"
+        "coordinatePrecision": "Historic surveyed track crossing · not a current station building",
+        "precisionClass": "area"
       },
       {
         "label": "Crossing north of the Englewood station sign",
@@ -2120,7 +2618,8 @@
         "location": "Crossing north of the Englewood station sign",
         "source": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
         "coordinateSource": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
-        "coordinatePrecision": "Historic surveyed railway point · not the sign or station footprint"
+        "coordinatePrecision": "Historic surveyed railway point · not the sign or station footprint",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
@@ -2129,7 +2628,15 @@
       "Highway 69 South"
     ],
     "incidentSource": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
-    "editorialReview": "Surveyed crossings without a developed story about the places or people."
+    "editorialReview": "Surveyed crossings without a developed story about the places or people.",
+    "category": "railroad",
+    "tags": [
+      "railroad",
+      "Highway 69 South"
+    ],
+    "datePrecision": "documentary-year",
+    "editorialStatus": "research",
+    "media": []
   },
   {
     "id": "bs-0057",
@@ -2161,11 +2668,19 @@
         ],
         "referenceLabel": "Vance community",
         "referencePrecision": "Locality reference only · battlefield footprint unverified",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/158947"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/158947",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.hmdb.org/m.asp?m=215683"
+    "incidentSource": "https://www.hmdb.org/m.asp?m=215683",
+    "category": "military",
+    "tags": [
+      "military"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0058",
@@ -2200,7 +2715,9 @@
         "location": "Mercedes-Benz plant campus, 1 Mercedes Drive",
         "source": "https://mbusi.com/about/corporate-info/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1%20AND%20st_name%20LIKE%20'%25MERCEDES%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Documented industrial campus · site address point"
+        "coordinatePrecision": "Documented industrial campus · site address point",
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.184965,-87.260224"
       },
       {
         "label": "Mercedes-Benz Visitor Center and Museum",
@@ -2213,11 +2730,20 @@
           -87.250949
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11%20AND%20st_name%3D%27MERCEDES%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Documented visitor center address · not the production site"
+        "coordinatePrecision": "Documented visitor center address · not the production site",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.189954,-87.250949"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://mbusi.com/about/corporate-info/"
+    "incidentSource": "https://mbusi.com/about/corporate-info/",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0059",
@@ -2249,12 +2775,27 @@
         ],
         "referenceLabel": "Cottondale, Tuscaloosa County",
         "referencePrecision": "Community reference · factory footprint still unverified",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116690"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116690",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
     "yearLabel": "1897 company organized",
-    "incidentSource": "https://tavm.omeka.net/items/show/276"
+    "incidentSource": "https://tavm.omeka.net/items/show/276",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "datePrecision": "documentary-year",
+    "editorialStatus": "published",
+    "media": [
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://tavm.omeka.net/items/show/276",
+        "rights": "Consult archive for reproduction rights; linked only"
+      }
+    ]
   },
   {
     "id": "bs-0060",
@@ -2288,12 +2829,40 @@
         "location": "Former foundry grounds, 1700 Holt Road NE",
         "source": "https://loc.gov/pictures/item/al1112/",
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1700%20AND%20st_name%20LIKE%20'%25HOLT%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Documented industrial property · individual structure not pinpointed"
+        "coordinatePrecision": "Documented industrial property · individual structure not pinpointed",
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.23658,-87.505909"
       }
     ],
     "defendants": [],
     "yearLabel": "1901 site history begins",
-    "incidentSource": "https://loc.gov/pictures/item/al1112/"
+    "incidentSource": "https://loc.gov/pictures/item/al1112/",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "datePrecision": "documentary-year",
+    "editorialStatus": "published",
+    "media": [
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://loc.gov/pictures/item/al1112/",
+        "rights": "Consult archive for reproduction rights; linked only"
+      },
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf",
+        "rights": "Consult archive for reproduction rights; linked only"
+      },
+      {
+        "kind": "archive-record",
+        "title": "Historical archive record",
+        "url": "https://tavm.omeka.net/items/show/663",
+        "rights": "Consult archive for reproduction rights; linked only"
+      }
+    ]
   },
   {
     "id": "bs-0061",
@@ -2324,12 +2893,20 @@
         ],
         "referenceLabel": "Holt, Tuscaloosa County",
         "referencePrecision": "Community reference · no individual venue implied",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/120295"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/120295",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
     "incidentSource": "https://www.govinfo.gov/content/pkg/USREPORTS-439/pdf/USREPORTS-439-60.pdf#page=1",
-    "editorialReview": "Strong civic and legal history, but no documented public venue. Consider a story-only entry."
+    "editorialReview": "Strong civic and legal history, but no documented public venue. Consider a story-only entry.",
+    "category": "civil_rights",
+    "tags": [
+      "civil_rights"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0063",
@@ -2368,11 +2945,19 @@
         "propertySources": [
           "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-20110216.pdf#page=13",
           "https://www.wbrc.com/story/19968931/tuscaloosa-police-solve-25-year-old-cold-case/"
-        ]
+        ],
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.wbrc.com/story/19968931/tuscaloosa-police-solve-25-year-old-cold-case/"
+    "incidentSource": "https://www.wbrc.com/story/19968931/tuscaloosa-police-solve-25-year-old-cold-case/",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0064",
@@ -2402,12 +2987,20 @@
         ],
         "referenceLabel": "Samantha, Tuscaloosa County",
         "referencePrecision": "Community reference · private residence not plotted",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/157010"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/157010",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
     "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1974/304-so-2d-911-0.html",
-    "editorialReview": "Appellate case without a developed place narrative or public venue."
+    "editorialReview": "Appellate case without a developed place narrative or public venue.",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0065",
@@ -2439,11 +3032,19 @@
         ],
         "referenceLabel": "Kellerman, Tuscaloosa County",
         "referencePrecision": "Community reference · not a mine shaft",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/121109"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/121109",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150"
+    "incidentSource": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150",
+    "category": "business",
+    "tags": [
+      "business"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0066",
@@ -2478,11 +3079,20 @@
         ],
         "referenceLabel": "Hull, Tuscaloosa County",
         "referencePrecision": "Hull locality only · buildings not located",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/159826"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/159826",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.weather.gov/index.php/bmx/tornadodb_1904"
+    "incidentSource": "https://www.weather.gov/index.php/bmx/tornadodb_1904",
+    "category": "weather",
+    "tags": [
+      "weather",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0067",
@@ -2519,12 +3129,22 @@
           -87.5859302
         ],
         "coordinatePrecision": "Exact historical incident address · storefront address point",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15239%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15239%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.0413574,-87.5859302"
       }
     ],
     "defendants": [],
     "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
-    "editorialReview": "Consider grouping with the other locations in the federal robbery case."
+    "editorialReview": "Consider grouping with the other locations in the federal robbery case.",
+    "category": "robbery",
+    "tags": [
+      "robbery",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0068",
@@ -2560,12 +3180,22 @@
           -87.5461342
         ],
         "coordinatePrecision": "Exact historical incident address · storefront address point",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D7836%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D7836%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.1355204,-87.5461342"
       }
     ],
     "defendants": [],
     "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
-    "editorialReview": "Consider grouping with the other locations in the federal robbery case."
+    "editorialReview": "Consider grouping with the other locations in the federal robbery case.",
+    "category": "robbery",
+    "tags": [
+      "robbery",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0069",
@@ -2598,12 +3228,21 @@
         ],
         "referenceLabel": "Maxwell Loop Road, Tuscaloosa County",
         "referencePrecision": "Road reference only · specific segment not identified",
-        "referenceSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20LOOP%20RD%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "referenceSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20LOOP%20RD%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "locality"
       }
     ],
     "defendants": [],
     "incidentSource": "https://www.wbrc.com/story/23830294/3-suspects-arrested-in-tuscaloosa-co-dog-fighting-bust/",
-    "editorialReview": "Investigation without a documented scene or final outcome; better as a research lead."
+    "editorialReview": "Investigation without a documented scene or final outcome; better as a research lead.",
+    "category": "other_crime",
+    "tags": [
+      "other_crime",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0070",
@@ -2639,12 +3278,21 @@
           -87.55682
         ],
         "coordinatePrecision": "Reported street block · representative point, not a residence",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20CIR%25'%20AND%20add_number%20BETWEEN%201400%20AND%201499&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20CIR%25'%20AND%20add_number%20BETWEEN%201400%20AND%201499&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://www.wbrc.com/2021/06/24/man-shot-tuscaloosa-neighborhood/",
-    "editorialReview": "Brief recent shooting report without a distinctive place history."
+    "editorialReview": "Brief recent shooting report without a distinctive place history.",
+    "category": "other_crime",
+    "tags": [
+      "other_crime",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0071",
@@ -2681,11 +3329,20 @@
           -87.54255
         ],
         "coordinatePrecision": "Reported street block · representative point, not a residence",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'CHAROLAIS'%20AND%20add_number%20BETWEEN%209700%20AND%209799&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'CHAROLAIS'%20AND%20add_number%20BETWEEN%209700%20AND%209799&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://tuscaloosathread.com/police-identify-suspect-mother-son-killed-murder-suicide/"
+    "incidentSource": "https://tuscaloosathread.com/police-identify-suspect-mother-son-killed-murder-suicide/",
+    "category": "homicide",
+    "tags": [
+      "homicide",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0072",
@@ -2723,11 +3380,21 @@
           -87.552888
         ],
         "coordinatePrecision": "Exact documented restaurant suite · county address point",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20fullrdname%20LIKE%20'%2569%20S%20K%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20fullrdname%20LIKE%20'%2569%20S%20K%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.1170496,-87.552888"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://www.wbrc.com/2022/07/17/multiple-people-injured-after-car-crashes-into-tuscaloosa-restaurant/"
+    "incidentSource": "https://www.wbrc.com/2022/07/17/multiple-people-injured-after-car-crashes-into-tuscaloosa-restaurant/",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0073",
@@ -2762,12 +3429,21 @@
           -87.56085
         ],
         "coordinatePrecision": "Reported street block · representative point, not a residence",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25ENGLEWOOD%20DR%25'%20AND%20add_number%20BETWEEN%201800%20AND%201899&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25ENGLEWOOD%20DR%25'%20AND%20add_number%20BETWEEN%201800%20AND%201899&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://patch.com/alabama/tuscaloosa/no-injuries-after-saturday-night-shooting-englewood-drive",
-    "editorialReview": "Brief no-injury incident report without a developed place story."
+    "editorialReview": "Brief no-injury incident report without a developed place story.",
+    "category": "other_crime",
+    "tags": [
+      "other_crime",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0074",
@@ -2804,12 +3480,21 @@
           -87.55497222
         ],
         "coordinatePrecision": "Federal crash-record coordinate · NHTSA FARS case 10376; not a surveyed impact point",
-        "coordinateSource": "https://crashapi.nhtsa.dot.gov/crashes/GetCaseDetails?stateCase=10376&caseYear=2024&state=1&format=json"
+        "coordinateSource": "https://crashapi.nhtsa.dot.gov/crashes/GetCaseDetails?stateCase=10376&caseYear=2024&state=1&format=json",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-identify-woman-killed-hit-run-thursday",
-    "editorialReview": "Well-documented point, but currently a short crash record; consider more context or story-only."
+    "editorialReview": "Well-documented point, but currently a short crash record; consider more context or story-only.",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0075",
@@ -2847,11 +3532,20 @@
           -87.5375071
         ],
         "coordinatePrecision": "Documented incident building · county address point",
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D300%20AND%20st_name%20LIKE%20'%25BOBBY%20MILLER%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D300%20AND%20st_name%20LIKE%20'%25BOBBY%20MILLER%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "precisionClass": "site"
       }
     ],
     "defendants": [],
-    "incidentSource": "https://tuscaloosathread.com/teenager-charged-with-felony-assault-for-shooting-at-tuscaloosa-activity-center/"
+    "incidentSource": "https://tuscaloosathread.com/teenager-charged-with-felony-assault-for-shooting-at-tuscaloosa-activity-center/",
+    "category": "other_crime",
+    "tags": [
+      "other_crime",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0076",
@@ -2888,12 +3582,21 @@
           -87.5607086
         ],
         "coordinatePrecision": "ALDOT milepost 137 · reported vicinity, not impact point",
-        "coordinateSource": "https://services.arcgis.com/LZzQi3xDiclG6XvQ/ArcGIS/rest/services/ALDOT_Mile_Marker/FeatureServer/0/query?f=json&where=Milepost%3D137&geometry=-87.70%2C32.97%2C-87.47%2C33.18&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=RouteId%2CMilepost"
+        "coordinateSource": "https://services.arcgis.com/LZzQi3xDiclG6XvQ/ArcGIS/rest/services/ALDOT_Mile_Marker/FeatureServer/0/query?f=json&where=Milepost%3D137&geometry=-87.70%2C32.97%2C-87.47%2C33.18&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=RouteId%2CMilepost",
+        "precisionClass": "area"
       }
     ],
     "defendants": [],
     "incidentSource": "https://www.wbrc.com/2026/08/14/motorcyclist-killed-when-thrown-bike-tuscaloosa-county-road/",
-    "editorialReview": "Road-fatality report identifies a milepost vicinity, not a distinctive public history destination."
+    "editorialReview": "Road-fatality report identifies a milepost vicinity, not a distinctive public history destination.",
+    "category": "transport",
+    "tags": [
+      "transport",
+      "Highway 69 South"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0077",
@@ -2922,7 +3625,9 @@
           -87.540456
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1615+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2339965,-87.540456"
       }
     ],
     "coordinates": [
@@ -2931,7 +3636,14 @@
     ],
     "locationRole": "incident",
     "defendants": [],
-    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2009/bh052709.htm"
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2009/bh052709.htm",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0078",
@@ -2958,7 +3670,9 @@
           -87.403513
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9916+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.170382,-87.403513"
       }
     ],
     "coordinates": [
@@ -2968,7 +3682,14 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
-    "editorialReview": "Standalone convenience-store robbery is thin; consider a single linked federal case story."
+    "editorialReview": "Standalone convenience-store robbery is thin; consider a single linked federal case story.",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0079",
@@ -2995,7 +3716,9 @@
           -87.5257124
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D3212+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.1797513,-87.5257124"
       }
     ],
     "coordinates": [
@@ -3005,7 +3728,14 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
-    "editorialReview": "Thin standalone attempted robbery; best grouped with the other related locations."
+    "editorialReview": "Thin standalone attempted robbery; best grouped with the other related locations.",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0080",
@@ -3032,7 +3762,9 @@
           -87.342896
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15301+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.170255,-87.342896"
       }
     ],
     "coordinates": [
@@ -3042,7 +3774,14 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
-    "editorialReview": "Thin standalone robbery; best grouped with the other related locations."
+    "editorialReview": "Thin standalone robbery; best grouped with the other related locations.",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0081",
@@ -3069,7 +3808,9 @@
           -87.6028232
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D4419+AND+fullrdname+LIKE+%27%2543%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2515067,-87.6028232"
       }
     ],
     "coordinates": [
@@ -3079,7 +3820,14 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
-    "editorialReview": "Thin standalone store robbery; best grouped with the other related locations."
+    "editorialReview": "Thin standalone store robbery; best grouped with the other related locations.",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0082",
@@ -3106,7 +3854,9 @@
           -87.4732539
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6520+AND+fullrdname+LIKE+%27%25HARGROVE%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.1465126,-87.4732539"
       }
     ],
     "coordinates": [
@@ -3116,7 +3866,14 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
-    "editorialReview": "Thin standalone store robbery; best grouped with the other related locations."
+    "editorialReview": "Thin standalone store robbery; best grouped with the other related locations.",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0083",
@@ -3143,7 +3900,9 @@
           -87.457836
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11573+AND+fullrdname+LIKE+%27%2582%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.090074,-87.457836"
       }
     ],
     "coordinates": [
@@ -3153,7 +3912,14 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
-    "editorialReview": "Thin standalone store robbery; best grouped with the other related locations."
+    "editorialReview": "Thin standalone store robbery; best grouped with the other related locations.",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0084",
@@ -3182,7 +3948,9 @@
           -87.533814
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D220+AND+fullrdname+LIKE+%27%25BRYANT%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact historical incident address · county address point"
+        "coordinatePrecision": "Exact historical incident address · county address point",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2057834,-87.533814"
       }
     ],
     "coordinates": [
@@ -3191,7 +3959,14 @@
     ],
     "locationRole": "incident",
     "defendants": [],
-    "incidentSource": "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-sentenced-20-years-prison-hostage-taking-bank-robbery"
+    "incidentSource": "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-sentenced-20-years-prison-hostage-taking-bank-robbery",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0085",
@@ -3220,7 +3995,9 @@
           -87.610285
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1855+AND+fullrdname+LIKE+%27%25FAIRLAWN%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact documented facility address · release point not specified"
+        "coordinatePrecision": "Exact documented facility address · release point not specified",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.201414,-87.610285"
       }
     ],
     "coordinates": [
@@ -3229,7 +4006,14 @@
     ],
     "locationRole": "incident",
     "defendants": [],
-    "incidentSource": "https://response.epa.gov/site/site_profile.aspx?site_id=8661"
+    "incidentSource": "https://response.epa.gov/site/site_profile.aspx?site_id=8661",
+    "category": "industrial",
+    "tags": [
+      "industrial"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0086",
@@ -3259,7 +4043,9 @@
           -87.610285
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1855+AND+fullrdname+LIKE+%27%25FAIRLAWN%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
-        "coordinatePrecision": "Exact documented facility address · on-site location not plotted"
+        "coordinatePrecision": "Exact documented facility address · on-site location not plotted",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.201414,-87.610285"
       }
     ],
     "coordinates": [
@@ -3269,7 +4055,14 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://www.osha.gov/news/newsreleases/atlanta/20191002",
-    "editorialReview": "Industrial safety record at a restricted site; more historical interpretation needed."
+    "editorialReview": "Industrial safety record at a restricted site; more historical interpretation needed.",
+    "category": "industrial",
+    "tags": [
+      "industrial"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0087",
@@ -3301,7 +4094,8 @@
           -87.60622
         ],
         "coordinateSource": "https://assets.caboosecms.com/media/11658171_amp01-without-appendices---tcl-airport-master-plan-update---draft-final-document-20211202.pdf?1643405103=#page=42",
-        "coordinatePrecision": "Estimated stopping point · NTSB distance along the mapped runway, not touchdown"
+        "coordinatePrecision": "Estimated stopping point · NTSB distance along the mapped runway, not touchdown",
+        "precisionClass": "area"
       }
     ],
     "coordinates": [
@@ -3319,7 +4113,18 @@
       "airplane",
       "DCA19LA070"
     ],
-    "editorialReview": "Non-injury landing accident at a restricted runway; archive rather than visit feature."
+    "editorialReview": "Non-injury landing accident at a restricted runway; archive rather than visit feature.",
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "DCA19LA070"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0088",
@@ -3349,13 +4154,21 @@
         ],
         "referenceLabel": "Biscayne Hills, Tuscaloosa County",
         "referencePrecision": "Neighborhood reference only · field not located",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/147882"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/147882",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "recovery",
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1992/cr-90-421-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1992/cr-90-421-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0089",
@@ -3383,13 +4196,21 @@
         ],
         "referenceLabel": "Flatwoods, Tuscaloosa County",
         "referencePrecision": "Community reference only · residence not plotted",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/148147"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/148147",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
     "defendants": [],
-    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1982/426-so-2d-497-0.html"
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1982/426-so-2d-497-0.html",
+    "category": "homicide",
+    "tags": [
+      "homicide"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0090",
@@ -3418,7 +4239,9 @@
           -87.5375433
         ],
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D205+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Exact historical branch address · FDIC records and county GIS"
+        "coordinatePrecision": "Exact historical branch address · FDIC records and county GIS",
+        "precisionClass": "address",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2336486,-87.5375433"
       }
     ],
     "coordinates": [
@@ -3427,7 +4250,14 @@
     ],
     "locationRole": "incident",
     "defendants": [],
-    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies"
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies",
+    "category": "robbery",
+    "tags": [
+      "robbery"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0091",
@@ -3470,12 +4300,25 @@
         ],
         "referenceLabel": "Burchfield Branch Park area",
         "referencePrecision": "Burchfield Branch Park area · not the water impact or recovery point",
-        "referenceSource": "https://www.recreation.gov/api/camps/campgrounds/233946"
+        "referenceSource": "https://www.recreation.gov/api/camps/campgrounds/233946",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N9160H",
+      "ERA24LA114"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0092",
@@ -3515,7 +4358,9 @@
           -87.599723
         ],
         "coordinatePrecision": "NTSB wreckage coordinates · off-airport crash site",
-        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/93824/pdf#page=6"
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/93824/pdf#page=6",
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.222778,-87.599723"
       }
     ],
     "coordinates": [
@@ -3523,7 +4368,19 @@
       -87.599723
     ],
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N447SA",
+      "ERA16FA289"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0093",
@@ -3560,7 +4417,9 @@
           -87.387496
         ],
         "coordinatePrecision": "NTSB wreckage coordinates · not a street address",
-        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=4"
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=4",
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.45111,-87.387496"
       }
     ],
     "coordinates": [
@@ -3568,7 +4427,18 @@
       -87.387496
     ],
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "helicopter",
+      "N444RS",
+      "ERA14FA396"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0094",
@@ -3608,12 +4478,25 @@
         ],
         "referenceLabel": "Runway 22 end reference",
         "referencePrecision": "Runway 22 end reference · not the wreckage point",
-        "referenceSource": "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1"
+        "referenceSource": "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N424LF",
+      "ERA10FA259"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0095",
@@ -3650,7 +4533,9 @@
           -87.4225
         ],
         "coordinatePrecision": "NTSB impact coordinates · forest crash site",
-        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=7"
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=7",
+        "precisionClass": "site",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.04972,-87.4225"
       }
     ],
     "coordinates": [
@@ -3658,7 +4543,18 @@
       -87.4225
     ],
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N3400J"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0096",
@@ -3695,7 +4591,8 @@
           -87.608152
         ],
         "coordinatePrecision": "NTSB estimated coordinates · exact point not established",
-        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=7"
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=7",
+        "precisionClass": "area"
       }
     ],
     "coordinates": [
@@ -3704,7 +4601,18 @@
     ],
     "locationRole": "incident",
     "defendants": [],
-    "editorialReview": "Non-injury runway excursion; archive rather than visit feature."
+    "editorialReview": "Non-injury runway excursion; archive rather than visit feature.",
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N2243M"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0097",
@@ -3736,13 +4644,26 @@
         "location": "Unidentified construction landfill, Tuscaloosa area",
         "role": "Reported area",
         "status": "area",
-        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/48828/pdf#page=3"
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/48828/pdf#page=3",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
     "defendants": [],
-    "editorialReview": "Non-injury emergency landing with conflicting location evidence."
+    "editorialReview": "Non-injury emergency landing with conflicting location evidence.",
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N75CM",
+      "MIA00LA114"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0098",
@@ -3780,7 +4701,8 @@
           -87.479591
         ],
         "coordinatePrecision": "NTSB estimated location · antenna not independently pinned",
-        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=4"
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=4",
+        "precisionClass": "area"
       }
     ],
     "coordinates": [
@@ -3789,7 +4711,18 @@
     ],
     "locationRole": "incident",
     "defendants": [],
-    "editorialReview": "In-flight antenna strike without injuries; aviation context, not a destination."
+    "editorialReview": "In-flight antenna strike without injuries; aviation context, not a destination.",
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N4405E"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0099",
@@ -3826,12 +4759,23 @@
         ],
         "referenceLabel": "Coaling reference only",
         "referencePrecision": "Coaling reference only · heliport not located",
-        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116314"
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116314",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "helicopter",
+      "N883"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0100",
@@ -3872,12 +4816,24 @@
         ],
         "referenceLabel": "FAA airfield reference only",
         "referencePrecision": "FAA airfield reference only · impact point not documented",
-        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N8121T"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0101",
@@ -3916,13 +4872,26 @@
         ],
         "referenceLabel": "FAA airfield reference only",
         "referencePrecision": "FAA airfield reference only · impact point not documented",
-        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
     "defendants": [],
-    "editorialReview": "Non-injury off-runway landing; airport reference only."
+    "editorialReview": "Non-injury off-runway landing; airport reference only.",
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N7588M",
+      "ATL83LA148"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0102",
@@ -3962,12 +4931,25 @@
         ],
         "referenceLabel": "Modern Runway 04 end reference",
         "referencePrecision": "Modern Runway 04 end reference · historical impact not pinpointed",
-        "referenceSource": "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1"
+        "referenceSource": "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N8210Q",
+      "MIA78FA037"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   },
   {
     "id": "bs-0103",
@@ -4005,13 +4987,25 @@
         ],
         "referenceLabel": "FAA airfield reference only",
         "referencePrecision": "FAA airfield reference only · impact point not documented",
-        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
     "defendants": [],
-    "editorialReview": "Non-injury training landing; airport reference only."
+    "editorialReview": "Non-injury training landing; airport reference only.",
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N9234U"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0104",
@@ -4049,13 +5043,25 @@
         ],
         "referenceLabel": "FAA airfield reference only",
         "referencePrecision": "FAA airfield reference only · impact point not documented",
-        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
     "defendants": [],
-    "editorialReview": "Non-injury training landing; airport reference only."
+    "editorialReview": "Non-injury training landing; airport reference only.",
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N8172M"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "review",
+    "media": []
   },
   {
     "id": "bs-0105",
@@ -4093,11 +5099,23 @@
         ],
         "referenceLabel": "Tuscaloosa airport",
         "referencePrecision": "FAA airfield reference only · exact midair point not established",
-        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83",
+        "precisionClass": "locality"
       }
     ],
     "coordinates": null,
     "locationRole": "incident",
-    "defendants": []
+    "defendants": [],
+    "tags": [
+      "aviation",
+      "Aviation",
+      "aircraft accident",
+      "airplane",
+      "N8JL",
+      "N722DK"
+    ],
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "media": []
   }
 ]

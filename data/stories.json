@@ -12,8 +12,8 @@
     ],
     "locationRole": "associated",
     "coordinates": [
-      33.207166666666666,
-      -87.57348333333333
+      33.20699614,
+      -87.57350694
     ],
     "locations": [
       {
@@ -22,12 +22,12 @@
         "location": "2803 6th Street, Tuscaloosa",
         "status": "site",
         "coordinates": [
-          33.207166666666666,
-          -87.57348333333333
+          33.20699614,
+          -87.57350694
         ],
-        "source": "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/",
-        "coordinatePrecision": "Historical marker adjacent to jail; not death site",
-        "coordinateSource": "https://www.hmdb.org/m.asp?m=144735",
+        "source": "https://civilrightstuscaloosa.org/trail/stop-2/",
+        "coordinatePrecision": "Site of removal from jail · not the place of death",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2803%20AND%20st_name%3D'6TH'&outFields=fullrdname&returnGeometry=true&outSR=4326",
         "propertyHistory": "County jail 1856–1890; later boarding house and residence. Historical marker installed in 2017.",
         "presentUse": "Surviving historic building and civil rights trail site; current interior use unverified.",
         "propertySources": [
@@ -1776,15 +1776,15 @@
     "year": 1964,
     "location": "First African Baptist Church, Stillman Boulevard, Tuscaloosa",
     "status": "site",
-    "summary": "Police attacked civil rights demonstrators at First African Baptist Church during protests against segregation. The church served as a gathering point for the campaign. A federal judge subsequently ordered Tuscaloosa County to remove discriminatory signs at the courthouse. The map identifies the church’s historical marker.",
+    "summary": "Police attacked civil rights demonstrators at First African Baptist Church during protests against segregation. The church served as a gathering point for the campaign. A federal judge subsequently ordered Tuscaloosa County to remove discriminatory signs at the courthouse. The map identifies the church where the attack took place.",
     "sources": [
       "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
       "https://www.hmdb.org/m.asp?m=144855"
     ],
     "locationRole": "incident",
     "coordinates": [
-      33.2048667,
-      -87.5705167
+      33.20471084,
+      -87.57046613
     ],
     "locations": [
       {
@@ -1794,11 +1794,11 @@
         "status": "site",
         "source": "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
         "coordinates": [
-          33.2048667,
-          -87.5705167
+          33.20471084,
+          -87.57046613
         ],
-        "coordinateSource": "https://www.hmdb.org/m.asp?m=144855",
-        "coordinatePrecision": "Documented public landmark · church marker",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2621%20AND%20st_name%3D'STILLMAN'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Documented incident building · church address point",
         "propertySources": []
       }
     ],
@@ -1806,35 +1806,34 @@
   },
   {
     "id": "bs-0050",
-    "title": "University of Alabama campus fire — Gorgas House",
+    "title": "University of Alabama campus fire — original Rotunda",
     "year": 1865,
-    "location": "University of Alabama campus, Tuscaloosa",
+    "location": "Original Rotunda footprint at the University of Alabama",
     "status": "site",
-    "summary": "Union troops burned much of the University of Alabama, which had served as a Confederate military training site. Gorgas House survived. The pin marks that surviving building, not a single point of origin for the fire. Historic American Buildings Survey drawings document the house.",
+    "summary": "Union troops burned much of the University of Alabama in 1865. Its original Rotunda, which housed the first campus library, was among the buildings destroyed. Flagstones at Rotunda Plaza outline the excavated foundations. The pin identifies that historical site, not a single origin point for the campus fire.",
     "sources": [
+      "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
       "https://guides.lib.ua.edu/digital-collections/university-history",
-      "https://alarchitecture.ua.edu/the-gorgas-house/",
-      "https://loc.gov/pictures/item/al0789/"
+      "https://tavm.omeka.net/items/show/1070"
     ],
-    "locationRole": "associated",
+    "locationRole": "incident",
     "coordinates": [
-      33.212661,
-      -87.547653
+      33.211467,
+      -87.546183
     ],
     "locations": [
       {
-        "label": "Gorgas House Museum, 810 Capstone Drive",
-        "role": "Associated site",
-        "location": "Gorgas House Museum, 810 Capstone Drive",
+        "label": "Original Rotunda site, near Gorgas Library",
+        "role": "Incident site",
+        "location": "Rotunda Plaza, University of Alabama",
         "status": "site",
-        "source": "https://guides.lib.ua.edu/digital-collections/university-history",
         "coordinates": [
-          33.212661,
-          -87.547653
+          33.211467,
+          -87.546183
         ],
-        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D810%20AND%20st_name%3D'CAPSTONE'&outFields=fullrdname&returnGeometry=true&outSR=4326",
-        "coordinatePrecision": "Surviving public landmark · not the origin of the fire",
-        "propertySources": []
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
+        "coordinateSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83",
+        "coordinatePrecision": "Rotunda foundation vicinity · building destroyed in 1865"
       }
     ],
     "defendants": []
@@ -1876,37 +1875,45 @@
   },
   {
     "id": "bs-0052",
-    "title": "April 2011 tornado — city memorial",
+    "title": "April 2011 tornado — Holt Lake damage site",
     "year": 2011,
-    "location": "7th Street and 22nd Avenue, Tuscaloosa",
+    "location": "Recreation Area Road marina, Holt Lake",
     "status": "site",
-    "summary": "The National Weather Service documented an EF4 tornado that crossed Tuscaloosa and continued toward Birmingham. Its path included Rosedale, Forest Lake and Alberta. The downtown pin marks the public memorial, not the tornado’s path or a damage site. The linked NWS survey provides the track.",
+    "summary": "The National Weather Service documented an EF4 tornado that crossed Tuscaloosa and continued toward Birmingham. Its field survey documents damage at the marina at the end of Recreation Area Road on Holt Lake. The pin marks that surveyed area, not the whole tornado track.",
     "sources": [
       "https://www.weather.gov/bmx/event_04272011tuscbirm",
-      "https://www.hmdb.org/m.asp?m=217166"
+      "https://www.eaglecovemarine.com/location",
+      "https://tavm.omeka.net/items/show/528"
     ],
-    "locationRole": "associated",
+    "locationRole": "incident",
     "coordinates": [
-      33.2089333,
-      -87.56485
+      33.251398,
+      -87.428562
     ],
     "locations": [
       {
-        "label": "Tornado memorial near 7th Street and 22nd Avenue",
-        "role": "Memorial",
-        "location": "Tornado memorial near 7th Street and 22nd Avenue",
+        "label": "Holt Lake marina near the end of Recreation Area Road",
+        "role": "Affected site",
+        "location": "11912 Recreation Area Road, Cottondale mailing address",
         "status": "site",
-        "source": "https://www.weather.gov/bmx/event_04272011tuscbirm",
         "coordinates": [
-          33.2089333,
-          -87.56485
+          33.251398,
+          -87.428562
         ],
-        "coordinateSource": "https://www.hmdb.org/m.asp?m=217166",
-        "coordinatePrecision": "Commemorative marker · not the tornado track",
-        "propertySources": []
+        "source": "https://www.weather.gov/bmx/event_04272011tuscbirm",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11912%20AND%20st_name%3D'RECREATION%20AREA'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Documented storm damage site · marina address point",
+        "propertySources": [
+          "https://www.eaglecovemarine.com/location"
+        ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "communities": [
+      "Tuscaloosa",
+      "Holt",
+      "Cottondale"
+    ]
   },
   {
     "id": "bs-0053",
@@ -1944,35 +1951,34 @@
   },
   {
     "id": "bs-0054",
-    "title": "Investigator Dornell Cousette — memorial street",
+    "title": "Investigator Dornell Cousette — 33rd Avenue",
     "year": 2019,
-    "location": "Former 35th Street segment, Tuscaloosa",
-    "status": "site",
-    "summary": "Tuscaloosa police investigator Dornell Cousette died in the line of duty in 2019. In 2022 the city named part of 35th Street in his honor, explaining that officers often used that route to return to the station. This pin marks the commemorative street, not the incident scene.",
+    "location": "1709 33rd Avenue, Tuscaloosa",
+    "status": "verified",
+    "summary": "Tuscaloosa Police Investigator Dornell Cousette was killed in the line of duty at this 33rd Avenue address in 2019. A report citing the initial deposition and charge sheet gives the street number, which matches the county’s address layer. Luther Bernard Watkins Jr. was convicted of capital murder and sentenced to life without parole in 2026.",
     "sources": [
-      "https://www.tuscaloosa.com/posts/2022/02/09/tuscaloosa-street-renamed-in-honor-of-investigator-cousette",
-      "https://www.tuscaloosa.com/__aws/media/8315300_tpdannualreport.pdf#page=24",
-      "https://www.justice.gov/usao-ndal/pr/statement-united-states-attorney-jay-e-town-death-tuscaloosa-pd-investigator-dornell"
+      "https://patch.com/alabama/tuscaloosa/suspect-claims-self-defense-2019-shooting-death-tpd-investigator",
+      "https://www.wbrc.com/2019/09/17/police-officer-shot-tuscaloosa/",
+      "https://patch.com/alabama/tuscaloosa/judge-pronounces-life-sentence-man-convicted-killing-tpd-investigator-judge"
     ],
-    "locationRole": "associated",
+    "locationRole": "incident",
     "coordinates": [
-      33.178445,
-      -87.564877
+      33.19843124,
+      -87.57956413
     ],
     "locations": [
       {
-        "label": "Investigator Dornell Cousette Street, Tuscaloosa",
-        "role": "Memorial",
-        "location": "Investigator Dornell Cousette Street, Tuscaloosa",
-        "status": "site",
-        "source": "https://www.tuscaloosa.com/posts/2022/02/09/tuscaloosa-street-renamed-in-honor-of-investigator-cousette",
+        "label": "Court-record incident address (as reported)",
+        "role": "Incident site",
+        "location": "1709 33rd Avenue, Tuscaloosa",
+        "status": "verified",
         "coordinates": [
-          33.178445,
-          -87.564877
+          33.19843124,
+          -87.57956413
         ],
-        "coordinateSource": "https://www.openstreetmap.org/node/3988622343",
-        "coordinatePrecision": "Documented commemorative street · not the incident scene",
-        "propertySources": []
+        "source": "https://patch.com/alabama/tuscaloosa/suspect-claims-self-defense-2019-shooting-death-tpd-investigator",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1709%20AND%20st_name%3D'33RD'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Exact historical incident address · matched to the county address point"
       }
     ],
     "defendants": []
@@ -2084,37 +2090,35 @@
   },
   {
     "id": "bs-0057",
-    "title": "Skirmish at Trion — Vance",
+    "title": "Skirmish at Trion — south of Vance",
     "year": 1865,
     "communities": [
       "Vance"
     ],
-    "location": "Vance Public Library marker, Vance",
-    "status": "site",
-    "summary": "A county historical marker recounts a Civil War skirmish near the settlement then known as Trion. The marker is at U.S. 11 and Eaton Road in Vance. The fighting took place south of the modern town; this pin identifies the marker, not the battlefield.",
+    "location": "South of modern Vance, Tuscaloosa County",
+    "status": "lead",
+    "summary": "The county historical marker dates the Civil War skirmish near Trion to 1865 and places it about half a mile south of modern Vance. The battlefield footprint has not been verified. The gray point is the Vance community reference, not the marker at the library or an invented battlefield position.",
     "sources": [
       "https://www.hmdb.org/m.asp?m=215683",
       "https://www.alabamahistory.net/copy-of-tallapoosa",
       "https://encyclopediaofalabama.org/article/vance/"
     ],
-    "locationRole": "associated",
-    "coordinates": [
-      33.175167,
-      -87.234667
-    ],
+    "locationRole": "incident",
+    "coordinates": null,
     "locations": [
       {
-        "label": "Trion marker at Vance Public Library",
-        "role": "Memorial",
-        "status": "site",
-        "coordinates": [
-          33.175167,
-          -87.234667
+        "label": "Reported battlefield area south of Vance",
+        "role": "Incident area",
+        "location": "Vance area, Tuscaloosa County",
+        "status": "lead",
+        "source": "https://www.hmdb.org/m.asp?m=215683",
+        "referenceCoordinates": [
+          33.1742847,
+          -87.2336092
         ],
-        "location": "Trion marker at Vance Public Library",
-        "source": "https://www.alabamahistory.net/copy-of-tallapoosa",
-        "coordinateSource": "https://www.hmdb.org/m.asp?m=215683",
-        "coordinatePrecision": "Historical marker · battlefield south of here"
+        "referenceLabel": "Vance community",
+        "referencePrecision": "Locality reference only · battlefield footprint unverified",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/158947"
       }
     ],
     "defendants": []

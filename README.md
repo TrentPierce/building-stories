@@ -35,6 +35,15 @@ Prefer the documented place where the event or a directly related action occurre
 
 The [Highway 69 South view](https://trentpierce.github.io/building-stories/?q=Highway+69+South) is a corridor search, including nearby named roads rather than every address with the same postal label. Federal releases establish documented commercial addresses and allegations, not universal case outcomes. The [ALDOT mile marker inventory](https://services.arcgis.com/LZzQi3xDiclG6XvQ/ArcGIS/rest/services/ALDOT_Mile_Marker/FeatureServer) establishes the mapped point for reported milepost references, not the point of impact. In particular, don't merge the [Maxwell Swamp recovery in Holliday v. State](https://law.justia.com/cases/alabama/court-of-appeals-criminal/1994/cr-92-853-0.html) with Maxwell Loop Road without independent evidence. The [1958 Beasley collision decision](https://www.casemine.com/judgement/us/59149d2badd7b0493464c724) places it by a filling station and a café south of Tuscaloosa but doesn't identify a block; the parcel is not verified.
 
+## Finding exact historical addresses
+
+The **Incident source** on each list card and detail panel links directly to an event record or report. The expanded panel separates the event source from evidence for the location, coordinates, and case outcome.
+
+- Search a **venue name** plus `pleaded guilty`, `Hobbs Act`, `sentenced`, or `identified`. Compare archived [FBI releases](https://archives.fbi.gov/archives/birmingham/press-releases) with [DOJ district releases](https://www.justice.gov/usao-ndal/pr) to distinguish charges from outcomes.
+- For moved or renamed bank branches, look up branch address and reporting year in the [FDIC Summary of Deposits](https://www.fdic.gov/bank-financial-reports/summary-deposits). A current branch locator alone is not historical evidence.
+- Search `site address`, `inspection number`, `NRC`, `probable cause`, or `runway` in [OSHA records](https://www.osha.gov/ords/imis/establishment.html), [EPA response records](https://response.epa.gov/), and [NTSB investigations](https://www.ntsb.gov/Pages/AviationQueryv2.aspx). Separate the facility address from the mailing office and distinguish runway coordinates from a precise impact point.
+- Search state appellate decisions by a place word like `culvert`, `ballfield`, or a former storefront name. Check historical permits, city directories, archival advertisements and aerial photos before assigning an exact address. A place searched for evidence is not automatically an incident scene.
+
 ## Hosting
 
 GitHub Pages serves the root of main at https://trentpierce.github.io/building-stories/.

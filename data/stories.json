@@ -38,7 +38,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://civilrightstuscaloosa.org/trail/stop-2/"
   },
   {
     "id": "bs-0002",
@@ -85,7 +86,8 @@
         "coordinatePrecision": "Commercial business map listing; not exact incident point",
         "coordinateSource": "https://restaurantguru.com/Crimson-Bar-Tuscaloosa"
       }
-    ]
+    ],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/investigators-remind-public-unsolved-1996-tuscaloosa-murder"
   },
   {
     "id": "bs-0003",
@@ -121,7 +123,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.wbrc.com/story/26794287/man-sentenced-to-30-years-for-manslaughter-in-ua-grad-students-death/"
   },
   {
     "id": "bs-0004",
@@ -152,7 +155,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1958/103-so-2d-158-1.html"
   },
   {
     "id": "bs-0005",
@@ -183,7 +187,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1954/74-so-2d-232-1.html"
   },
   {
     "id": "bs-0006",
@@ -214,7 +219,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/supreme-court/1956/94-so-2d-209-1.html"
   },
   {
     "id": "bs-0007",
@@ -245,7 +251,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1975/327-so-2d-729-0.html"
   },
   {
     "id": "bs-0008",
@@ -276,7 +283,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://hallapproved.com/al/cases/appeals/1978/1701094/"
   },
   {
     "id": "bs-0009",
@@ -330,7 +338,8 @@
     ],
     "keywords": [
       "Highway 69 South"
-    ]
+    ],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
   },
   {
     "id": "bs-0010",
@@ -367,7 +376,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/tuscaloosa-embassy-suites-murder-arrest/"
   },
   {
     "id": "bs-0011",
@@ -399,7 +409,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/tuscaloosa-police-respond-to-fatal-shooting-monday-night-21st-of-the-year/"
   },
   {
     "id": "bs-0012",
@@ -431,7 +442,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/breaking-woman-fatally-shot-in-east-tuscaloosa-investigation-underway/"
   },
   {
     "id": "bs-0013",
@@ -463,7 +475,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/man-arrested-for-deadly-double-shooting-at-tuscaloosa-house-party/"
   },
   {
     "id": "bs-0014",
@@ -496,7 +509,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/april-12-mckenzie-court-shooting/"
   },
   {
     "id": "bs-0015",
@@ -532,7 +546,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/greensboro-avenue-shooting/"
   },
   {
     "id": "bs-0016",
@@ -564,7 +579,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/breaking-1-dead-in-wednesday-night-shooting-in-tuscaloosa/"
   },
   {
     "id": "bs-0017",
@@ -596,7 +612,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address. Reporting uses “Lane”; the county lists “Avenue” for this block."
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/police-arrest-tuscaloosa-man-accused-of-murdering-woman-in-front-of-their-kids/"
   },
   {
     "id": "bs-0018",
@@ -628,7 +645,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/19-year-old-dies-after-monday-shooting-in-tuscaloosa-police-seek-witnesses/"
   },
   {
     "id": "bs-0019",
@@ -660,7 +678,8 @@
         "coordinatePrecision": "Road segment · representative center of current addresses in the sheriff’s reported range; not an individual property"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
   },
   {
     "id": "bs-0020",
@@ -692,7 +711,8 @@
         "coordinatePrecision": "Subdivision vicinity · not the individual residence"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
   },
   {
     "id": "bs-0021",
@@ -723,7 +743,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
   },
   {
     "id": "bs-0022",
@@ -760,7 +781,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
   },
   {
     "id": "bs-0023",
@@ -836,7 +858,8 @@
       }
     ],
     "caseStatus": "Unsolved; sheriff reports no arrest.",
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
   },
   {
     "id": "bs-0024",
@@ -867,7 +890,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/investigators-family-look-break-murder-tuscaloosa-teacher"
   },
   {
     "id": "bs-0025",
@@ -898,7 +922,8 @@
         "referencePrecision": "Road-corridor reference only · not the property or an inferred direction from I‑59/20"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
   },
   {
     "id": "bs-0026",
@@ -937,7 +962,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1844"
   },
   {
     "id": "bs-0027",
@@ -969,7 +995,8 @@
         "coordinatePrecision": "Street block · approximate center, not an individual address"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/amp/34607065/homicide-investigation-underway-after-man-found-dead-in-tuscaloosa"
   },
   {
     "id": "bs-0028",
@@ -1003,7 +1030,8 @@
         "propertySources": []
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://openjurist.org/640/so2d/982/mcwilliams-v-state-1797431"
   },
   {
     "id": "bs-0029",
@@ -1036,7 +1064,8 @@
         "referencePrecision": "City reference only · Skyland Boulevard verified; store block unknown"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/369-so-2d-910-0.html"
   },
   {
     "id": "bs-0030",
@@ -1074,7 +1103,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1990/562-so-2d-1373-0.html"
   },
   {
     "id": "bs-0031",
@@ -1108,7 +1138,8 @@
         "referencePrecision": "Locality reference only; street/block or incident point not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1403"
   },
   {
     "id": "bs-0032",
@@ -1148,7 +1179,8 @@
         "coordinatePrecision": "Historic station vicinity · later surveyed crossing, not the exact 1888 site"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/item/1581"
   },
   {
     "id": "bs-0033",
@@ -1191,7 +1223,8 @@
         "custodyLookup": "https://www.doc.alabama.gov/inmate/inmate-search/"
       }
     ],
-    "yearLabel": "1979 appeal"
+    "yearLabel": "1979 appeal",
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/399-so-2d-317-0.html"
   },
   {
     "id": "bs-0034",
@@ -1229,7 +1262,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://openjurist.org/56/alaapp/394/rayford-v-state"
   },
   {
     "id": "bs-0035",
@@ -1287,7 +1321,8 @@
     ],
     "keywords": [
       "Highway 69 South"
-    ]
+    ],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1980/395-so-2d-127-0.html"
   },
   {
     "id": "bs-0036",
@@ -1323,7 +1358,8 @@
     "coordinates": [
       33.1804,
       -87.551
-    ]
+    ],
+    "incidentSource": "https://www.wbrc.com/2025/04/21/argument-turns-deadly-woman-shot-killed-tuscaloosa-storage-unit/"
   },
   {
     "id": "bs-0037",
@@ -1355,7 +1391,8 @@
         "referencePrecision": "County reference only · exact property not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1972/267-so-2d-480-0.html"
   },
   {
     "id": "bs-0038",
@@ -1388,7 +1425,8 @@
         "referencePrecision": "County reference only · exact property not established"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1979/382-so-2d-577-0.html"
   },
   {
     "id": "bs-0039",
@@ -1420,7 +1458,8 @@
         "referencePrecision": "Community reference only · not the abduction or homicide site"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1999/cr-93-1931-0.html"
   },
   {
     "id": "bs-0040",
@@ -1456,7 +1495,8 @@
       33.1607,
       -87.2999
     ],
-    "status": "area"
+    "status": "area",
+    "incidentSource": "https://www.tcsoal.org/solve-crime/cold-cases"
   },
   {
     "id": "bs-0041",
@@ -1492,7 +1532,8 @@
       33.3849,
       -87.5698
     ],
-    "status": "area"
+    "status": "area",
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-i-murder-rev-francis-craven"
   },
   {
     "id": "bs-0042",
@@ -1529,7 +1570,8 @@
       33.290117,
       -87.483338
     ],
-    "status": "area"
+    "status": "area",
+    "incidentSource": "https://www.wbrc.com/story/21797560/alabama-man-charged-in-35-year-old-strangulation/"
   },
   {
     "id": "bs-0043",
@@ -1568,7 +1610,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/killer-tossie-king-tuscaloosas-most-prolific-murderer"
   },
   {
     "id": "bs-0044",
@@ -1604,7 +1647,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1998/cr-95-1226-0.html"
   },
   {
     "id": "bs-0045",
@@ -1636,7 +1680,8 @@
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/112892"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.tcsoal.org/solve-crime/missing-persons"
   },
   {
     "id": "bs-0046",
@@ -1703,7 +1748,8 @@
       "Northport",
       "Ralph",
       "Fosters"
-    ]
+    ],
+    "incidentSource": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42"
   },
   {
     "id": "bs-0047",
@@ -1738,7 +1784,8 @@
         "propertySources": []
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.alabamahistory.net/copy-of-tallapoosa"
   },
   {
     "id": "bs-0048",
@@ -1775,7 +1822,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tavm.omeka.net/items/show/540"
   },
   {
     "id": "bs-0049",
@@ -1809,7 +1857,8 @@
         "propertySources": []
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm"
   },
   {
     "id": "bs-0050",
@@ -1843,7 +1892,8 @@
         "coordinatePrecision": "Rotunda foundation vicinity · building destroyed in 1865"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/83"
   },
   {
     "id": "bs-0051",
@@ -1878,7 +1928,8 @@
         "propertySources": []
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://arlweb.msha.gov/fatals/2001/jwr5/jwr5home.htm"
   },
   {
     "id": "bs-0052",
@@ -1920,7 +1971,8 @@
       "Tuscaloosa",
       "Holt",
       "Cottondale"
-    ]
+    ],
+    "incidentSource": "https://www.weather.gov/bmx/event_04272011tuscbirm"
   },
   {
     "id": "bs-0053",
@@ -1954,7 +2006,8 @@
         "propertySources": []
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://pubs.usgs.gov/publication/ofr811057"
   },
   {
     "id": "bs-0054",
@@ -1988,7 +2041,8 @@
         "coordinatePrecision": "Exact historical incident address · matched to the county address point"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/suspect-claims-self-defense-2019-shooting-death-tpd-investigator"
   },
   {
     "id": "bs-0055",
@@ -2045,7 +2099,8 @@
     "defendants": [],
     "keywords": [
       "Highway 69 South"
-    ]
+    ],
+    "incidentSource": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=7"
   },
   {
     "id": "bs-0056",
@@ -2099,7 +2154,8 @@
     "yearLabel": "1914 survey published",
     "keywords": [
       "Highway 69 South"
-    ]
+    ],
+    "incidentSource": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27"
   },
   {
     "id": "bs-0057",
@@ -2134,7 +2190,8 @@
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/158947"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.hmdb.org/m.asp?m=215683"
   },
   {
     "id": "bs-0058",
@@ -2170,7 +2227,8 @@
         "coordinatePrecision": "Documented industrial campus · site address point"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://mbusi.com/about/corporate-info/"
   },
   {
     "id": "bs-0059",
@@ -2205,7 +2263,8 @@
       }
     ],
     "defendants": [],
-    "yearLabel": "1897 company organized"
+    "yearLabel": "1897 company organized",
+    "incidentSource": "https://tavm.omeka.net/items/show/276"
   },
   {
     "id": "bs-0060",
@@ -2243,7 +2302,8 @@
       }
     ],
     "defendants": [],
-    "yearLabel": "1901 site history begins"
+    "yearLabel": "1901 site history begins",
+    "incidentSource": "https://loc.gov/pictures/item/al1112/"
   },
   {
     "id": "bs-0061",
@@ -2277,7 +2337,8 @@
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/120295"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.govinfo.gov/content/pkg/USREPORTS-439/pdf/USREPORTS-439-60.pdf#page=1"
   },
   {
     "id": "bs-0062",
@@ -2313,7 +2374,8 @@
         "coordinatePrecision": "Documented public park · address point"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://outdooralabama.com/articles/renovated-lake-lurleen-state-park-welcomes-visitors"
   },
   {
     "id": "bs-0063",
@@ -2355,7 +2417,8 @@
         ]
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.wbrc.com/story/19968931/tuscaloosa-police-solve-25-year-old-cold-case/"
   },
   {
     "id": "bs-0064",
@@ -2388,7 +2451,8 @@
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/157010"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1974/304-so-2d-911-0.html"
   },
   {
     "id": "bs-0065",
@@ -2422,7 +2486,8 @@
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/121109"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150"
   },
   {
     "id": "bs-0066",
@@ -2459,7 +2524,8 @@
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/159826"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.weather.gov/index.php/bmx/tornadodb_1904"
   },
   {
     "id": "bs-0067",
@@ -2498,7 +2564,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15239%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies"
   },
   {
     "id": "bs-0068",
@@ -2537,7 +2604,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D7836%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies"
   },
   {
     "id": "bs-0069",
@@ -2573,7 +2641,8 @@
         "referenceSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20LOOP%20RD%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.wbrc.com/story/23830294/3-suspects-arrested-in-tuscaloosa-co-dog-fighting-bust/"
   },
   {
     "id": "bs-0070",
@@ -2612,7 +2681,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20CIR%25'%20AND%20add_number%20BETWEEN%201400%20AND%201499&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.wbrc.com/2021/06/24/man-shot-tuscaloosa-neighborhood/"
   },
   {
     "id": "bs-0071",
@@ -2652,7 +2722,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'CHAROLAIS'%20AND%20add_number%20BETWEEN%209700%20AND%209799&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/police-identify-suspect-mother-son-killed-murder-suicide/"
   },
   {
     "id": "bs-0072",
@@ -2693,7 +2764,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20fullrdname%20LIKE%20'%2569%20S%20K%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.wbrc.com/2022/07/17/multiple-people-injured-after-car-crashes-into-tuscaloosa-restaurant/"
   },
   {
     "id": "bs-0073",
@@ -2731,7 +2803,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25ENGLEWOOD%20DR%25'%20AND%20add_number%20BETWEEN%201800%20AND%201899&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/no-injuries-after-saturday-night-shooting-englewood-drive"
   },
   {
     "id": "bs-0074",
@@ -2770,7 +2843,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25ENGLEWOOD%20VILLAGE%20DR%25'%20AND%20add_number%20BETWEEN%201100%20AND%201199&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-identify-woman-killed-hit-run-thursday"
   },
   {
     "id": "bs-0075",
@@ -2811,7 +2885,8 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D300%20AND%20st_name%20LIKE%20'%25BOBBY%20MILLER%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://tuscaloosathread.com/teenager-charged-with-felony-assault-for-shooting-at-tuscaloosa-activity-center/"
   },
   {
     "id": "bs-0076",
@@ -2851,6 +2926,521 @@
         "coordinateSource": "https://services.arcgis.com/LZzQi3xDiclG6XvQ/ArcGIS/rest/services/ALDOT_Mile_Marker/FeatureServer/0/query?f=json&where=Milepost%3D137&geometry=-87.70%2C32.97%2C-87.47%2C33.18&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=RouteId%2CMilepost"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "incidentSource": "https://www.wbrc.com/2026/08/14/motorcyclist-killed-when-thrown-bike-tuscaloosa-county-road/"
+  },
+  {
+    "id": "bs-0077",
+    "title": "Cadence Bank robberies — Indian Hills",
+    "year": 2009,
+    "communities": [
+      "Indian Hills",
+      "Tuscaloosa"
+    ],
+    "location": "1615 McFarland Boulevard North, Tuscaloosa",
+    "status": "verified",
+    "summary": "The FBI identified this Indian Hills branch as the site of the April 2009 robbery. Later federal sentencing records document guilty pleas for three 2009 robberies at the same branch.",
+    "sources": [
+      "https://archives.fbi.gov/archives/birmingham/press-releases/2009/bh052709.htm",
+      "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies"
+    ],
+    "locations": [
+      {
+        "label": "1615 McFarland Boulevard North, Tuscaloosa",
+        "location": "1615 McFarland Boulevard North, Tuscaloosa",
+        "status": "verified",
+        "source": "https://archives.fbi.gov/archives/birmingham/press-releases/2009/bh052709.htm",
+        "role": "Incident site",
+        "coordinates": [
+          33.2339965,
+          -87.540456
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1615+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.2339965,
+      -87.540456
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2009/bh052709.htm"
+  },
+  {
+    "id": "bs-0078",
+    "title": "University Chevron robbery — Cottondale",
+    "year": 2011,
+    "communities": [
+      "Cottondale"
+    ],
+    "location": "9916 U.S. Highway 11 North, Cottondale",
+    "status": "verified",
+    "summary": "The FBI identified this University Chevron address in the 2012 federal indictment concerning a series of December 2011 Tuscaloosa County store robberies. This record documents the charges announced for the Cottondale incident, not a final court disposition.",
+    "sources": [
+      "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies"
+    ],
+    "locations": [
+      {
+        "label": "9916 U.S. Highway 11 North, Cottondale",
+        "location": "9916 U.S. Highway 11 North, Cottondale",
+        "status": "verified",
+        "source": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
+        "role": "Incident site",
+        "coordinates": [
+          33.170382,
+          -87.403513
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9916+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.170382,
+      -87.403513
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies"
+  },
+  {
+    "id": "bs-0079",
+    "title": "Springbrook Chevron attempted robbery",
+    "year": 2011,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "location": "3212 East McFarland Boulevard, Tuscaloosa",
+    "status": "verified",
+    "summary": "The FBI identified this Springbrook Chevron in a federal indictment concerning an attempted robbery in December 2011. The county address point identifies the documented store, not a specific place inside it.",
+    "sources": [
+      "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies"
+    ],
+    "locations": [
+      {
+        "label": "3212 East McFarland Boulevard, Tuscaloosa",
+        "location": "3212 East McFarland Boulevard, Tuscaloosa",
+        "status": "verified",
+        "source": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
+        "role": "Incident site",
+        "coordinates": [
+          33.1797513,
+          -87.5257124
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D3212+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.1797513,
+      -87.5257124
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies"
+  },
+  {
+    "id": "bs-0080",
+    "title": "Coaling Marathon robbery",
+    "year": 2011,
+    "communities": [
+      "Coaling"
+    ],
+    "location": "15301 U.S. Highway 11, Coaling",
+    "status": "verified",
+    "summary": "A federal indictment reported by the FBI identified the Coaling Marathon Oil gas station at this address as the site of a December 2011 robbery. The source records charges, not the final disposition.",
+    "sources": [
+      "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies"
+    ],
+    "locations": [
+      {
+        "label": "15301 U.S. Highway 11, Coaling",
+        "location": "15301 U.S. Highway 11, Coaling",
+        "status": "verified",
+        "source": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
+        "role": "Incident site",
+        "coordinates": [
+          33.170255,
+          -87.342896
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15301+AND+fullrdname+LIKE+%27%2511%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.170255,
+      -87.342896
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies"
+  },
+  {
+    "id": "bs-0081",
+    "title": "Dollar General robbery case — U.S. 43 North",
+    "year": 2018,
+    "communities": [
+      "Northport"
+    ],
+    "location": "4419 U.S. Highway 43 North, Northport",
+    "status": "verified",
+    "summary": "The Justice Department listed this Dollar General branch in a federal indictment concerning January 2018 robberies. The county address point matches the street number for this store. This source records allegations, not a final verdict.",
+    "sources": [
+      "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies"
+    ],
+    "locations": [
+      {
+        "label": "4419 U.S. Highway 43 North, Northport",
+        "location": "4419 U.S. Highway 43 North, Northport",
+        "status": "verified",
+        "source": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
+        "role": "Incident site",
+        "coordinates": [
+          33.2515067,
+          -87.6028232
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D4419+AND+fullrdname+LIKE+%27%2543%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.2515067,
+      -87.6028232
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies"
+  },
+  {
+    "id": "bs-0082",
+    "title": "Dollar General robbery case — Hargrove Road",
+    "year": 2018,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "location": "6520 Hargrove Road East, Tuscaloosa",
+    "status": "verified",
+    "summary": "The Justice Department named this Hargrove Road Dollar General in a federal indictment related to a January 2018 robbery. County records match the address on Hargrove Road East. The indictment does not establish the disposition.",
+    "sources": [
+      "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies"
+    ],
+    "locations": [
+      {
+        "label": "6520 Hargrove Road East, Tuscaloosa",
+        "location": "6520 Hargrove Road East, Tuscaloosa",
+        "status": "verified",
+        "source": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
+        "role": "Incident site",
+        "coordinates": [
+          33.1465126,
+          -87.4732539
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6520+AND+fullrdname+LIKE+%27%25HARGROVE%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.1465126,
+      -87.4732539
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies"
+  },
+  {
+    "id": "bs-0083",
+    "title": "Dollar General robbery case — Duncanville",
+    "year": 2018,
+    "communities": [
+      "Duncanville"
+    ],
+    "location": "11573 U.S. Highway 82 East, Duncanville",
+    "status": "verified",
+    "summary": "The Justice Department named this Duncanville Dollar General in an indictment related to an April 2018 robbery. The county address point matches the location in the federal release. This source does not establish a final disposition.",
+    "sources": [
+      "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies"
+    ],
+    "locations": [
+      {
+        "label": "11573 U.S. Highway 82 East, Duncanville",
+        "location": "11573 U.S. Highway 82 East, Duncanville",
+        "status": "verified",
+        "source": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
+        "role": "Incident site",
+        "coordinates": [
+          33.090074,
+          -87.457836
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D11573+AND+fullrdname+LIKE+%27%2582%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.090074,
+      -87.457836
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies"
+  },
+  {
+    "id": "bs-0084",
+    "title": "Alabama Credit Union robbery and hostage case",
+    "year": 2017,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "location": "220 Paul W. Bryant Drive East, Tuscaloosa",
+    "status": "verified",
+    "summary": "The Justice Department announced a guilty plea and a 20-year sentence in the 2017 robbery and hostage case. Contemporary coverage and University of Alabama property records place it at the former credit union building at this address, not at a later location.",
+    "sources": [
+      "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-sentenced-20-years-prison-hostage-taking-bank-robbery",
+      "https://www.wbrc.com/story/34248294/police-file-additional-charges-against-suspect-in-tuscaloosa-credit-union-hostage-situation/",
+      "https://uafacilities.ua.edu/wp-content/uploads/2016/11/2016-Building-Reps.pdf#page=1"
+    ],
+    "locations": [
+      {
+        "label": "220 Paul W. Bryant Drive East, Tuscaloosa",
+        "location": "220 Paul W. Bryant Drive East, Tuscaloosa",
+        "status": "verified",
+        "source": "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-sentenced-20-years-prison-hostage-taking-bank-robbery",
+        "role": "Incident site",
+        "coordinates": [
+          33.2057834,
+          -87.533814
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D220+AND+fullrdname+LIKE+%27%25BRYANT%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact historical incident address · county address point"
+      }
+    ],
+    "coordinates": [
+      33.2057834,
+      -87.533814
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://www.justice.gov/usao-ndal/pr/tuscaloosa-man-sentenced-20-years-prison-hostage-taking-bank-robbery"
+  },
+  {
+    "id": "bs-0085",
+    "title": "Hunt refinery spill — Black Warrior River",
+    "year": 2013,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "location": "1855 Fairlawn Road, Tuscaloosa",
+    "status": "verified",
+    "summary": "The EPA’s incident record documents crude oil entering the Black Warrior River and identifies the refinery response site on Fairlawn Road. The street address identifies the refinery, not the precise release point along the bank or the extent of the spill.",
+    "sources": [
+      "https://response.epa.gov/site/site_profile.aspx?site_id=8661",
+      "https://www.tuscaloosanews.com/article/20130617/NEWS/130619792?tc=ar&tc=cr",
+      "https://adem.alabama.gov/counties/tuscaloosa"
+    ],
+    "locations": [
+      {
+        "label": "1855 Fairlawn Road, Tuscaloosa",
+        "location": "1855 Fairlawn Road, Tuscaloosa",
+        "status": "verified",
+        "source": "https://response.epa.gov/site/site_profile.aspx?site_id=8661",
+        "role": "Incident site",
+        "coordinates": [
+          33.201414,
+          -87.610285
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1855+AND+fullrdname+LIKE+%27%25FAIRLAWN%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact documented facility address · release point not specified"
+      }
+    ],
+    "coordinates": [
+      33.201414,
+      -87.610285
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://response.epa.gov/site/site_profile.aspx?site_id=8661"
+  },
+  {
+    "id": "bs-0086",
+    "title": "Fatal contractor incident — Hunt refinery",
+    "year": 2019,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "location": "1855 Fairlawn Road, Tuscaloosa",
+    "status": "verified",
+    "summary": "OSHA investigated a fatal contractor injury at the Tuscaloosa refinery in 2019. The OSHA case lists Fairlawn Road as the physical inspection site and a separate Jack Warner Parkway mailing address. The map uses the refinery’s address, not the office or the exact location inside the plant.",
+    "sources": [
+      "https://www.osha.gov/news/newsreleases/atlanta/20191002",
+      "https://www.osha.gov/ords/imis/establishment.inspection_detail?id=1389177.015",
+      "https://adem.alabama.gov/counties/tuscaloosa"
+    ],
+    "locations": [
+      {
+        "label": "1855 Fairlawn Road, Tuscaloosa",
+        "location": "1855 Fairlawn Road, Tuscaloosa",
+        "status": "verified",
+        "source": "https://www.osha.gov/news/newsreleases/atlanta/20191002",
+        "role": "Incident site",
+        "coordinates": [
+          33.201414,
+          -87.610285
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1855+AND+fullrdname+LIKE+%27%25FAIRLAWN%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "Exact documented facility address · on-site location not plotted"
+      }
+    ],
+    "coordinates": [
+      33.201414,
+      -87.610285
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://www.osha.gov/news/newsreleases/atlanta/20191002"
+  },
+  {
+    "id": "bs-0087",
+    "title": "Runway 4 landing accident — Tuscaloosa airport",
+    "year": 2019,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "location": "Tuscaloosa airport, Runway 4",
+    "status": "site",
+    "summary": "The National Transportation Safety Board investigated a 2019 landing accident on Runway 4 at Tuscaloosa Regional Airport, now Tuscaloosa National Airport. Nobody was injured. The point is the NTSB report coordinate and not a confirmed wheel-contact point.",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/98914/pdf",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/98914/pdf#page=8",
+      "https://airport.tuscaloosa.com/contact"
+    ],
+    "locations": [
+      {
+        "label": "Tuscaloosa airport, Runway 4",
+        "location": "Tuscaloosa airport, Runway 4",
+        "status": "site",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/98914/pdf",
+        "role": "Incident site",
+        "coordinates": [
+          33.220001,
+          -87.61
+        ],
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/98914/pdf#page=8",
+        "coordinatePrecision": "NTSB report coordinate · exact runway contact not established"
+      }
+    ],
+    "coordinates": [
+      33.220001,
+      -87.61
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/98914/pdf"
+  },
+  {
+    "id": "bs-0088",
+    "title": "Freda Rosborough — Biscayne Hills recovery area",
+    "year": 1985,
+    "communities": [
+      "Biscayne Hills",
+      "Northport"
+    ],
+    "location": "Open field near Biscayne Hills, Tuscaloosa County",
+    "status": "lead",
+    "summary": "The Alabama Court of Criminal Appeals records that Freda Rosborough was found in a field near Biscayne Hills. It does not give a street address for the field. The pin shows the neighborhood only, not the field, a home, or where she was killed.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1992/cr-90-421-0.html",
+      "https://peoplelegacy.com/freda_elledge_rosborough-1u0s2f1"
+    ],
+    "locations": [
+      {
+        "label": "Open field near Biscayne Hills, Tuscaloosa County",
+        "location": "Open field near Biscayne Hills, Tuscaloosa County",
+        "status": "lead",
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1992/cr-90-421-0.html",
+        "role": "Recovery area",
+        "referenceCoordinates": [
+          33.2473398,
+          -87.5925076
+        ],
+        "referenceLabel": "Biscayne Hills, Tuscaloosa County",
+        "referencePrecision": "Neighborhood reference only · field not located",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/147882"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "recovery",
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1992/cr-90-421-0.html"
+  },
+  {
+    "id": "bs-0089",
+    "title": "Pamela Sue Sanders — Flatwoods",
+    "year": 1980,
+    "communities": [
+      "Flatwoods"
+    ],
+    "location": "Flatwoods, Tuscaloosa County",
+    "status": "lead",
+    "summary": "An Alabama appellate opinion places Pamela Sue Sanders’s killing at her parents’ home in the Flatwoods community and records a murder conviction. The map identifies Flatwoods only. No exact historical address was verified.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1982/426-so-2d-497-0.html"
+    ],
+    "locations": [
+      {
+        "label": "Flatwoods, Tuscaloosa County",
+        "location": "Flatwoods, Tuscaloosa County",
+        "status": "lead",
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1982/426-so-2d-497-0.html",
+        "role": "Incident area",
+        "referenceCoordinates": [
+          33.2545619,
+          -87.5719514
+        ],
+        "referenceLabel": "Flatwoods, Tuscaloosa County",
+        "referencePrecision": "Community reference only · residence not plotted",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/148147"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1982/426-so-2d-497-0.html"
+  },
+  {
+    "id": "bs-0090",
+    "title": "Bank of Tuscaloosa robbery — McFarland Circle",
+    "year": 2010,
+    "communities": [
+      "Indian Hills",
+      "Tuscaloosa"
+    ],
+    "location": "205 McFarland Circle North, Tuscaloosa",
+    "status": "verified",
+    "summary": "Federal sentencing records identify the Bank of Tuscaloosa on North McFarland Circle as a 2010 robbery site. FDIC records place that branch at 205 McFarland Circle North in 2009 and list the same address under Synovus in 2010. County GIS confirms the property address.",
+    "sources": [
+      "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies",
+      "https://api.fdic.gov/banks/sod?filters=YEAR%3A%5B2009%20TO%202010%5D%20AND%20ADDRESBR%3A%22205%20McFarland%20Circle%20North%22&fields=NAMEFULL,ADDRESBR,CITYBR,YEAR&limit=10"
+    ],
+    "locations": [
+      {
+        "label": "205 McFarland Circle North, Tuscaloosa",
+        "location": "205 McFarland Circle North, Tuscaloosa",
+        "status": "verified",
+        "source": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies",
+        "role": "Incident site",
+        "coordinates": [
+          33.2336486,
+          -87.5375433
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D205+AND+fullrdname+LIKE+%27%25MCFARLAND%25%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Exact historical branch address · FDIC records and county GIS"
+      }
+    ],
+    "coordinates": [
+      33.2336486,
+      -87.5375433
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies"
   }
 ]

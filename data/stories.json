@@ -871,7 +871,7 @@
     "year": 1989,
     "location": "Alabama Highway 216, McCalla",
     "status": "lead",
-    "summary": "Sheriff documents an unresolved homicide; precise property not verified.",
+    "summary": "The Tuscaloosa County Sheriff’s Office describes a site on Alabama 216 near I‑59/20. The exact address and direction from the interstate have not been established. The reference pin identifies only a segment of Alabama 216 inside the county and does not mark the Worthy home.",
     "sources": [
       "https://www.tcsoal.org/solve-crime/cold-cases"
     ],
@@ -886,12 +886,12 @@
         "coordinates": null,
         "source": "https://www.tcsoal.org/solve-crime/cold-cases",
         "referenceCoordinates": [
-          33.30222,
-          -87.01944
+          33.278723,
+          -87.15128
         ],
-        "referenceLabel": "McCalla",
-        "referenceSource": "https://en.wikipedia.org/wiki/McCalla%2C_Alabama",
-        "referencePrecision": "Locality reference only; street/block or incident point not established"
+        "referenceLabel": "Alabama 216, Tuscaloosa County side",
+        "referenceSource": "https://www.openstreetmap.org/node/64336902",
+        "referencePrecision": "Road-corridor reference only · not the property or an inferred direction from I‑59/20"
       }
     ],
     "defendants": []
@@ -1637,7 +1637,7 @@
     "year": 1932,
     "location": "Historic Bridge Street district, Northport",
     "status": "area",
-    "summary": "The tornado damaged the East Northport business district, the Black county training school, and nearby homes and businesses. A National Guard aerial photograph documents the aftermath. The historic Bridge Avenue river approach serves as a reference for one affected part of town, not the full storm path.",
+    "summary": "The tornado damaged the East Northport business district, the Black county training school, and nearby homes and businesses. A National Guard aerial photograph documents the aftermath. The historic Bridge Avenue river approach serves as a reference for one affected part of town, not the full storm path. The museum traces the storm from near Ralph through the Fosters area before it reached Northport. Those two points are community references, not a reconstructed track.",
     "sources": [
       "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42",
       "https://tavm.omeka.net/items/show/1263"
@@ -1661,9 +1661,42 @@
         "coordinateSource": "https://www.hmdb.org/m.asp?m=35679",
         "coordinatePrecision": "Historic river approach · one part of the affected area",
         "propertySources": []
+      },
+      {
+        "label": "Ralph community",
+        "role": "Affected area",
+        "location": "Ralph, Tuscaloosa County",
+        "status": "lead",
+        "source": "https://tavm.omeka.net/items/show/1263",
+        "referenceCoordinates": [
+          33.0420679,
+          -87.7689003
+        ],
+        "referenceLabel": "Ralph, Tuscaloosa County",
+        "referencePrecision": "Community reference along reported route · not a surveyed touchdown point",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153104"
+      },
+      {
+        "label": "Fosters community",
+        "role": "Affected area",
+        "location": "Fosters, Tuscaloosa County",
+        "status": "lead",
+        "source": "https://tavm.omeka.net/items/show/1263",
+        "referenceCoordinates": [
+          33.0948441,
+          -87.6858428
+        ],
+        "referenceLabel": "Fosters, Tuscaloosa County",
+        "referencePrecision": "Community reference along reported route · not a surveyed touchdown point",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/156372"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "communities": [
+      "Northport",
+      "Ralph",
+      "Fosters"
+    ]
   },
   {
     "id": "bs-0047",
@@ -1940,6 +1973,436 @@
         "coordinateSource": "https://www.openstreetmap.org/node/3988622343",
         "coordinatePrecision": "Documented commemorative street · not the incident scene",
         "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0055",
+    "title": "December 2000 tornado — Englewood and Taylorville",
+    "year": 2000,
+    "communities": [
+      "Taylorville",
+      "Englewood",
+      "Cottondale"
+    ],
+    "location": "Englewood–Taylorville corridor, south Tuscaloosa County",
+    "status": "area",
+    "summary": "A Texas Tech engineering team documented damage at Englewood Meadows and the then-unopened Englewood Village Market Place. The tornado crossed Alabama 69 and damaged Hinton Place and Hillcrest Meadows, then continued toward Cottondale. The Englewood pin marks the present-day shopping-center vicinity; Taylorville is a locality reference. Neither pin represents the full path.",
+    "sources": [
+      "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=7",
+      "https://www.weather.gov/index.php/bmx/event_12162000tuscaloosa",
+      "https://www.baptistpress.com/resource-library/news/12-dead-dozens-injured-following-alabama-tornado/",
+      "https://tuscaloosathread.com/tuscaloosa-tornado-2000/"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.1173,
+      -87.5529
+    ],
+    "locations": [
+      {
+        "label": "Englewood Village shopping-center vicinity",
+        "role": "Affected area",
+        "status": "area",
+        "coordinates": [
+          33.1173,
+          -87.5529
+        ],
+        "location": "Englewood Village shopping-center vicinity",
+        "source": "https://www.depts.ttu.edu/nwi/Pubs/ReportsJournals/ReportsJournals/D12-16-00-Tor-Tuscaloosa.pdf#page=7",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Shopping-center vicinity · current building footprint not established as the 2000 structure"
+      },
+      {
+        "label": "Taylorville area",
+        "role": "Affected area",
+        "location": "Taylorville area",
+        "status": "lead",
+        "source": "https://tuscaloosathread.com/tuscaloosa-tornado-2000/",
+        "referenceCoordinates": [
+          33.1434535,
+          -87.5472281
+        ],
+        "referenceLabel": "Taylorville, Tuscaloosa County",
+        "referencePrecision": "Community reference · not a damage point",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153664"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0056",
+    "title": "Hull and Englewood — surveyed railway crossings",
+    "year": 1914,
+    "communities": [
+      "Hull",
+      "Englewood"
+    ],
+    "location": "Former Hull and Englewood railway station areas, Tuscaloosa County",
+    "status": "area",
+    "summary": "U.S. Geological Survey Bulletin 551 recorded a public crossing at the north end of Hull station and another crossing just north of the Englewood station sign. The pins reproduce the historic survey positions approximately. They do not establish that a station building or crossing survives today.",
+    "sources": [
+      "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
+      "https://alabamamaps.ua.edu/historicalplaces/text/TuscaloosaText.pdf#page=3"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.05397,
+      -87.60256
+    ],
+    "locations": [
+      {
+        "label": "Hull station road crossing",
+        "role": "Historical landmark",
+        "status": "area",
+        "coordinates": [
+          33.05397,
+          -87.60256
+        ],
+        "location": "Hull station road crossing",
+        "source": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
+        "coordinateSource": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
+        "coordinatePrecision": "Historic surveyed track crossing · not a current station building"
+      },
+      {
+        "label": "Crossing north of the Englewood station sign",
+        "role": "Historical landmark",
+        "status": "area",
+        "coordinates": [
+          33.1115,
+          -87.57917
+        ],
+        "location": "Crossing north of the Englewood station sign",
+        "source": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
+        "coordinateSource": "https://pubs.usgs.gov/bul/0551/report.pdf#page=27",
+        "coordinatePrecision": "Historic surveyed railway point · not the sign or station footprint"
+      }
+    ],
+    "defendants": [],
+    "yearLabel": "1914 survey published"
+  },
+  {
+    "id": "bs-0057",
+    "title": "Skirmish at Trion — Vance",
+    "year": 1865,
+    "communities": [
+      "Vance"
+    ],
+    "location": "Vance Public Library marker, Vance",
+    "status": "site",
+    "summary": "A county historical marker recounts a Civil War skirmish near the settlement then known as Trion. The marker is at U.S. 11 and Eaton Road in Vance. The fighting took place south of the modern town; this pin identifies the marker, not the battlefield.",
+    "sources": [
+      "https://www.hmdb.org/m.asp?m=215683",
+      "https://www.alabamahistory.net/copy-of-tallapoosa",
+      "https://encyclopediaofalabama.org/article/vance/"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.175167,
+      -87.234667
+    ],
+    "locations": [
+      {
+        "label": "Trion marker at Vance Public Library",
+        "role": "Memorial",
+        "status": "site",
+        "coordinates": [
+          33.175167,
+          -87.234667
+        ],
+        "location": "Trion marker at Vance Public Library",
+        "source": "https://www.alabamahistory.net/copy-of-tallapoosa",
+        "coordinateSource": "https://www.hmdb.org/m.asp?m=215683",
+        "coordinatePrecision": "Historical marker · battlefield south of here"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0058",
+    "title": "Mercedes-Benz begins production — Vance area",
+    "year": 1997,
+    "communities": [
+      "Vance"
+    ],
+    "location": "Mercedes Drive plant campus, Tuscaloosa County",
+    "status": "site",
+    "summary": "Mercedes-Benz selected Tuscaloosa County for its first U.S. passenger-vehicle plant in 1993. Operations began in 1997 with the M-Class. The pin is a county address point for the plant campus in the Vance area, not an individual building or assembly line.",
+    "sources": [
+      "https://mbusi.com/about/corporate-info/",
+      "https://group.mercedes-benz.com/careers/about-us/locations/location-detail-page-5244.html"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.184965,
+      -87.260224
+    ],
+    "locations": [
+      {
+        "label": "Mercedes-Benz plant campus, 1 Mercedes Drive",
+        "role": "Public landmark",
+        "status": "site",
+        "coordinates": [
+          33.184965,
+          -87.260224
+        ],
+        "location": "Mercedes-Benz plant campus, 1 Mercedes Drive",
+        "source": "https://mbusi.com/about/corporate-info/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1%20AND%20st_name%20LIKE%20'%25MERCEDES%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Documented industrial campus · site address point"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0059",
+    "title": "Tuscaloosa Mills — Cottondale factory village",
+    "year": 1897,
+    "communities": [
+      "Cottondale"
+    ],
+    "location": "Cottondale, Tuscaloosa County",
+    "status": "lead",
+    "summary": "An archival photograph shows the mill associated with Tuscaloosa Mills. The city’s virtual museum records that David Rosenau’s company was organized in 1897 and bought the factory and its surrounding village. The museum says lightning caused the mill fire but gives no date for it. The map shows Cottondale only; the mill footprint has not been verified.",
+    "sources": [
+      "https://tavm.omeka.net/items/show/276",
+      "https://alabamamaps.ua.edu/historicalplaces/text/TuscaloosaText.pdf#page=3"
+    ],
+    "locationRole": "associated",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Cottondale factory village",
+        "role": "Associated site",
+        "location": "Cottondale factory village",
+        "status": "lead",
+        "source": "https://tavm.omeka.net/items/show/276",
+        "referenceCoordinates": [
+          33.189563,
+          -87.4516703
+        ],
+        "referenceLabel": "Cottondale, Tuscaloosa County",
+        "referencePrecision": "Community reference · factory footprint still unverified",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116690"
+      }
+    ],
+    "defendants": [],
+    "yearLabel": "1897 company organized"
+  },
+  {
+    "id": "bs-0060",
+    "title": "Central Iron Foundry — Holt",
+    "year": 1901,
+    "communities": [
+      "Holt"
+    ],
+    "location": "Former Central Iron Foundry grounds, Holt Road NE",
+    "status": "site",
+    "summary": "The federal Historic American Engineering Record documents iron and foundry development at Holt beginning in 1901. Its photographs and drawings show the scale of the former industrial complex. The map marks the documented site’s address area, not a particular furnace or building.",
+    "sources": [
+      "https://loc.gov/pictures/item/al1112/",
+      "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1112/data/al1112data.pdf",
+      "https://tavm.omeka.net/items/show/663"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.23658,
+      -87.505909
+    ],
+    "locations": [
+      {
+        "label": "Former foundry grounds, 1700 Holt Road NE",
+        "role": "Historical landmark",
+        "status": "site",
+        "coordinates": [
+          33.23658,
+          -87.505909
+        ],
+        "location": "Former foundry grounds, 1700 Holt Road NE",
+        "source": "https://loc.gov/pictures/item/al1112/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1700%20AND%20st_name%20LIKE%20'%25HOLT%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Documented industrial property · individual structure not pinpointed"
+      }
+    ],
+    "defendants": [],
+    "yearLabel": "1901 site history begins"
+  },
+  {
+    "id": "bs-0061",
+    "title": "Holt Civic Club v. City of Tuscaloosa",
+    "year": 1978,
+    "communities": [
+      "Holt"
+    ],
+    "location": "Holt, Tuscaloosa County",
+    "status": "lead",
+    "summary": "Residents of unincorporated Holt challenged Tuscaloosa’s exercise of some municipal powers beyond its city limits while Holt residents could not vote in city elections. The U.S. Supreme Court rejected that constitutional challenge in 1978. The marker identifies the community at issue, not a courthouse or meeting place.",
+    "sources": [
+      "https://www.govinfo.gov/content/pkg/USREPORTS-439/pdf/USREPORTS-439-60.pdf#page=1",
+      "https://www.oyez.org/cases/1978/77-515"
+    ],
+    "locationRole": "associated",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Holt community",
+        "role": "Associated site",
+        "location": "Holt community",
+        "status": "lead",
+        "source": "https://www.govinfo.gov/content/pkg/USREPORTS-439/pdf/USREPORTS-439-60.pdf#page=1",
+        "referenceCoordinates": [
+          33.2340066,
+          -87.4844489
+        ],
+        "referenceLabel": "Holt, Tuscaloosa County",
+        "referencePrecision": "Community reference · no individual venue implied",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/120295"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0062",
+    "title": "Lake Lurleen State Park reopens — Coker area",
+    "year": 2026,
+    "communities": [
+      "Coker"
+    ],
+    "location": "Lake Lurleen State Park, Coker area",
+    "status": "site",
+    "summary": "Alabama’s conservation department reported the park’s reopening in April 2026 after renovations. The pin marks the public park address, not the town of Coker or one specific trail improvement.",
+    "sources": [
+      "https://outdooralabama.com/articles/renovated-lake-lurleen-state-park-welcomes-visitors",
+      "https://www.alapark.com/parks/lake-lurleen-state-park"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.296844,
+      -87.676026
+    ],
+    "locations": [
+      {
+        "label": "Lake Lurleen State Park, 13226 Lake Lurleen Road",
+        "role": "Public landmark",
+        "status": "site",
+        "coordinates": [
+          33.296844,
+          -87.676026
+        ],
+        "location": "Lake Lurleen State Park, 13226 Lake Lurleen Road",
+        "source": "https://www.alapark.com/parks/lake-lurleen-state-park",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D13226%20AND%20st_name%20LIKE%20'%25LAKE%20LURLEEN%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Documented public park · address point"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0063",
+    "title": "James Lee Tilley — Elrod",
+    "year": 1987,
+    "communities": [
+      "Elrod"
+    ],
+    "location": "Former baseball-field vicinity, Elrod",
+    "status": "area",
+    "summary": "WBRC reported that James Lee Tilley was found near the Elrod baseball field off County Road 15. Later local reporting identifies the former ballpark with a volunteer fire station and reports that Terry Ray Snow pleaded guilty to manslaughter. A 2011 county map and a mapped fire station identify the Elrod station vicinity. The 1987 recovery spot itself is not established.",
+    "sources": [
+      "https://www.wbrc.com/story/19968931/tuscaloosa-police-solve-25-year-old-cold-case/",
+      "https://www.wbrc.com/story/21087775/tuscaloosa-cold-case-unit-charges-man-in-1987-murder/",
+      "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-ii-secrets-suspects",
+      "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-20110216.pdf#page=13"
+    ],
+    "locationRole": "recovery",
+    "coordinates": [
+      33.255679,
+      -87.792475
+    ],
+    "locations": [
+      {
+        "role": "Recovery vicinity",
+        "label": "Former Elrod ballfield vicinity",
+        "location": "Near Sipsey Valley VFD’s Elrod station",
+        "status": "area",
+        "coordinates": [
+          33.255679,
+          -87.792475
+        ],
+        "source": "https://patch.com/alabama/tuscaloosa/whats-done-dark-part-ii-secrets-suspects",
+        "coordinateSource": "https://www.topoquest.com/map/usgs-24k/alabama/elrod/14214",
+        "coordinatePrecision": "Present-day fire-station landmark · exact 1987 recovery spot unverified",
+        "propertySources": [
+          "https://www.tuscco.com/wp-content/uploads/2022/03/Executed-20110216.pdf#page=13",
+          "https://www.wbrc.com/story/19968931/tuscaloosa-police-solve-25-year-old-cold-case/"
+        ]
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0064",
+    "title": "Edgeworth v. State — Samantha",
+    "year": 1973,
+    "communities": [
+      "Samantha"
+    ],
+    "location": "Samantha, northern Tuscaloosa County",
+    "status": "lead",
+    "summary": "An Alabama Court of Criminal Appeals opinion places a 1973 killing in a home in Samantha and records the appeal of a second-degree murder conviction. The map shows the community, not a private home.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1974/304-so-2d-911-0.html"
+    ],
+    "locationRole": "associated",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Samantha community",
+        "role": "Incident area",
+        "location": "Samantha community",
+        "status": "lead",
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1974/304-so-2d-911-0.html",
+        "referenceCoordinates": [
+          33.422337,
+          -87.6052856
+        ],
+        "referenceLabel": "Samantha, Tuscaloosa County",
+        "referencePrecision": "Community reference · private residence not plotted",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/157010"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0065",
+    "title": "Kellerman coal mine and company town",
+    "year": 1903,
+    "communities": [
+      "Kellerman"
+    ],
+    "location": "Kellerman, northeastern Tuscaloosa County",
+    "status": "lead",
+    "summary": "Archival research on Burchfield and Kellerman describes how Central Iron and Coal built a mining community around 1903 and connected it by rail to its Holt operations. The map identifies the former community, not a particular shaft, worker’s house, or track alignment.",
+    "sources": [
+      "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150",
+      "https://labor.alabama.gov/Inspections/Mining/Directory_of_Mine_Maps_2013.pdf#page=108"
+    ],
+    "locationRole": "associated",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Kellerman community",
+        "role": "Associated site",
+        "location": "Kellerman community",
+        "status": "lead",
+        "source": "https://digitalarchives.aum.edu/sites/default/files/2025-09/Byrd_J_Thesis_2021.pdf#page=150",
+        "referenceCoordinates": [
+          33.34067,
+          -87.3047221
+        ],
+        "referenceLabel": "Kellerman, Tuscaloosa County",
+        "referencePrecision": "Community reference · not a mine shaft",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/121109"
       }
     ],
     "defendants": []

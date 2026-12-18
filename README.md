@@ -6,6 +6,10 @@ A historical property archive for Tuscaloosa County, Alabama.
 
 Serve the repository over HTTP (GitHub Pages or a local static server); `index.html` fetches `data/stories.json`. The JSON is the canonical collection, with stable IDs, source URLs, location role and nullable coordinates. Leaflet and OpenStreetMap require an internet connection. Saved coordinates load at startup; no live geocoding is used. Street-block pins use several county address points to represent the block, not individual residences. Shared locations use one marker with a story count. Locality pins remain optional and are not incident pins. Each newly mapped location links to its incident and coordinate sources.
 
+## Browse the county
+
+The Community picker uses the [USGS GNIS Alabama extract](https://prd-tnm.s3.amazonaws.com/StagedProducts/GeographicNames/DomesticNames/DomesticNames_AL_Text.zip), class Populated Place, county FIPS 01125. The index includes neighborhoods and historical names, not just incorporated towns or legally defined townships. Named points were checked against the [U.S. Census TIGERweb county boundary](https://tigerweb.geo.census.gov/tigerweb/) and stored in `data/communities.json`. The boundary is simplified for display, not for legal or surveying use. A blue ring is the named point, not a story pin. The picker matches explicit community tags and named location labels, not proximity; an empty result does not imply nothing happened there.
+
 ## Research priorities
 
 - [Alabama Memory Project](https://adhc.lib.ua.edu/Alabama_Memory/s/alabamamemoryproject/page/our-methods)

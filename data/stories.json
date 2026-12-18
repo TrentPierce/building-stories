@@ -5365,5 +5365,764 @@
     "editorialStatus": "published",
     "media": [],
     "lastVerified": "2026-12-18"
+  },
+  {
+    "id": "bs-0106",
+    "title": "Foster Auditorium and Malone–Hood Plaza",
+    "year": 1963,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "civil_rights",
+    "tags": [
+      "civil_rights",
+      "landmark"
+    ],
+    "location": "801 6th Avenue, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "day",
+    "editorialStatus": "published",
+    "summary": "Vivian Malone and James Hood registered at Foster Auditorium after federal intervention ended Governor George Wallace’s attempt to block their enrollment. The adjacent plaza interprets their role and the university’s desegregation.",
+    "coordinates": [
+      33.20776729,
+      -87.54398724
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Foster Auditorium and Malone–Hood Plaza",
+        "location": "801 6th Avenue, Tuscaloosa",
+        "status": "verified",
+        "coordinates": [
+          33.20776729,
+          -87.54398724
+        ],
+        "source": "https://www.ua.edu/about/history/desegregation/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D801+AND+st_name%3D%276TH%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0106",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/46",
+          "note": "Exterior plaza and interpretive marker; campus building access varies."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20776729%2C-87.54398724"
+      }
+    ],
+    "incidentSource": "https://www.ua.edu/about/history/desegregation/",
+    "sources": [
+      "https://www.ua.edu/about/history/desegregation/",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D801+AND+st_name%3D%276TH%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/46",
+      "https://www.loc.gov/pictures/item/2004666305/",
+      "https://commons.wikimedia.org/wiki/File:Malone_Hood_Plaza_University_of_Alabama_northeast_view.jpg",
+      "https://npgallery.nps.gov/GetAsset/0f527668-0e27-4aca-9386-21be570f1386#page=40"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Vivian Malone entering Foster Auditorium",
+        "dateLabel": "June 11, 1963",
+        "attribution": "Warren K. Leffler / Library of Congress",
+        "archiveUrl": "https://www.loc.gov/pictures/item/2004666305/",
+        "rights": "Library of Congress archive link; see collection rights advisory",
+        "phase": "then"
+      },
+      {
+        "title": "Malone–Hood Plaza northeast view",
+        "dateLabel": "2010",
+        "attribution": "Ttownfeen / Wikimedia Commons",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Malone_Hood_Plaza_University_of_Alabama_northeast_view.jpg",
+        "rights": "Public domain",
+        "phase": "later",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Malone_Hood_Plaza_University_of_Alabama_northeast_view.jpg/960px-Malone_Hood_Plaza_University_of_Alabama_northeast_view.jpg",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:Malone_Hood_Plaza_University_of_Alabama_northeast_view.jpg",
+        "displayPermission": "public-domain"
+      }
+    ],
+    "date": "1963-06-11"
+  },
+  {
+    "id": "bs-0107",
+    "title": "Murphy–Collins House and African American Museum",
+    "year": 1923,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark",
+      "civil_rights"
+    ],
+    "location": "2601 Paul W. Bryant Drive, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "Pioneering funeral director Will Murphy and educator Laura Murphy built a family home in the 1920s. Material salvaged from the old capitol fire was incorporated into the house, now a museum dedicated to African American history.",
+    "coordinates": [
+      33.20398829,
+      -87.56927339
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Murphy–Collins House and African American Museum",
+        "location": "2601 Paul W. Bryant Drive, Tuscaloosa",
+        "status": "verified",
+        "coordinates": [
+          33.20398829,
+          -87.56927339
+        ],
+        "source": "https://civilrightstuscaloosa.org/trail/stop-17/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2601+AND+st_name%3D%27PAUL+W+BRYANT%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0107",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://civilrightstuscaloosa.org/trail/stop-17/",
+          "note": "Public history site; check museum arrangements before visiting."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20398829%2C-87.56927339"
+      }
+    ],
+    "incidentSource": "https://civilrightstuscaloosa.org/trail/stop-17/",
+    "sources": [
+      "https://civilrightstuscaloosa.org/trail/stop-17/",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2601+AND+st_name%3D%27PAUL+W+BRYANT%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://npgallery.nps.gov/GetAsset/afe893e8-4b03-443b-a66c-4542efd8a01d#page=7"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Murphy–Collins House nomination photographs",
+        "dateLabel": "1991",
+        "attribution": "Alabama Historical Commission / NPS",
+        "archiveUrl": "https://npgallery.nps.gov/GetAsset/afe893e8-4b03-443b-a66c-4542efd8a01d#page=7",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      }
+    ]
+  },
+  {
+    "id": "bs-0108",
+    "title": "Bama Theatre opens during the New Deal",
+    "year": 1938,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark",
+      "local_history"
+    ],
+    "location": "600 Greensboro Avenue, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "day",
+    "editorialStatus": "published",
+    "summary": "The city and the federal Public Works Administration built the theater on the former City Hall and municipal jail site. Tuscaloosa’s first fully air-conditioned public building opened with a parade and a screening of Bringing Up Baby.",
+    "coordinates": [
+      33.20855977,
+      -87.56817584
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Bama Theatre opens during the New Deal",
+        "location": "600 Greensboro Avenue, Tuscaloosa",
+        "status": "verified",
+        "coordinates": [
+          33.20855977,
+          -87.56817584
+        ],
+        "source": "https://www.tuscarts.org/bama-theatre/history",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D600+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0108",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://www.tuscarts.org/bama-theatre/history",
+          "note": "Public event venue; check the schedule. Exterior can be seen from the sidewalk."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20855977%2C-87.56817584"
+      }
+    ],
+    "incidentSource": "https://www.tuscarts.org/bama-theatre/history",
+    "sources": [
+      "https://www.tuscarts.org/bama-theatre/history",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D600+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://encyclopediaofalabama.org/media/bama-theatre-construction/",
+      "https://commons.wikimedia.org/wiki/File:Bama_Theatre-City_Hall_Building.jpg"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Bama Theatre under construction",
+        "dateLabel": "1937–1938",
+        "attribution": "Encyclopedia of Alabama archive",
+        "archiveUrl": "https://encyclopediaofalabama.org/media/bama-theatre-construction/",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      },
+      {
+        "title": "Bama Theatre and City Hall exterior",
+        "dateLabel": "Later exterior photograph",
+        "attribution": "Brettstout / Wikimedia Commons",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Bama_Theatre-City_Hall_Building.jpg",
+        "rights": "Public domain",
+        "phase": "later",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Bama_Theatre-City_Hall_Building.jpg",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:Bama_Theatre-City_Hall_Building.jpg",
+        "displayPermission": "public-domain"
+      }
+    ],
+    "date": "1938-04-12"
+  },
+  {
+    "id": "bs-0109",
+    "title": "Battle–Friedman House",
+    "year": 1835,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark"
+    ],
+    "location": "1010 Greensboro Avenue, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "This antebellum townhouse and its gardens preserve a part of pre-Civil War Tuscaloosa. Historic Tuscaloosa notes the likely role of enslaved craftsmen in its construction. The Friedman family later gave the property to the city.",
+    "coordinates": [
+      33.20441784,
+      -87.56669956
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Battle–Friedman House",
+        "location": "1010 Greensboro Avenue, Tuscaloosa",
+        "status": "verified",
+        "coordinates": [
+          33.20441784,
+          -87.56669956
+        ],
+        "source": "https://www.historictuscaloosa.org/battle-friedman-house-property",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1010+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0109",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://www.historictuscaloosa.org/battle-friedman-house-property",
+          "note": "Check operator for tours, grounds access and private events."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20441784%2C-87.56669956"
+      }
+    ],
+    "incidentSource": "https://www.historictuscaloosa.org/battle-friedman-house-property",
+    "sources": [
+      "https://www.historictuscaloosa.org/battle-friedman-house-property",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1010+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://commons.wikimedia.org/wiki/File:Battle-Friedman_House.jpg",
+      "https://commons.wikimedia.org/wiki/File:Battle-Friedman_House_Street_View.jpg"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Battle–Friedman House, HABS exterior",
+        "dateLabel": "1934",
+        "attribution": "W. N. Manning / Historic American Buildings Survey",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Battle-Friedman_House.jpg",
+        "rights": "Public domain",
+        "phase": "then",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Battle-Friedman_House.jpg",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:Battle-Friedman_House.jpg",
+        "displayPermission": "public-domain"
+      },
+      {
+        "title": "Battle–Friedman House from the street",
+        "dateLabel": "2020",
+        "attribution": "M2burnett / Wikimedia Commons",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Battle-Friedman_House_Street_View.jpg",
+        "rights": "CC BY-SA 4.0",
+        "phase": "later",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Battle-Friedman_House_Street_View.jpg/960px-Battle-Friedman_House_Street_View.jpg",
+        "rightsUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "displayPermission": "open-license"
+      }
+    ]
+  },
+  {
+    "id": "bs-0110",
+    "title": "Jemison–Van de Graaff Mansion and Friedman Library",
+    "year": 1862,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark"
+    ],
+    "location": "1305 Greensboro Avenue, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "The Italianate mansion was built around the time of the Civil War. Preservation saved it from demolition; the building served as the Friedman Public Library before its restoration as a historic property.",
+    "coordinates": [
+      33.2020665,
+      -87.56459323
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Jemison–Van de Graaff Mansion and Friedman Library",
+        "location": "1305 Greensboro Avenue, Tuscaloosa",
+        "status": "verified",
+        "coordinates": [
+          33.2020665,
+          -87.56459323
+        ],
+        "source": "https://www.historictuscaloosa.org/jemison-van-de-graaff-mansion-property",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1305+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0110",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://www.historictuscaloosa.org/jemison-van-de-graaff-mansion-property",
+          "note": "Historic property; check operator for interior access."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.2020665%2C-87.56459323"
+      }
+    ],
+    "incidentSource": "https://www.historictuscaloosa.org/jemison-van-de-graaff-mansion-property",
+    "sources": [
+      "https://www.historictuscaloosa.org/jemison-van-de-graaff-mansion-property",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1305+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://commons.wikimedia.org/wiki/File:Jemison-Van_de_Graaf_Mansion.jpg",
+      "https://commons.wikimedia.org/wiki/File:Jemison_Van_de_Graaff_Mansion.jpg"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Jemison–Van de Graaff Mansion, HABS exterior",
+        "dateLabel": "1993",
+        "attribution": "Jack E. Boucher / Historic American Buildings Survey",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Jemison-Van_de_Graaf_Mansion.jpg",
+        "rights": "Public domain",
+        "phase": "then",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Jemison-Van_de_Graaf_Mansion.jpg",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:Jemison-Van_de_Graaf_Mansion.jpg",
+        "displayPermission": "public-domain"
+      },
+      {
+        "title": "Jemison–Van de Graaff Mansion exterior",
+        "dateLabel": "2010",
+        "attribution": "Altairisfar / Wikimedia Commons",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Jemison_Van_de_Graaff_Mansion.jpg",
+        "rights": "CC BY-SA 3.0",
+        "phase": "later",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5d/Jemison_Van_de_Graaff_Mansion.jpg/960px-Jemison_Van_de_Graaff_Mansion.jpg",
+        "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "displayPermission": "open-license"
+      }
+    ]
+  },
+  {
+    "id": "bs-0111",
+    "title": "Gorgas House, survivor of the campus fire",
+    "year": 1829,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark",
+      "fire"
+    ],
+    "location": "810 Capstone Drive, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "Built as an early campus steward’s residence and dining hall, the Gorgas House survived the 1865 destruction of much of the University of Alabama campus. The surviving building is now a university museum.",
+    "coordinates": [
+      33.21266109,
+      -87.54765312
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Gorgas House, survivor of the campus fire",
+        "location": "810 Capstone Drive, Tuscaloosa",
+        "status": "verified",
+        "coordinates": [
+          33.21266109,
+          -87.54765312
+        ],
+        "source": "https://gorgashouse.museums.ua.edu/about/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D810+AND+st_name%3D%27CAPSTONE%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0111",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://gorgashouse.museums.ua.edu/about/",
+          "note": "Museum; check university calendar or posted access details."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.21266109%2C-87.54765312"
+      }
+    ],
+    "incidentSource": "https://gorgashouse.museums.ua.edu/about/",
+    "sources": [
+      "https://gorgashouse.museums.ua.edu/about/",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D810+AND+st_name%3D%27CAPSTONE%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://calendar.ua.edu/event/legendary-locations-gorgas-house-museum",
+      "https://commons.wikimedia.org/wiki/File:Josiah_Gorgas_House.jpg",
+      "https://commons.wikimedia.org/wiki/File:Gorgas_House_Tuscaloosa.jpg"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Josiah Gorgas House, HABS exterior",
+        "dateLabel": "1934",
+        "attribution": "W. N. Manning / Historic American Buildings Survey",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Josiah_Gorgas_House.jpg",
+        "rights": "Public domain",
+        "phase": "then",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Josiah_Gorgas_House.jpg",
+        "rightsUrl": "https://commons.wikimedia.org/wiki/File:Josiah_Gorgas_House.jpg",
+        "displayPermission": "public-domain"
+      },
+      {
+        "title": "Gorgas House exterior",
+        "dateLabel": "2007",
+        "attribution": "Jeffrey Reed / Wikimedia Commons",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Gorgas_House_Tuscaloosa.jpg",
+        "rights": "CC BY-SA 3.0",
+        "phase": "later",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/64/Gorgas_House_Tuscaloosa.jpg/960px-Gorgas_House_Tuscaloosa.jpg",
+        "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "displayPermission": "open-license"
+      }
+    ]
+  },
+  {
+    "id": "bs-0112",
+    "title": "The Old Tavern, a relocated stagecoach inn",
+    "year": 1827,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark",
+      "business"
+    ],
+    "location": "500 Nicks Kids Avenue, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "The Old Tavern served stagecoach travelers during Tuscaloosa’s time as the state capital. Preservationists moved the structure in 1966. The pin marks its present museum site, not the original inn footprint.",
+    "coordinates": [
+      33.20826139,
+      -87.57385797
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "The Old Tavern, a relocated stagecoach inn",
+        "location": "500 Nicks Kids Avenue, Tuscaloosa",
+        "status": "verified",
+        "coordinates": [
+          33.20826139,
+          -87.57385797
+        ],
+        "source": "https://www.historictuscaloosa.org/the-old-tavern-property",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D500+AND+st_name%3D%27NICKS+KIDS%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0112",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://www.historictuscaloosa.org/the-old-tavern-property",
+          "note": "Check operator for tour availability; the structure has been moved."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20826139%2C-87.57385797"
+      }
+    ],
+    "incidentSource": "https://www.historictuscaloosa.org/the-old-tavern-property",
+    "sources": [
+      "https://www.historictuscaloosa.org/the-old-tavern-property",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D500+AND+st_name%3D%27NICKS+KIDS%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://encyclopediaofalabama.org/media/old-tavern/"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "The Old Tavern, historical image",
+        "dateLabel": "Historic photograph; see archive caption",
+        "attribution": "Historic American Buildings Survey, via Encyclopedia of Alabama",
+        "archiveUrl": "https://encyclopediaofalabama.org/media/old-tavern/",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      }
+    ]
+  },
+  {
+    "id": "bs-0113",
+    "title": "Howard–Linton Barbershop and the civil rights movement",
+    "year": 1964,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "civil_rights",
+    "tags": [
+      "civil_rights",
+      "business"
+    ],
+    "location": "1311 T.Y. Rogers Jr. Avenue, Tuscaloosa (historic address)",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "The barbershop and beauty salon served as a center for organizing and as refuge during the 1964 protests. Thomas Linton later used the shop to share artifacts and accounts of the movement. The city built an interpretive plaza at a separately numbered address.",
+    "coordinates": [
+      33.2006512057,
+      -87.5686725266
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Howard–Linton Barbershop and the civil rights movement",
+        "location": "1311 T.Y. Rogers Jr. Avenue, Tuscaloosa (historic address)",
+        "status": "verified",
+        "coordinates": [
+          33.2006512057,
+          -87.5686725266
+        ],
+        "source": "https://civilrightstuscaloosa.org/trail/stop-18-2/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1311+AND+fullrdname+LIKE+%27%25ROGERS%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · visit area may differ from historic scene",
+        "precisionClass": "address",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0113"
+      },
+      {
+        "label": "Linton’s Barbershop Plaza",
+        "location": "1305 T.Y. Rogers Jr. Avenue, Tuscaloosa",
+        "role": "Public interpretive plaza",
+        "status": "verified",
+        "coordinates": [
+          33.20089184,
+          -87.56897849
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1305+AND+fullrdname+LIKE+%27%25ROGERS%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · modern public plaza, separate from original shop address",
+        "precisionClass": "address",
+        "source": "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza",
+        "propertyId": "lintons-plaza",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza",
+          "note": "Public interpretive plaza; this is not an interior barbershop museum."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.20089184%2C-87.56897849"
+      }
+    ],
+    "incidentSource": "https://civilrightstuscaloosa.org/trail/stop-18-2/",
+    "sources": [
+      "https://civilrightstuscaloosa.org/trail/stop-18-2/",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1311+AND+fullrdname+LIKE+%27%25ROGERS%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/",
+      "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza",
+      "https://tuscaloosanow.com/lintons-barbershop-plaza-ribbon-cutting/",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1305+AND+fullrdname+LIKE+%27%25ROGERS%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Thomas Linton inside his barbershop",
+        "dateLabel": "Date not stated in article caption",
+        "attribution": "Tuscaloosa Now",
+        "archiveUrl": "https://tuscaloosanow.com/lintons-barbershop-plaza-ribbon-cutting/",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      },
+      {
+        "title": "City plaza and interpretive installation",
+        "dateLabel": "2026",
+        "attribution": "City of Tuscaloosa",
+        "archiveUrl": "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "later"
+      }
+    ],
+    "researchNote": "Preserve the distinction between the historic 1311 address and the 1305 entrance to the public plaza."
+  },
+  {
+    "id": "bs-0114",
+    "title": "Grant’s Creek and the 1833 education convention",
+    "year": 1833,
+    "communities": [
+      "Fosters"
+    ],
+    "category": "local_history",
+    "tags": [
+      "local_history",
+      "landmark"
+    ],
+    "location": "Grant’s Creek Church Road, Fosters",
+    "status": "site",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "The Alabama Baptist State Convention met at Grant’s Creek in 1833 and took steps toward establishing institutions including Howard College, now Samford University. The roadside marker interprets the meeting; the original meetinghouse no longer stands.",
+    "coordinates": [
+      33.0962167,
+      -87.7056
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Grant’s Creek interpretive marker",
+        "location": "Grant’s Creek Church Road, Fosters",
+        "status": "site",
+        "coordinates": [
+          33.0962167,
+          -87.7056
+        ],
+        "source": "https://thealabamabaptist.org/grants-creek-a-pillar-of-baptist-history/",
+        "coordinateSource": "https://www.hmdb.org/m.asp?m=203600",
+        "coordinatePrecision": "Documented feature point · see location note",
+        "precisionClass": "site",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0114"
+      }
+    ],
+    "incidentSource": "https://thealabamabaptist.org/grants-creek-a-pillar-of-baptist-history/",
+    "sources": [
+      "https://thealabamabaptist.org/grants-creek-a-pillar-of-baptist-history/",
+      "https://www.hmdb.org/m.asp?m=203600",
+      "https://digitalcollections.libraries.ua.edu/digital/collection/u0001_2008032/id/1633/"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Cemetery at Grant’s Creek Baptist Church; not the meetinghouse",
+        "dateLabel": "February 25, 1932",
+        "attribution": "Roland Harper / University of Alabama Libraries Special Collections",
+        "archiveUrl": "https://digitalcollections.libraries.ua.edu/digital/collection/u0001_2008032/id/1633/",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      }
+    ]
+  },
+  {
+    "id": "bs-0115",
+    "title": "King Bowstring Bridge: an 1882 span survives",
+    "year": 1882,
+    "communities": [
+      "Northport"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark",
+      "transport"
+    ],
+    "location": "Van de Graaff Arboretum and Historic Bridge Park",
+    "status": "site",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "A surviving span from an early Black Warrior River bridge was moved and reassembled in the arboretum. Its bowstring truss is visible in the park. The mapped point is the relocated span, not the original river crossing.",
+    "coordinates": [
+      33.22276,
+      -87.598573
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "King Bowstring Bridge: an 1882 span survives",
+        "location": "Van de Graaff Arboretum and Historic Bridge Park",
+        "status": "site",
+        "coordinates": [
+          33.22276,
+          -87.598573
+        ],
+        "source": "https://www.tcpara.org/p/van-de-graaff-arboretum",
+        "coordinateSource": "https://historicbridges.org/bridges/browser/?bridgebrowser=alabama/northport/",
+        "coordinatePrecision": "Documented feature point · see location note",
+        "precisionClass": "site",
+        "role": "Documented historical site",
+        "propertyId": "property-bs-0115",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://www.tcpara.org/p/van-de-graaff-arboretum",
+          "note": "Use the signed park approach and check the park conditions and opening times."
+        }
+      }
+    ],
+    "incidentSource": "https://www.tcpara.org/p/van-de-graaff-arboretum",
+    "sources": [
+      "https://www.tcpara.org/p/van-de-graaff-arboretum",
+      "https://historicbridges.org/bridges/browser/?bridgebrowser=alabama/northport/",
+      "https://tavm.omeka.net/items/show/2335"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Original bridge over the river; different site",
+        "dateLabel": "Undated",
+        "attribution": "Kenneth Willis, courtesy HistoricBridges.org",
+        "archiveUrl": "https://historicbridges.org/bridges/browser/?bridgebrowser=alabama/northport/",
+        "rights": "Rights reserved; link only",
+        "phase": "then"
+      },
+      {
+        "title": "Relocated span in the arboretum",
+        "dateLabel": "February 23, 2021",
+        "attribution": "Nathan Holth / HistoricBridges.org",
+        "archiveUrl": "https://historicbridges.org/bridges/browser/?bridgebrowser=alabama/northport/",
+        "rights": "Rights reserved; link only",
+        "phase": "later"
+      }
+    ]
   }
 ]

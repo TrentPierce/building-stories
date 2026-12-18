@@ -1558,5 +1558,159 @@
     ],
     "propertyId": null,
     "publicVisit": false
+  },
+  {
+    "id": "bs-0106-loc-1",
+    "storyId": "bs-0106",
+    "label": "Foster Auditorium and Malone–Hood Plaza",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.20776729,
+      -87.54398724
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0106",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0107-loc-1",
+    "storyId": "bs-0107",
+    "label": "Murphy–Collins House and African American Museum",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.20398829,
+      -87.56927339
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0107",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0108-loc-1",
+    "storyId": "bs-0108",
+    "label": "Bama Theatre opens during the New Deal",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.20855977,
+      -87.56817584
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0108",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0109-loc-1",
+    "storyId": "bs-0109",
+    "label": "Battle–Friedman House",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.20441784,
+      -87.56669956
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0109",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0110-loc-1",
+    "storyId": "bs-0110",
+    "label": "Jemison–Van de Graaff Mansion and Friedman Library",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.2020665,
+      -87.56459323
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0110",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0111-loc-1",
+    "storyId": "bs-0111",
+    "label": "Gorgas House, survivor of the campus fire",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.21266109,
+      -87.54765312
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0111",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0112-loc-1",
+    "storyId": "bs-0112",
+    "label": "The Old Tavern, a relocated stagecoach inn",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.20826139,
+      -87.57385797
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0112",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0113-loc-1",
+    "storyId": "bs-0113",
+    "label": "Howard–Linton Barbershop and the civil rights movement",
+    "role": "Documented historical site",
+    "precision": "address",
+    "coordinates": [
+      33.2006512057,
+      -87.5686725266
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0113",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0113-loc-2",
+    "storyId": "bs-0113",
+    "label": "Linton’s Barbershop Plaza",
+    "role": "Public interpretive plaza",
+    "precision": "address",
+    "coordinates": [
+      33.20089184,
+      -87.56897849
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "lintons-plaza",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0114-loc-1",
+    "storyId": "bs-0114",
+    "label": "Grant’s Creek interpretive marker",
+    "role": "Documented historical site",
+    "precision": "site",
+    "coordinates": [
+      33.0962167,
+      -87.7056
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0114",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0115-loc-1",
+    "storyId": "bs-0115",
+    "label": "King Bowstring Bridge: an 1882 span survives",
+    "role": "Documented historical site",
+    "precision": "site",
+    "coordinates": [
+      33.22276,
+      -87.598573
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "property-bs-0115",
+    "publicVisit": true
   }
 ]

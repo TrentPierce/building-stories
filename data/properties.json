@@ -190,5 +190,192 @@
         "source": "https://storymaps.arcgis.com/stories/a6b768ed2ca5414c8de03cf686d69d36"
       }
     ]
+  },
+  {
+    "id": "property-bs-0106",
+    "name": "Foster Auditorium and Malone–Hood Plaza",
+    "presentUse": "Foster Auditorium survives; its outdoor plaza and interpretation can be viewed separately from university events.",
+    "timeline": [
+      {
+        "dateLabel": "1963",
+        "text": "Malone and Hood registered here.",
+        "source": "https://www.ua.edu/about/history/desegregation/"
+      },
+      {
+        "dateLabel": "2010",
+        "text": "Malone–Hood Plaza was dedicated.",
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/46"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0107",
+    "name": "Murphy–Collins House and African American Museum",
+    "presentUse": "Museum and Civil Rights Trail stop; confirm admission and hours before an interior visit.",
+    "timeline": [
+      {
+        "dateLabel": "1920s",
+        "text": "The family built the home using salvaged material.",
+        "source": "https://civilrightstuscaloosa.org/trail/stop-17/"
+      },
+      {
+        "dateLabel": "1991",
+        "text": "The National Register nomination documented the house.",
+        "source": "https://npgallery.nps.gov/GetAsset/afe893e8-4b03-443b-a66c-4542efd8a01d#page=7"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0108",
+    "name": "Bama Theatre opens during the New Deal",
+    "presentUse": "Active public performance venue. Interior access follows the venue schedule.",
+    "timeline": [
+      {
+        "dateLabel": "1937–1938",
+        "text": "City and federal construction replaced the old municipal complex.",
+        "source": "https://www.tuscarts.org/bama-theatre/history"
+      },
+      {
+        "dateLabel": "April 12, 1938",
+        "text": "The theater opened with a parade and a movie.",
+        "source": "https://www.tuscarts.org/bama-theatre/history"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0109",
+    "name": "Battle–Friedman House",
+    "presentUse": "Historic property; use operator’s information for visiting arrangements.",
+    "timeline": [
+      {
+        "dateLabel": "Circa 1835",
+        "text": "Built as an antebellum townhouse.",
+        "source": "https://www.historictuscaloosa.org/battle-friedman-house-property"
+      },
+      {
+        "dateLabel": "Twentieth century",
+        "text": "Transferred into public cultural use.",
+        "source": "https://www.historictuscaloosa.org/battle-friedman-house-property"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0110",
+    "name": "Jemison–Van de Graaff Mansion and Friedman Library",
+    "presentUse": "Historic property. Confirm tour access and hours with Historic Tuscaloosa.",
+    "timeline": [
+      {
+        "dateLabel": "1859–1862",
+        "text": "The Italianate mansion was built.",
+        "source": "https://www.historictuscaloosa.org/jemison-van-de-graaff-mansion-property"
+      },
+      {
+        "dateLabel": "Twentieth century",
+        "text": "Saved and reused as a public library.",
+        "source": "https://www.historictuscaloosa.org/jemison-van-de-graaff-mansion-property"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0111",
+    "name": "Gorgas House, survivor of the campus fire",
+    "presentUse": "University museum. Confirm visit hours separately.",
+    "timeline": [
+      {
+        "dateLabel": "1829",
+        "text": "Built for the early University of Alabama campus.",
+        "source": "https://gorgashouse.museums.ua.edu/about/"
+      },
+      {
+        "dateLabel": "1865",
+        "text": "Survived the destruction of nearby university buildings.",
+        "source": "https://calendar.ua.edu/event/legendary-locations-gorgas-house-museum"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0112",
+    "name": "The Old Tavern, a relocated stagecoach inn",
+    "presentUse": "The museum building is at its relocated site near Capitol Park.",
+    "timeline": [
+      {
+        "dateLabel": "1827",
+        "text": "The building served travelers on the stagecoach route.",
+        "source": "https://www.historictuscaloosa.org/the-old-tavern-property"
+      },
+      {
+        "dateLabel": "1966",
+        "text": "The surviving building was moved for preservation.",
+        "source": "https://www.historictuscaloosa.org/the-old-tavern-property"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0113",
+    "name": "Howard–Linton Barbershop and the civil rights movement",
+    "presentUse": "The historical building is gone. The public plaza is listed by the City at 1305 T.Y. Rogers Jr. Avenue, not the original street number.",
+    "timeline": [
+      {
+        "dateLabel": "Circa 1940",
+        "text": "The shop and salon became a neighborhood gathering place.",
+        "source": "https://encyclopediaofalabama.org/article/tuscaloosa-civil-rights-trail/"
+      },
+      {
+        "dateLabel": "1964",
+        "text": "The shop helped sustain civil rights organizing and offered refuge during Bloody Tuesday.",
+        "source": "https://civilrightstuscaloosa.org/trail/stop-18-2/"
+      },
+      {
+        "dateLabel": "2026",
+        "text": "The city opened Linton’s Barbershop Plaza at 1305 T.Y. Rogers Jr. Avenue.",
+        "source": "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0114",
+    "name": "Grant’s Creek interpretive marker",
+    "presentUse": "Public-facing roadside marker. Church interiors and stopping conditions were not verified.",
+    "timeline": [
+      {
+        "dateLabel": "1833",
+        "text": "The convention discussed establishing college education in Alabama.",
+        "source": "https://thealabamabaptist.org/grants-creek-a-pillar-of-baptist-history/"
+      },
+      {
+        "dateLabel": "1968",
+        "text": "The original building no longer stood after this period; the roadside marker interprets the founding history.",
+        "source": "https://www.hmdb.org/m.asp?m=203600"
+      }
+    ]
+  },
+  {
+    "id": "property-bs-0115",
+    "name": "King Bowstring Bridge: an 1882 span survives",
+    "presentUse": "Public park and walking route to the reassembled span. Begin at the park’s listed entrance.",
+    "timeline": [
+      {
+        "dateLabel": "1882",
+        "text": "The bridge was built for a Black Warrior River crossing.",
+        "source": "https://tavm.omeka.net/items/show/2335"
+      },
+      {
+        "dateLabel": "Later preservation",
+        "text": "The surviving span was reassembled in the public arboretum.",
+        "source": "https://www.tcpara.org/p/van-de-graaff-arboretum"
+      }
+    ]
+  },
+  {
+    "id": "lintons-plaza",
+    "name": "Linton’s Barbershop Plaza",
+    "presentUse": "Public outdoor interpretation and timeline.",
+    "timeline": [
+      {
+        "dateLabel": "2026",
+        "text": "Opened by the City as a public plaza honoring Linton and local civil rights history.",
+        "source": "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza"
+      }
+    ]
   }
 ]

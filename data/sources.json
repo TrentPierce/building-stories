@@ -21,7 +21,8 @@
       "supporting"
     ],
     "stories": [
-      "bs-0001"
+      "bs-0001",
+      "bs-0113"
     ]
   },
   {
@@ -3560,6 +3561,463 @@
     ],
     "stories": [
       "bs-0105"
+    ]
+  },
+  {
+    "url": "https://www.ua.edu/about/history/desegregation/",
+    "host": "www.ua.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0106"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D801+AND+st_name%3D%276TH%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0106"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/46",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0106"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/pictures/item/2004666305/",
+    "host": "www.loc.gov",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0106"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Malone_Hood_Plaza_University_of_Alabama_northeast_view.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0106"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/0f527668-0e27-4aca-9386-21be570f1386#page=40",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0106"
+    ]
+  },
+  {
+    "url": "https://civilrightstuscaloosa.org/trail/stop-17/",
+    "host": "civilrightstuscaloosa.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0107"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D2601+AND+st_name%3D%27PAUL+W+BRYANT%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0107"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/afe893e8-4b03-443b-a66c-4542efd8a01d#page=7",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0107"
+    ]
+  },
+  {
+    "url": "https://www.tuscarts.org/bama-theatre/history",
+    "host": "www.tuscarts.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0108"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D600+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0108"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/media/bama-theatre-construction/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0108"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Bama_Theatre-City_Hall_Building.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0108"
+    ]
+  },
+  {
+    "url": "https://www.historictuscaloosa.org/battle-friedman-house-property",
+    "host": "www.historictuscaloosa.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0109"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1010+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0109"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Battle-Friedman_House.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0109"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Battle-Friedman_House_Street_View.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0109"
+    ]
+  },
+  {
+    "url": "https://www.historictuscaloosa.org/jemison-van-de-graaff-mansion-property",
+    "host": "www.historictuscaloosa.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0110"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1305+AND+st_name%3D%27GREENSBORO%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0110"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Jemison-Van_de_Graaf_Mansion.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0110"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Jemison_Van_de_Graaff_Mansion.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0110"
+    ]
+  },
+  {
+    "url": "https://gorgashouse.museums.ua.edu/about/",
+    "host": "gorgashouse.museums.ua.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0111"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D810+AND+st_name%3D%27CAPSTONE%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0111"
+    ]
+  },
+  {
+    "url": "https://calendar.ua.edu/event/legendary-locations-gorgas-house-museum",
+    "host": "calendar.ua.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0111"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Josiah_Gorgas_House.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0111"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Gorgas_House_Tuscaloosa.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0111"
+    ]
+  },
+  {
+    "url": "https://www.historictuscaloosa.org/the-old-tavern-property",
+    "host": "www.historictuscaloosa.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0112"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D500+AND+st_name%3D%27NICKS+KIDS%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0112"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/media/old-tavern/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0112"
+    ]
+  },
+  {
+    "url": "https://civilrightstuscaloosa.org/trail/stop-18-2/",
+    "host": "civilrightstuscaloosa.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0113"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1311+AND+fullrdname+LIKE+%27%25ROGERS%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0113"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza",
+    "host": "www.tuscaloosa.com",
+    "roles": [
+      "historical location",
+      "media archive",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0113"
+    ]
+  },
+  {
+    "url": "https://tuscaloosanow.com/lintons-barbershop-plaza-ribbon-cutting/",
+    "host": "tuscaloosanow.com",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0113"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1305+AND+fullrdname+LIKE+%27%25ROGERS%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0113"
+    ]
+  },
+  {
+    "url": "https://thealabamabaptist.org/grants-creek-a-pillar-of-baptist-history/",
+    "host": "thealabamabaptist.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0114"
+    ]
+  },
+  {
+    "url": "https://www.hmdb.org/m.asp?m=203600",
+    "host": "www.hmdb.org",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0114"
+    ]
+  },
+  {
+    "url": "https://digitalcollections.libraries.ua.edu/digital/collection/u0001_2008032/id/1633/",
+    "host": "digitalcollections.libraries.ua.edu",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0114"
+    ]
+  },
+  {
+    "url": "https://www.tcpara.org/p/van-de-graaff-arboretum",
+    "host": "www.tcpara.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0115"
+    ]
+  },
+  {
+    "url": "https://historicbridges.org/bridges/browser/?bridgebrowser=alabama/northport/",
+    "host": "historicbridges.org",
+    "roles": [
+      "geographic evidence",
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0115"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/2335",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0115"
     ]
   }
 ]

@@ -286,7 +286,8 @@
     "status": "site",
     "summary": "Rashid Little was killed outside CRU Lounge in 2024. Aaron Dewayne Hill was convicted of murder and sentenced to 33 years in 2026.",
     "sources": [
-      "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah"
+      "https://patch.com/alabama/tuscaloosa/murder-trial-begins-former-security-guard-accused-killing-man-tuscaloosa-hookah",
+      "https://www.wbrc.com/2026/05/01/former-bar-security-guard-sentenced-33-years-prison-connection-tuscaloosa-shooting/"
     ],
     "locationRole": "unconfirmed_or_incident",
     "coordinates": [
@@ -304,7 +305,7 @@
     "locations": [
       {
         "label": "CRU Lounge",
-        "role": "Reported location",
+        "role": "Incident site",
         "location": "6571 Highway 69 South, Tuscaloosa",
         "status": "site",
         "coordinates": [
@@ -326,6 +327,9 @@
         "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D6571+AND+%28st_name+LIKE+%27%2569%25%27+OR+fullrdname+LIKE+%27%2569%25%27%29&outFields=add_number%2Cfullrdname%2Cpost_comm%2Cinc_muni%2Cplacement&returnGeometry=true&outSR=4326&resultRecordCount=250",
         "coordinatePrecision": "Commercial street address · suite and exact incident point not pinned"
       }
+    ],
+    "keywords": [
+      "Highway 69 South"
     ]
   },
   {
@@ -1280,6 +1284,9 @@
     "coordinates": [
       33.1532,
       -87.5445
+    ],
+    "keywords": [
+      "Highway 69 South"
     ]
   },
   {
@@ -2035,7 +2042,10 @@
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153664"
       }
     ],
-    "defendants": []
+    "defendants": [],
+    "keywords": [
+      "Highway 69 South"
+    ]
   },
   {
     "id": "bs-0056",
@@ -2086,7 +2096,10 @@
       }
     ],
     "defendants": [],
-    "yearLabel": "1914 survey published"
+    "yearLabel": "1914 survey published",
+    "keywords": [
+      "Highway 69 South"
+    ]
   },
   {
     "id": "bs-0057",
@@ -2407,6 +2420,435 @@
         "referenceLabel": "Kellerman, Tuscaloosa County",
         "referencePrecision": "Community reference · not a mine shaft",
         "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/121109"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0066",
+    "title": "Hull damage in the 1904 Moundville tornado",
+    "year": 1904,
+    "communities": [
+      "Hull"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "Hull, south Tuscaloosa County",
+    "status": "lead",
+    "summary": "The National Weather Service places confirmed damage from the January 1904 Moundville tornado in Hull, where it records destruction of homes, a lumber mill and a church. The gray pin identifies Hull, not the location of one of those buildings or the storm’s exact track.",
+    "sources": [
+      "https://www.weather.gov/index.php/bmx/tornadodb_1904",
+      "https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_rottweiler_ver01/data/sn83045462/0028065551A/1904012201/0296.pdf#page=1"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Hull, south Tuscaloosa County",
+        "role": "Affected area",
+        "location": "Hull, south Tuscaloosa County",
+        "status": "lead",
+        "source": "https://www.weather.gov/index.php/bmx/tornadodb_1904",
+        "referenceCoordinates": [
+          33.0537336,
+          -87.571673
+        ],
+        "referenceLabel": "Hull, Tuscaloosa County",
+        "referencePrecision": "Hull locality only · buildings not located",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/159826"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0067",
+    "title": "Big Sandy Food Mart robbery",
+    "year": 2011,
+    "communities": [
+      "Hull"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "15239 Highway 69 South, Tuscaloosa County",
+    "status": "verified",
+    "summary": "A federal indictment identifies this Big Sandy Food Mart address as the scene of a December 2011 robbery. The mailing city is Moundville; the county address point is inside Tuscaloosa County. The cited announcement reports charges, not the final disposition.",
+    "sources": [
+      "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
+      "https://www.justice.gov/archive/usao/aln/News/May%202012/May%207%2C%20Tuscaloosa%20Brothers.html"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.0413574,
+      -87.5859302
+    ],
+    "locations": [
+      {
+        "label": "15239 Highway 69 South, Tuscaloosa County",
+        "role": "Incident site",
+        "location": "15239 Highway 69 South, Tuscaloosa County",
+        "status": "verified",
+        "source": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/tuscaloosa-brothers-indicted-and-arrested-for-armed-robberies",
+        "coordinates": [
+          33.0413574,
+          -87.5859302
+        ],
+        "coordinatePrecision": "Exact historical incident address · storefront address point",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D15239%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0068",
+    "title": "Chevron robbery — Highway 69 South",
+    "year": 2017,
+    "communities": [
+      "Taylorville"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "7836 Highway 69 South, Tuscaloosa",
+    "status": "verified",
+    "summary": "A federal case records the Chevron at this street number as the scene of an alleged December 2017 robbery. The address matches county GIS. The indictment announced other store robberies elsewhere; this pin is for the Highway 69 South site only.",
+    "sources": [
+      "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
+      "https://www.govinfo.gov/app/details/USCOURTS-alnd-7_18-cr-00400"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.1355204,
+      -87.5461342
+    ],
+    "locations": [
+      {
+        "label": "7836 Highway 69 South, Tuscaloosa",
+        "role": "Incident site",
+        "location": "7836 Highway 69 South, Tuscaloosa",
+        "status": "verified",
+        "source": "https://www.justice.gov/usao-ndal/pr/two-tuscaloosa-men-indicted-series-tuscaloosa-county-armed-store-robberies",
+        "coordinates": [
+          33.1355204,
+          -87.5461342
+        ],
+        "coordinatePrecision": "Exact historical incident address · storefront address point",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D7836%20AND%20st_name%20LIKE%20'%2569%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0069",
+    "title": "Animal-cruelty investigation off Maxwell Loop Road",
+    "year": 2013,
+    "communities": [
+      "Maxwell"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "Off Maxwell Loop Road, south Tuscaloosa County",
+    "status": "lead",
+    "summary": "The Tuscaloosa County Sheriff’s Office reported arrests and the rescue of dogs during a 2013 dogfighting investigation off Maxwell Loop Road. Reporting does not give a street number or a block, and a final court disposition was not verified. The gray point locates the road only.",
+    "sources": [
+      "https://www.wbrc.com/story/23830294/3-suspects-arrested-in-tuscaloosa-co-dog-fighting-bust/"
+    ],
+    "locationRole": "incident",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Off Maxwell Loop Road, south Tuscaloosa County",
+        "role": "Reported area",
+        "location": "Off Maxwell Loop Road, south Tuscaloosa County",
+        "status": "lead",
+        "source": "https://www.wbrc.com/story/23830294/3-suspects-arrested-in-tuscaloosa-co-dog-fighting-bust/",
+        "referenceCoordinates": [
+          33.0835,
+          -87.56608
+        ],
+        "referenceLabel": "Maxwell Loop Road, Tuscaloosa County",
+        "referencePrecision": "Road reference only · property not identified",
+        "referenceSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20LOOP%20RD%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0070",
+    "title": "Maxwell Circle shooting investigation",
+    "year": 2021,
+    "communities": [
+      "Englewood"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "1400 block of Maxwell Circle, south Tuscaloosa County",
+    "status": "area",
+    "summary": "The Tuscaloosa Violent Crimes Unit investigated a shooting that seriously injured a man in the 1400 block of Maxwell Circle off Highway 69 South. News reports describe arrests; this entry does not treat charges as convictions. Maxwell Circle is a different road from Maxwell Loop Road.",
+    "sources": [
+      "https://www.wbrc.com/2021/06/24/man-shot-tuscaloosa-neighborhood/",
+      "https://tuscaloosathread.com/maxwell-circle-shooting-arrest/"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.11227,
+      -87.55682
+    ],
+    "locations": [
+      {
+        "label": "1400 block of Maxwell Circle, south Tuscaloosa County",
+        "role": "Incident area",
+        "location": "1400 block of Maxwell Circle, south Tuscaloosa County",
+        "status": "area",
+        "source": "https://www.wbrc.com/2021/06/24/man-shot-tuscaloosa-neighborhood/",
+        "coordinates": [
+          33.11227,
+          -87.55682
+        ],
+        "coordinatePrecision": "Reported street block · representative point, not a residence",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25MAXWELL%20CIR%25'%20AND%20add_number%20BETWEEN%201400%20AND%201499&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0071",
+    "title": "Charolais Drive deaths — Hinton Place",
+    "year": 2022,
+    "communities": [
+      "Taylorville",
+      "Englewood"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "9700 block of Charolais Drive, Hinton Place",
+    "status": "area",
+    "summary": "The Tuscaloosa Violent Crimes Unit investigated the deaths of a mother and her son in Hinton Place and described the incident as an apparent murder-suicide. Deputies gave the 9700 block of Charolais Drive. The map represents that block rather than an individual home.",
+    "sources": [
+      "https://tuscaloosathread.com/police-identify-suspect-mother-son-killed-murder-suicide/",
+      "https://www.wbrc.com/2022/01/06/3-dead-including-mother-child-tuscaloosa-co-murder-suicide/"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.11721,
+      -87.54255
+    ],
+    "locations": [
+      {
+        "label": "9700 block of Charolais Drive, Hinton Place",
+        "role": "Incident area",
+        "location": "9700 block of Charolais Drive, Hinton Place",
+        "status": "area",
+        "source": "https://tuscaloosathread.com/police-identify-suspect-mother-son-killed-murder-suicide/",
+        "coordinates": [
+          33.11721,
+          -87.54255
+        ],
+        "coordinatePrecision": "Reported street block · representative point, not a residence",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=st_name%3D'CHAROLAIS'%20AND%20add_number%20BETWEEN%209700%20AND%209799&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0072",
+    "title": "Vehicle crash into La Gran Fiesta — Englewood Village",
+    "year": 2022,
+    "communities": [
+      "Englewood",
+      "Taylorville"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "9770 Highway 69 South, Suite K, Tuscaloosa",
+    "status": "verified",
+    "summary": "Tuscaloosa police reported multiple injuries after a vehicle struck and entered La Gran Fiesta. The Alabama ABC Board lists the restaurant in Suite K, which matches the county address layer. A separate collision was reported at Old Greensboro Road and Englewood Drive, but this pin is the restaurant.",
+    "sources": [
+      "https://www.wbrc.com/2022/07/17/multiple-people-injured-after-car-crashes-into-tuscaloosa-restaurant/",
+      "https://www.alabcboard.gov/node/47632166",
+      "https://patch.com/alabama/tuscaloosa/tuscaloosa-man-charged-after-crashing-mexican-restaurant"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.1170496,
+      -87.552888
+    ],
+    "locations": [
+      {
+        "label": "9770 Highway 69 South, Suite K, Tuscaloosa",
+        "role": "Incident site",
+        "location": "9770 Highway 69 South, Suite K, Tuscaloosa",
+        "status": "verified",
+        "source": "https://www.wbrc.com/2022/07/17/multiple-people-injured-after-car-crashes-into-tuscaloosa-restaurant/",
+        "coordinates": [
+          33.1170496,
+          -87.552888
+        ],
+        "coordinatePrecision": "Exact documented restaurant suite · county address point",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D9770%20AND%20fullrdname%20LIKE%20'%2569%20S%20K%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0073",
+    "title": "Englewood Drive shooting investigation",
+    "year": 2023,
+    "communities": [
+      "Englewood"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "1800 block of Englewood Drive, Tuscaloosa County",
+    "status": "area",
+    "summary": "The Tuscaloosa Violent Crimes Unit confirmed an investigation into gunfire reported on the 1800 block of Englewood Drive off Highway 69 South. No injuries were reported. The map shows the reported street block only.",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/no-injuries-after-saturday-night-shooting-englewood-drive"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.11475,
+      -87.56085
+    ],
+    "locations": [
+      {
+        "label": "1800 block of Englewood Drive, Tuscaloosa County",
+        "role": "Incident area",
+        "location": "1800 block of Englewood Drive, Tuscaloosa County",
+        "status": "area",
+        "source": "https://patch.com/alabama/tuscaloosa/no-injuries-after-saturday-night-shooting-englewood-drive",
+        "coordinates": [
+          33.11475,
+          -87.56085
+        ],
+        "coordinatePrecision": "Reported street block · representative point, not a residence",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25ENGLEWOOD%20DR%25'%20AND%20add_number%20BETWEEN%201800%20AND%201899&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0074",
+    "title": "Patricia Ann Brooks — Englewood Village Drive",
+    "year": 2024,
+    "communities": [
+      "Englewood"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "1100 block of Englewood Village Drive, Tuscaloosa",
+    "status": "area",
+    "summary": "Tuscaloosa police identified Patricia Ann Brooks as the pedestrian who died after being struck by a vehicle on this block of Englewood Village Drive. Police described it as a hit-and-run. The marker identifies the reported block, not a home or the precise impact point.",
+    "sources": [
+      "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-identify-woman-killed-hit-run-thursday",
+      "https://www.wvtm13.com/article/woman-killed-hit-run-tuscaloosa/61109087"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.11655,
+      -87.55349
+    ],
+    "locations": [
+      {
+        "label": "1100 block of Englewood Village Drive, Tuscaloosa",
+        "role": "Incident area",
+        "location": "1100 block of Englewood Village Drive, Tuscaloosa",
+        "status": "area",
+        "source": "https://patch.com/alabama/tuscaloosa/tuscaloosa-police-identify-woman-killed-hit-run-thursday",
+        "coordinates": [
+          33.11655,
+          -87.55349
+        ],
+        "coordinatePrecision": "Reported street block · precise impact point not confirmed",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=fullrdname%20LIKE%20'%25ENGLEWOOD%20VILLAGE%20DR%25'%20AND%20add_number%20BETWEEN%201100%20AND%201199&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0075",
+    "title": "Bobby Miller Activity Center shooting",
+    "year": 2025,
+    "communities": [
+      "Englewood",
+      "Taylorville"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "300 Bobby Miller Parkway, Tuscaloosa",
+    "status": "site",
+    "summary": "The Tuscaloosa Violent Crimes Unit reported a shooting inside the Bobby Miller Activity Center off Highway 69 South that seriously injured one person. The pin identifies the county recreation building. A charge was reported; a final disposition was not verified.",
+    "sources": [
+      "https://tuscaloosathread.com/teenager-charged-with-felony-assault-for-shooting-at-tuscaloosa-activity-center/",
+      "https://www.wvtm13.com/article/shooting-bobby-miller-center-tuscaloosa-county-police-1741999799/64191847",
+      "https://www.tcpara.org/p/miller-activity-center"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.1223267,
+      -87.5375071
+    ],
+    "locations": [
+      {
+        "label": "300 Bobby Miller Parkway, Tuscaloosa",
+        "role": "Incident site",
+        "location": "300 Bobby Miller Parkway, Tuscaloosa",
+        "status": "site",
+        "source": "https://tuscaloosathread.com/teenager-charged-with-felony-assault-for-shooting-at-tuscaloosa-activity-center/",
+        "coordinates": [
+          33.1223267,
+          -87.5375071
+        ],
+        "coordinatePrecision": "Documented incident building · county address point",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D300%20AND%20st_name%20LIKE%20'%25BOBBY%20MILLER%25'&outFields=fullrdname&returnGeometry=true&outSR=4326"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0076",
+    "title": "Willie P. Bryant — near Highway 69 milepost 137",
+    "year": 2026,
+    "communities": [
+      "Maxwell",
+      "Little Sandy"
+    ],
+    "keywords": [
+      "Highway 69 South"
+    ],
+    "location": "Alabama 69 South near milepost 137, Tuscaloosa County",
+    "status": "area",
+    "summary": "Alabama State Troopers placed the crash that killed Willie P. Bryant near milepost 137 on Alabama 69. The pin is the official ALDOT milepost, not an asserted point of impact.",
+    "sources": [
+      "https://www.wbrc.com/2026/08/14/motorcyclist-killed-when-thrown-bike-tuscaloosa-county-road/",
+      "https://tuscaloosathread.com/motorcyclist-killed-teen-hurt-69-south/"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.08124683,
+      -87.5607086
+    ],
+    "locations": [
+      {
+        "label": "Alabama 69 South near milepost 137, Tuscaloosa County",
+        "role": "Incident area",
+        "location": "Alabama 69 South near milepost 137, Tuscaloosa County",
+        "status": "area",
+        "source": "https://www.wbrc.com/2026/08/14/motorcyclist-killed-when-thrown-bike-tuscaloosa-county-road/",
+        "coordinates": [
+          33.08124683,
+          -87.5607086
+        ],
+        "coordinatePrecision": "ALDOT milepost 137 · reported vicinity, not impact point",
+        "coordinateSource": "https://services.arcgis.com/LZzQi3xDiclG6XvQ/ArcGIS/rest/services/ALDOT_Mile_Marker/FeatureServer/0/query?f=json&where=Milepost%3D137&geometry=-87.70%2C32.97%2C-87.47%2C33.18&geometryType=esriGeometryEnvelope&inSR=4326&outSR=4326&outFields=RouteId%2CMilepost"
       }
     ],
     "defendants": []

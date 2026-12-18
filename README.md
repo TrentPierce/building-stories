@@ -20,6 +20,13 @@ Serve the repository over HTTP (GitHub Pages or a local static server); `index.h
 
 Record incident dates, source URLs, location roles, confidence, and historical address evidence. Distinguish incident scenes from recovery sites. Do not identify current private residents or infer anything about them from a historical event. Use block-level locations by default for residences. A historical address explicitly requested for inclusion may be mapped at address level when a public primary record and the county address layer independently confirm it. Do not assume current buildings are the original structures. Preserve source discrepancies and check copyright before reproducing archival images.
 
+## Recent source coverage
+
+- [University of Alabama Police Daily Crime Log](https://police.ua.edu/daily-crime-log/): rolling public log, not the city's historical blotter. A log entry establishes a report, not guilt or a court disposition. Routine entries and sensitive private addresses are not imported.
+- [City of Tuscaloosa public records](https://www.tuscaloosa.com/government/city-clerk/public-records-request): route for underlying city reports; no request was submitted in this release.
+- [Sheriff’s Office missing persons](https://www.tcsoal.org/solve-crime/missing-persons), Alabama appeals, city police publications, MSHA investigations, USGS reports, NPS nominations, and Tuscaloosa Area Virtual Museum photographs supplied record-level evidence for v0.17.
+- Floods, tornadoes, and widespread events may use a single labeled landmark rather than a point of origin or a full event footprint. A commemorative marker is not an incident scene. The two Northport riverfront stories deliberately share one reference point.
+
 ## Hosting
 
 GitHub Pages serves the root of main at https://trentpierce.github.io/building-stories/.

@@ -1562,5 +1562,386 @@
       }
     ],
     "defendants": []
+  },
+  {
+    "id": "bs-0044",
+    "title": "Patrick Cory Holman — Sanders Ferry Road",
+    "year": 1993,
+    "location": "Sanders Ferry Road near Royal Pines, Tuscaloosa",
+    "status": "area",
+    "summary": "The Alabama Court of Criminal Appeals places the recovery of Patrick Cory Holman near the Royal Pines entrance on Sanders Ferry Road. Albert Mack III was convicted of capital murder. A 2024 appellate opinion affirmed an order setting aside his death sentence; that ruling did not overturn the conviction. The mapped junction is a present-day geographic reference, not the exact recovery spot or an established homicide site.",
+    "sources": [
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1998/cr-95-1226-0.html",
+      "https://law.justia.com/cases/alabama/court-of-appeals-criminal/2024/cr-2024-0013.html"
+    ],
+    "locationRole": "recovery",
+    "coordinates": [
+      33.1834,
+      -87.624383
+    ],
+    "locations": [
+      {
+        "label": "Sanders Ferry Road near Royal Pines",
+        "role": "Recovery area",
+        "location": "Sanders Ferry Road near Royal Pines",
+        "status": "area",
+        "source": "https://law.justia.com/cases/alabama/court-of-appeals-criminal/1998/cr-95-1226-0.html",
+        "coordinates": [
+          33.1834,
+          -87.624383
+        ],
+        "coordinateSource": "https://www.openstreetmap.org/node/64468427",
+        "coordinatePrecision": "Road-junction reference · exact 1993 recovery spot unverified",
+        "propertySources": [
+          "https://www.tuscaloosa.com/__aws/media/12245181_s-23-22-royal-pines-longleaf.pdf"
+        ]
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0045",
+    "title": "Brenda Kay Green — Abernant",
+    "year": 1988,
+    "location": "Abernant, eastern Tuscaloosa County",
+    "status": "lead",
+    "summary": "The Tuscaloosa County Sheriff’s Office lists Brenda Kay Green, 15 at the time, as missing and places her last known sighting in the Abernant area. The pin is a community reference only. It does not identify a home, establish what happened afterward, or imply a homicide.",
+    "sources": [
+      "https://www.tcsoal.org/solve-crime/missing-persons",
+      "https://www.tcsoal.org/solve-crime/cold-cases",
+      "https://www.namus.gov/MissingPersons/Case#/2351/details?nav"
+    ],
+    "locationRole": "associated",
+    "coordinates": null,
+    "locations": [
+      {
+        "label": "Abernant community",
+        "role": "Last known area",
+        "location": "Abernant community",
+        "status": "lead",
+        "source": "https://www.tcsoal.org/solve-crime/missing-persons",
+        "referenceCoordinates": [
+          33.29028,
+          -87.19806
+        ],
+        "referenceLabel": "Abernant, Tuscaloosa County",
+        "referencePrecision": "Community reference only · no verified incident site",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/112892"
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0046",
+    "title": "Northport tornado — Bridge Street district",
+    "year": 1932,
+    "location": "Historic Bridge Street district, Northport",
+    "status": "area",
+    "summary": "The tornado damaged the East Northport business district, the Black county training school, and nearby homes and businesses. A National Guard aerial photograph documents the aftermath. The historic Bridge Avenue river approach serves as a reference for one affected part of town, not the full storm path.",
+    "sources": [
+      "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42",
+      "https://tavm.omeka.net/items/show/1263"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.2154,
+      -87.573483
+    ],
+    "locations": [
+      {
+        "label": "Bridge Avenue riverfront, Northport",
+        "role": "Affected area",
+        "location": "Bridge Avenue riverfront, Northport",
+        "status": "area",
+        "source": "https://npgallery.nps.gov/GetAsset/ea3cb0cb-2ae3-4f70-8e9d-dae94fb71be9#page=42",
+        "coordinates": [
+          33.2154,
+          -87.573483
+        ],
+        "coordinateSource": "https://www.hmdb.org/m.asp?m=35679",
+        "coordinatePrecision": "Historic river approach · one part of the affected area",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0047",
+    "title": "Bryce Hospital coal mine flood",
+    "year": 1901,
+    "location": "Black Warrior River near Manderson Landing, Tuscaloosa",
+    "status": "area",
+    "summary": "Flooding at the hospital’s coal mine killed Dock Foster, Pompey Stokes, and Jeff Hamner. Ten miners were rescued after more than two days underground. The historical marker also records survivors’ unsuccessful lawsuit against the state hospital. The pin is at nearby Manderson Landing; the shaft has not been independently located.",
+    "sources": [
+      "https://www.alabamahistory.net/copy-of-tallapoosa",
+      "https://encyclopediaofalabama.org/article/the-bryce-hospital-coal-mine-disaster/",
+      "https://tuscaloosathread.com/black-miners-history-tuscaloosa/"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.22119,
+      -87.54432
+    ],
+    "locations": [
+      {
+        "label": "Manderson Landing riverfront reference",
+        "role": "Associated site",
+        "location": "Manderson Landing riverfront reference",
+        "status": "area",
+        "source": "https://www.alabamahistory.net/copy-of-tallapoosa",
+        "coordinates": [
+          33.22119,
+          -87.54432
+        ],
+        "coordinateSource": "https://www.openstreetmap.org/way/455440039",
+        "coordinatePrecision": "Nearby public landmark · not the shaft or marker position",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0048",
+    "title": "Old Alabama Capitol — college fire",
+    "year": 1923,
+    "location": "Capitol Park, Tuscaloosa",
+    "status": "site",
+    "summary": "The former state capitol housed the Alabama Central Female College after the capital moved to Montgomery. Fire destroyed most of the building in 1923. The foundation and surviving architectural fragments are preserved at Capitol Park; the linked archive includes images of the building before the fire.",
+    "sources": [
+      "https://tavm.omeka.net/items/show/540",
+      "https://www.loc.gov/pictures/item/al0771/",
+      "https://encyclopediaofalabama.org/article/capitol-at-tuscaloosa/"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.207619,
+      -87.574451
+    ],
+    "locations": [
+      {
+        "label": "Capitol Park, Tuscaloosa",
+        "role": "Incident site",
+        "location": "Capitol Park, Tuscaloosa",
+        "status": "site",
+        "source": "https://tavm.omeka.net/items/show/540",
+        "coordinates": [
+          33.207619,
+          -87.574451
+        ],
+        "coordinateSource": "https://topoquest.com/place/alabama/park/capitol-park/147939",
+        "coordinatePrecision": "Documented public park · park reference at historic site",
+        "propertySources": [
+          "https://www.loc.gov/item/2010637729/"
+        ]
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0049",
+    "title": "First African Baptist Church — Bloody Tuesday",
+    "year": 1964,
+    "location": "First African Baptist Church, Stillman Boulevard, Tuscaloosa",
+    "status": "site",
+    "summary": "Police attacked civil rights demonstrators at First African Baptist Church during protests against segregation. The church served as a gathering point for the campaign. A federal judge subsequently ordered Tuscaloosa County to remove discriminatory signs at the courthouse. The map identifies the church’s historical marker.",
+    "sources": [
+      "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
+      "https://www.hmdb.org/m.asp?m=144855"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.2048667,
+      -87.5705167
+    ],
+    "locations": [
+      {
+        "label": "First African Baptist Church, 2621 Stillman Boulevard",
+        "role": "Incident site",
+        "location": "First African Baptist Church, 2621 Stillman Boulevard",
+        "status": "site",
+        "source": "https://home.nps.gov/places/alabama-the-first-baptist-church-tuscaloosa.htm",
+        "coordinates": [
+          33.2048667,
+          -87.5705167
+        ],
+        "coordinateSource": "https://www.hmdb.org/m.asp?m=144855",
+        "coordinatePrecision": "Documented public landmark · church marker",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0050",
+    "title": "University of Alabama campus fire — Gorgas House",
+    "year": 1865,
+    "location": "University of Alabama campus, Tuscaloosa",
+    "status": "site",
+    "summary": "Union troops burned much of the University of Alabama, which had served as a Confederate military training site. Gorgas House survived. The pin marks that surviving building, not a single point of origin for the fire. Historic American Buildings Survey drawings document the house.",
+    "sources": [
+      "https://guides.lib.ua.edu/digital-collections/university-history",
+      "https://alarchitecture.ua.edu/the-gorgas-house/",
+      "https://loc.gov/pictures/item/al0789/"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.212661,
+      -87.547653
+    ],
+    "locations": [
+      {
+        "label": "Gorgas House Museum, 810 Capstone Drive",
+        "role": "Associated site",
+        "location": "Gorgas House Museum, 810 Capstone Drive",
+        "status": "site",
+        "source": "https://guides.lib.ua.edu/digital-collections/university-history",
+        "coordinates": [
+          33.212661,
+          -87.547653
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D810%20AND%20st_name%3D'CAPSTONE'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Surviving public landmark · not the origin of the fire",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0051",
+    "title": "Jim Walter Resources No. 5 mine disaster",
+    "year": 2001,
+    "location": "Lock 17 Road north of Brookwood, Tuscaloosa County",
+    "status": "site",
+    "summary": "The federal mine safety investigation documents two explosions at the underground No. 5 mine near Brookwood. Thirteen miners died. The pin uses the documented mine’s surface address on Lock 17 Road; the underground accident is not mapped as a surface point.",
+    "sources": [
+      "https://arlweb.msha.gov/fatals/2001/jwr5/jwr5home.htm",
+      "https://fmshrc.gov/sites/default/files/decisions/commission/se2003-160-08302006.html",
+      "https://downloads.regulations.gov/EPA-HQ-OLEM-2020-0107-1013/content.pdf#page=2"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.280832,
+      -87.304799
+    ],
+    "locations": [
+      {
+        "label": "No. 5 mine surface address, 12972 Lock 17 Road",
+        "role": "Associated site",
+        "location": "No. 5 mine surface address, 12972 Lock 17 Road",
+        "status": "site",
+        "source": "https://arlweb.msha.gov/fatals/2001/jwr5/jwr5home.htm",
+        "coordinates": [
+          33.280832,
+          -87.304799
+        ],
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D12972%20AND%20st_name%20LIKE%20'%25LOCK%2017%25'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "Documented industrial address · underground site not plotted",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0052",
+    "title": "April 2011 tornado — city memorial",
+    "year": 2011,
+    "location": "7th Street and 22nd Avenue, Tuscaloosa",
+    "status": "site",
+    "summary": "The National Weather Service documented an EF4 tornado that crossed Tuscaloosa and continued toward Birmingham. Its path included Rosedale, Forest Lake and Alberta. The downtown pin marks the public memorial, not the tornado’s path or a damage site. The linked NWS survey provides the track.",
+    "sources": [
+      "https://www.weather.gov/bmx/event_04272011tuscbirm",
+      "https://www.hmdb.org/m.asp?m=217166"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.2089333,
+      -87.56485
+    ],
+    "locations": [
+      {
+        "label": "Tornado memorial near 7th Street and 22nd Avenue",
+        "role": "Memorial",
+        "location": "Tornado memorial near 7th Street and 22nd Avenue",
+        "status": "site",
+        "source": "https://www.weather.gov/bmx/event_04272011tuscbirm",
+        "coordinates": [
+          33.2089333,
+          -87.56485
+        ],
+        "coordinateSource": "https://www.hmdb.org/m.asp?m=217166",
+        "coordinatePrecision": "Commemorative marker · not the tornado track",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0053",
+    "title": "Black Warrior River flood — Tuscaloosa and Northport",
+    "year": 1979,
+    "location": "Black Warrior River riverfront, Northport and Tuscaloosa",
+    "status": "area",
+    "summary": "The U.S. Geological Survey mapped the April 1979 flood across Tuscaloosa and Northport. An archival photograph documents flooding along Bridge Avenue in Northport. The map uses the historic river approach as a landmark, not a private address or a boundary of the inundation.",
+    "sources": [
+      "https://pubs.usgs.gov/publication/ofr811057",
+      "https://tavm.omeka.net/items/show/546"
+    ],
+    "locationRole": "incident",
+    "coordinates": [
+      33.2154,
+      -87.573483
+    ],
+    "locations": [
+      {
+        "label": "Northport riverfront near Bridge Avenue",
+        "role": "Affected area",
+        "location": "Northport riverfront near Bridge Avenue",
+        "status": "area",
+        "source": "https://pubs.usgs.gov/publication/ofr811057",
+        "coordinates": [
+          33.2154,
+          -87.573483
+        ],
+        "coordinateSource": "https://www.hmdb.org/m.asp?m=35679",
+        "coordinatePrecision": "Shared riverfront reference · see USGS for flood extent",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
+  },
+  {
+    "id": "bs-0054",
+    "title": "Investigator Dornell Cousette — memorial street",
+    "year": 2019,
+    "location": "Former 35th Street segment, Tuscaloosa",
+    "status": "site",
+    "summary": "Tuscaloosa police investigator Dornell Cousette died in the line of duty in 2019. In 2022 the city named part of 35th Street in his honor, explaining that officers often used that route to return to the station. This pin marks the commemorative street, not the incident scene.",
+    "sources": [
+      "https://www.tuscaloosa.com/posts/2022/02/09/tuscaloosa-street-renamed-in-honor-of-investigator-cousette",
+      "https://www.tuscaloosa.com/__aws/media/8315300_tpdannualreport.pdf#page=24",
+      "https://www.justice.gov/usao-ndal/pr/statement-united-states-attorney-jay-e-town-death-tuscaloosa-pd-investigator-dornell"
+    ],
+    "locationRole": "associated",
+    "coordinates": [
+      33.178445,
+      -87.564877
+    ],
+    "locations": [
+      {
+        "label": "Investigator Dornell Cousette Street, Tuscaloosa",
+        "role": "Memorial",
+        "location": "Investigator Dornell Cousette Street, Tuscaloosa",
+        "status": "site",
+        "source": "https://www.tuscaloosa.com/posts/2022/02/09/tuscaloosa-street-renamed-in-honor-of-investigator-cousette",
+        "coordinates": [
+          33.178445,
+          -87.564877
+        ],
+        "coordinateSource": "https://www.openstreetmap.org/node/3988622343",
+        "coordinatePrecision": "Documented commemorative street · not the incident scene",
+        "propertySources": []
+      }
+    ],
+    "defendants": []
   }
 ]

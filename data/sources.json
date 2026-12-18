@@ -3490,7 +3490,8 @@
       "bs-0101",
       "bs-0103",
       "bs-0104",
-      "bs-0105"
+      "bs-0105",
+      "bs-0118"
     ]
   },
   {
@@ -4018,6 +4019,179 @@
     ],
     "stories": [
       "bs-0115"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/606",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/92f92aca-c139-46b9-8e7a-00329b288b24#page=6",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/article/mildred-westervelt-warner-transportation-museum/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://www.kentuck.org/visit",
+    "host": "www.kentuck.org",
+    "roles": [
+      "media archive",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1901+AND+st_name+LIKE+%27%25WARNER%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosa.com/posts/2024/05/01/city-council-considers-proposal-for-kentuck-art-center-to-expand-into-tuscaloosa",
+    "host": "www.tuscaloosa.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/1354",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Queen_City_Pool_and_Pool_House.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0116"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=1",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0117"
+    ]
+  },
+  {
+    "url": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=5",
+    "host": "data.ntsb.gov",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0117"
+    ]
+  },
+  {
+    "url": "https://tuscaloosathread.com/no-injuries-in-plane-crash/",
+    "host": "tuscaloosathread.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0117"
+    ]
+  },
+  {
+    "url": "https://patch.com/alabama/tuscaloosa/no-injuries-after-small-plane-crashes-tuscaloosa-county",
+    "host": "patch.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0117"
+    ]
+  },
+  {
+    "url": "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
+    "host": "encyclopediaofalabama.org",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0118"
+    ]
+  },
+  {
+    "url": "https://www.afhistory.org/airpowerhistory/Air_Power_History_2017_fall.pdf#page=41",
+    "host": "www.afhistory.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0118"
+    ]
+  },
+  {
+    "url": "https://assets.caboosecms.com/media/11658171_amp01-without-appendices---tcl-airport-master-plan-update---draft-final-document-20211202.pdf?1643405103=#page=31",
+    "host": "assets.caboosecms.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0118"
+    ]
+  },
+  {
+    "url": "https://cfpna.fr/html/cfpna_tuscaloosa.htm",
+    "host": "cfpna.fr",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0118"
     ]
   }
 ]

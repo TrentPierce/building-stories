@@ -1153,5 +1153,36 @@
     "evidence": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/90946/pdf#page=1",
     "nextStep": "Find a period address, documented parcel, or original geographic record. Do not promote a locality pin.",
     "lastReviewed": "2026-12-18"
+  },
+  {
+    "id": "bs-0117-loc-1",
+    "storyId": "bs-0117",
+    "story": "Cessna 150F forced landing near Wiley",
+    "label": "NTSB-estimated landing area",
+    "status": "approximate",
+    "priority": "normal",
+    "evidence": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=1",
+    "nextStep": "Find a primary record that narrows the reported scene or describes the precise mapped feature.",
+    "lastReviewed": "2026-12-18"
+  },
+  {
+    "id": "bs-0117-editorial",
+    "storyId": "bs-0117",
+    "story": "Cessna 150F forced landing near Wiley",
+    "status": "research",
+    "priority": "normal",
+    "evidence": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=1",
+    "nextStep": "Verified aviation record. Non-injury incident at an estimated off-airport site; not a visitor location."
+  },
+  {
+    "id": "bs-0118-loc-1",
+    "storyId": "bs-0118",
+    "story": "Free French cadets at Van de Graaff Field",
+    "label": "Present airport reference",
+    "status": "reference_only",
+    "priority": "high",
+    "evidence": "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
+    "nextStep": "Find a period address, documented parcel, or original geographic record. Do not promote a locality pin.",
+    "lastReviewed": "2026-12-18"
   }
 ]

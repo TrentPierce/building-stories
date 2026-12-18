@@ -1712,5 +1712,47 @@
     "referenceCoordinates": null,
     "propertyId": "property-bs-0115",
     "publicVisit": true
+  },
+  {
+    "id": "bs-0116-loc-1",
+    "storyId": "bs-0116",
+    "label": "Queen City Pool House and Kentuck gallery",
+    "role": "Documented historical site and public gallery",
+    "precision": "address",
+    "coordinates": [
+      33.21502587,
+      -87.56308606
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "queen-city-pool-house",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0117-loc-1",
+    "storyId": "bs-0117",
+    "label": "NTSB-estimated landing area",
+    "role": "Estimated incident area",
+    "precision": "area",
+    "coordinates": [
+      33.5172,
+      -87.4558
+    ],
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0118-loc-1",
+    "storyId": "bs-0118",
+    "label": "Present airport reference",
+    "role": "Historical airfield reference",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": [
+      33.22066667,
+      -87.61133333
+    ],
+    "propertyId": null,
+    "publicVisit": false
   }
 ]

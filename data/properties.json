@@ -377,5 +377,32 @@
         "source": "https://www.tuscaloosa.com/posts/2026/10/21/city-of-tuscaloosa-holds-ribbon-cutting-for-lintons-barbershop-plaza"
       }
     ]
+  },
+  {
+    "id": "queen-city-pool-house",
+    "name": "Queen City Pool and Pool House",
+    "presentUse": "Kentuck’s public Tuscaloosa gallery and the Deep End shop.",
+    "timeline": [
+      {
+        "dateLabel": "1943",
+        "text": "Dedicated as a WPA public pool and bathhouse.",
+        "source": "https://tavm.omeka.net/items/show/606"
+      },
+      {
+        "dateLabel": "1992",
+        "text": "Listed on the National Register of Historic Places.",
+        "source": "https://npgallery.nps.gov/GetAsset/92f92aca-c139-46b9-8e7a-00329b288b24#page=6"
+      },
+      {
+        "dateLabel": "2011–2024",
+        "text": "Housed the Mildred Westervelt Warner Transportation Museum.",
+        "source": "https://encyclopediaofalabama.org/article/mildred-westervelt-warner-transportation-museum/"
+      },
+      {
+        "dateLabel": "Today",
+        "text": "Kentuck uses the former bathhouse for exhibitions and programming.",
+        "source": "https://www.kentuck.org/visit"
+      }
+    ]
   }
 ]

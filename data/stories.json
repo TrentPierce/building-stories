@@ -6124,5 +6124,208 @@
         "phase": "later"
       }
     ]
+  },
+  {
+    "id": "bs-0116",
+    "title": "Queen City Pool House: from public bathhouse to art gallery",
+    "year": 1943,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark",
+      "local_history"
+    ],
+    "location": "1901 Jack Warner Parkway, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "day",
+    "editorialStatus": "published",
+    "summary": "The WPA built this public pool and bathhouse, dedicated in 1943. Architect Don Buel Schuyler, an apprentice to Frank Lloyd Wright, gave the bathhouse an Art Moderne design. The building later held a transportation museum and now houses Kentuck’s Tuscaloosa gallery.",
+    "coordinates": [
+      33.21502587,
+      -87.56308606
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Queen City Pool House and Kentuck gallery",
+        "location": "1901 Jack Warner Parkway, Tuscaloosa",
+        "role": "Documented historical site and public gallery",
+        "status": "verified",
+        "coordinates": [
+          33.21502587,
+          -87.56308606
+        ],
+        "source": "https://tavm.omeka.net/items/show/606",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1901+AND+st_name+LIKE+%27%25WARNER%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+        "coordinatePrecision": "County address point · historic bathhouse, not the former pool basin",
+        "precisionClass": "address",
+        "propertyId": "queen-city-pool-house",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://www.kentuck.org/visit",
+          "note": "Public gallery. Check Kentuck for current and holiday hours."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.21502587%2C-87.56308606"
+      }
+    ],
+    "incidentSource": "https://tavm.omeka.net/items/show/606",
+    "sources": [
+      "https://tavm.omeka.net/items/show/606",
+      "https://npgallery.nps.gov/GetAsset/92f92aca-c139-46b9-8e7a-00329b288b24#page=6",
+      "https://encyclopediaofalabama.org/article/mildred-westervelt-warner-transportation-museum/",
+      "https://www.kentuck.org/visit",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1901+AND+st_name+LIKE+%27%25WARNER%25%27&outFields=fullrdname&outSR=4326&returnGeometry=true",
+      "https://www.tuscaloosa.com/posts/2024/05/01/city-council-considers-proposal-for-kentuck-art-center-to-expand-into-tuscaloosa",
+      "https://tavm.omeka.net/items/show/1354",
+      "https://commons.wikimedia.org/wiki/File:Queen_City_Pool_and_Pool_House.jpg"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Queen City swimming pool and bathhouse",
+        "dateLabel": "Circa 1950",
+        "attribution": "Tuscaloosa Area Virtual Museum",
+        "archiveUrl": "https://tavm.omeka.net/items/show/1354",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      },
+      {
+        "title": "Bathhouse during its transportation museum era",
+        "dateLabel": "2014",
+        "attribution": "Gregr / Wikimedia Commons",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Queen_City_Pool_and_Pool_House.jpg",
+        "rights": "CC BY-SA 3.0",
+        "phase": "later",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Queen_City_Pool_and_Pool_House.jpg/960px-Queen_City_Pool_and_Pool_House.jpg",
+        "displayPermission": "open-license",
+        "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      },
+      {
+        "title": "Current Kentuck gallery and visitor information",
+        "dateLabel": "Current gallery; image dates not stated",
+        "attribution": "Kentuck Art Center",
+        "archiveUrl": "https://www.kentuck.org/visit",
+        "rights": "Operator gallery; link only",
+        "phase": "later"
+      }
+    ],
+    "date": "1943-05-18"
+  },
+  {
+    "id": "bs-0117",
+    "title": "Cessna 150F forced landing near Wiley",
+    "year": 2022,
+    "communities": [
+      "Wiley"
+    ],
+    "category": "aviation",
+    "tags": [
+      "aviation",
+      "ERA22LA380",
+      "N8797G"
+    ],
+    "location": "Wint Dunn Road area near Wiley, Tuscaloosa County",
+    "status": "area",
+    "datePrecision": "day",
+    "editorialStatus": "research",
+    "summary": "A Cessna 150F lost partial engine power during an instructional flight. The instructor landed in a logged clearing and neither occupant was hurt. The NTSB attributed the loss of power to a stuck exhaust valve. The report calls the area near Berry; local fire district reporting narrows it to the Wint Dunn Road area.",
+    "coordinates": [
+      33.5172,
+      -87.4558
+    ],
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "NTSB-estimated landing area",
+        "location": "Wint Dunn Road area near Wiley, Tuscaloosa County",
+        "role": "Estimated incident area",
+        "status": "area",
+        "coordinates": [
+          33.5172,
+          -87.4558
+        ],
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=1",
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=5",
+        "coordinatePrecision": "NTSB estimated coordinates · clearing and exact impact point not independently confirmed",
+        "precisionClass": "area"
+      }
+    ],
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=1",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/105779/pdf#page=5",
+      "https://tuscaloosathread.com/no-injuries-in-plane-crash/",
+      "https://patch.com/alabama/tuscaloosa/no-injuries-after-small-plane-crashes-tuscaloosa-county"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [],
+    "date": "2022-08-20",
+    "editorialReview": "Verified aviation record. Non-injury incident at an estimated off-airport site; not a visitor location."
+  },
+  {
+    "id": "bs-0118",
+    "title": "Free French cadets at Van de Graaff Field",
+    "year": 1943,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "military",
+    "tags": [
+      "military",
+      "aviation",
+      "World War II"
+    ],
+    "location": "Former Van de Graaff Field, present Tuscaloosa National Airport",
+    "status": "lead",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "Tuscaloosa’s airport was a primary flight school for Free French cadets during World War II. The school trained 938 French cadets from June 1943 to September 1944. An archive preserves classroom and parade photographs and a cadet’s account of training far from home.",
+    "coordinates": null,
+    "locationRole": "associated",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Present airport reference",
+        "location": "Former Van de Graaff Field, present Tuscaloosa National Airport",
+        "role": "Historical airfield reference",
+        "status": "lead",
+        "coordinates": null,
+        "referenceCoordinates": [
+          33.22066667,
+          -87.61133333
+        ],
+        "referenceLabel": "Tuscaloosa National Airport",
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83",
+        "referencePrecision": "FAA airport reference · not the location of an individual wartime hangar or visitor entrance",
+        "source": "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
+        "precisionClass": "locality"
+      }
+    ],
+    "incidentSource": "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
+    "sources": [
+      "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
+      "https://www.afhistory.org/airpowerhistory/Air_Power_History_2017_fall.pdf#page=41",
+      "https://assets.caboosecms.com/media/11658171_amp01-without-appendices---tcl-airport-master-plan-update---draft-final-document-20211202.pdf?1643405103=#page=31",
+      "https://cfpna.fr/html/cfpna_tuscaloosa.htm"
+    ],
+    "lastVerified": "2026-12-18",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Cadets, classrooms and parade photographs",
+        "dateLabel": "1943–1944",
+        "attribution": "French aircrew training archive",
+        "archiveUrl": "https://cfpna.fr/html/cfpna_tuscaloosa.htm",
+        "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      }
+    ]
   }
 ]

@@ -362,5 +362,48 @@
     "phase": "later",
     "id": "bs-0115-photo-2",
     "storyId": "bs-0115"
+  },
+  {
+    "title": "Queen City swimming pool and bathhouse",
+    "dateLabel": "Circa 1950",
+    "attribution": "Tuscaloosa Area Virtual Museum",
+    "archiveUrl": "https://tavm.omeka.net/items/show/1354",
+    "rights": "Archive link only; reuse rights not assumed",
+    "phase": "then",
+    "id": "bs-0116-photo-1",
+    "storyId": "bs-0116"
+  },
+  {
+    "title": "Bathhouse during its transportation museum era",
+    "dateLabel": "2014",
+    "attribution": "Gregr / Wikimedia Commons",
+    "archiveUrl": "https://commons.wikimedia.org/wiki/File:Queen_City_Pool_and_Pool_House.jpg",
+    "rights": "CC BY-SA 3.0",
+    "phase": "later",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Queen_City_Pool_and_Pool_House.jpg/960px-Queen_City_Pool_and_Pool_House.jpg",
+    "displayPermission": "open-license",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "id": "bs-0116-photo-2",
+    "storyId": "bs-0116"
+  },
+  {
+    "title": "Current Kentuck gallery and visitor information",
+    "dateLabel": "Current gallery; image dates not stated",
+    "attribution": "Kentuck Art Center",
+    "archiveUrl": "https://www.kentuck.org/visit",
+    "rights": "Operator gallery; link only",
+    "phase": "later",
+    "id": "bs-0116-photo-3",
+    "storyId": "bs-0116"
+  },
+  {
+    "title": "Cadets, classrooms and parade photographs",
+    "dateLabel": "1943–1944",
+    "attribution": "French aircrew training archive",
+    "archiveUrl": "https://cfpna.fr/html/cfpna_tuscaloosa.htm",
+    "rights": "Archive link only; reuse rights not assumed",
+    "phase": "then",
+    "id": "bs-0118-photo-1",
+    "storyId": "bs-0118"
   }
 ]

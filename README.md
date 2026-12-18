@@ -1,6 +1,6 @@
 # Building Stories
 
-A historical property archive for Tuscaloosa County, Alabama.
+A curated map of places with compelling historical stories in Tuscaloosa County, Alabama. A place may be mapped without being open to visitors.
 
 ## Prototype
 
@@ -54,3 +54,7 @@ The published HTML includes a `noindex, nofollow` directive. Crawlers must be ab
 
 - The Aviation filter groups civil aircraft crashes and other aviation accidents with a direct incident source on every card. Primary sources include NTSB final and factual reports, the Embry-Riddle archive of original NTSB briefs, FAA airfield records, and Army Corps navigation records. Report coordinates are estimates unless the report establishes an actual wreckage site. A gray reference marker is not an impact location. Where the report's map point conflicts with its narrative, the map does not use that point as an incident location.
 - The browser asks for a four-digit PIN before it displays the map or requests the story data. This is a casual screen, not authentication: GitHub Pages and the Git repository still serve public static files, and the PIN can be bypassed. The noindex directive remains in place.
+
+## Editorial and coordinate audit (v0.23)
+
+The [story-by-story audit](AUDIT-2026-12-18.md) records the removed reopening entry and unsupported pins, editorial flags, evidence-backed GPS changes and unresolved locations. Generic city/county placeholders are not scene pins. Named community, airfield and other reference points are off by default and can be shown explicitly. The map distinguishes historical incident sites from separate public visiting locations or interpretive markers. Read the source and check public access before visiting.

@@ -49,3 +49,8 @@ The **Incident source** on each list card and detail panel links directly to an 
 GitHub Pages serves the root of main at https://trentpierce.github.io/building-stories/.
 
 The published HTML includes a `noindex, nofollow` directive. Crawlers must be able to read it, so do not block the project in `robots.txt`. This is not access control: the Pages URL and public source repository remain accessible without sign-in.
+
+## Aviation and the PIN screen (v0.22)
+
+- The Aviation filter groups civil aircraft crashes and other aviation accidents with a direct incident source on every card. Primary sources include NTSB final and factual reports, the Embry-Riddle archive of original NTSB briefs, FAA airfield records, and Army Corps navigation records. Report coordinates are estimates unless the report establishes an actual wreckage site. A gray reference marker is not an impact location. Where the report's map point conflicts with its narrative, the map does not use that point as an incident location.
+- The browser asks for a four-digit PIN before it displays the map or requests the story data. This is a casual screen, not authentication: GitHub Pages and the Git repository still serve public static files, and the PIN can be bypassed. The noindex directive remains in place.

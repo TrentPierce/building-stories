@@ -3333,7 +3333,15 @@
     ],
     "locationRole": "incident",
     "defendants": [],
-    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/98914/pdf"
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/98914/pdf",
+    "category": "aviation",
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "DCA19LA070"
+    ]
   },
   {
     "id": "bs-0088",
@@ -3442,5 +3450,674 @@
     "locationRole": "incident",
     "defendants": [],
     "incidentSource": "https://archives.fbi.gov/archives/birmingham/press-releases/2012/montgomery-man-sentenced-to-more-than-12-years-in-prison-for-five-bank-robberies"
+  },
+  {
+    "id": "bs-0091",
+    "title": "Cessna 172 crash — Black Warrior River",
+    "year": 2024,
+    "category": "aviation",
+    "communities": [
+      "Brookwood",
+      "Kellerman"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N9160H",
+      "ERA24LA114"
+    ],
+    "location": "Black Warrior River by Burchfield Branch Park, north of Brookwood",
+    "status": "area",
+    "summary": "The Cessna 172M struck power lines and sank in the Black Warrior River on February 16. The pilot died. The Army Corps of Engineers issued a navigation notice for the river after the crash. The marker is a park-area reference; the published NTSB coordinates are too coarse to use as a crash point.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/193809/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/193809/pdf#page=1",
+      "https://www.wbrc.com/2024/02/16/plane-crashes-into-river-tuscaloosa-co/",
+      "https://www.sam.usace.army.mil/Portals/46/docs/navigation/BWT/Nav%20Charts%202013/Navigation%20Chart%2046.pdf#page=1",
+      "https://www.recreation.gov/api/camps/campgrounds/233946"
+    ],
+    "locations": [
+      {
+        "label": "Black Warrior River by Burchfield Branch Park, north of Brookwood",
+        "location": "Black Warrior River by Burchfield Branch Park, north of Brookwood",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/193809/pdf#page=1",
+        "referenceCoordinates": [
+          33.440037,
+          -87.372142
+        ],
+        "referenceLabel": "Burchfield Branch Park area",
+        "referencePrecision": "Burchfield Branch Park area · not the water impact or recovery point",
+        "referenceSource": "https://www.recreation.gov/api/camps/campgrounds/233946"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0092",
+    "title": "Piper Navajo crash — Van de Graaff Arboretum",
+    "year": 2016,
+    "category": "aviation",
+    "communities": [
+      "Northport",
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N447SA",
+      "ERA16FA289"
+    ],
+    "location": "Van de Graaff Arboretum near Runway 30, Northport",
+    "status": "site",
+    "summary": "On August 14, a Piper PA-31-325 diverting to Tuscaloosa struck trees about 1,650 feet short of Runway 30. All six people aboard died. The NTSB found that both engines lost power due to fuel starvation.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/93824/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/93824/pdf#page=1",
+      "https://www.wbrc.com/story/32754983/plane-crash-in-tuscaloosa-co-kills-6-people/",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/93824/pdf#page=6"
+    ],
+    "locations": [
+      {
+        "label": "Van de Graaff Arboretum near Runway 30, Northport",
+        "location": "Van de Graaff Arboretum near Runway 30, Northport",
+        "role": "Incident site",
+        "status": "site",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/93824/pdf#page=1",
+        "coordinates": [
+          33.222778,
+          -87.599723
+        ],
+        "coordinatePrecision": "NTSB wreckage coordinates · off-airport crash site",
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/93824/pdf#page=6"
+      }
+    ],
+    "coordinates": [
+      33.222778,
+      -87.599723
+    ],
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0093",
+    "title": "Power-line inspection helicopter crash — Northport area",
+    "year": 2014,
+    "category": "aviation",
+    "communities": [
+      "Northport"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "helicopter",
+      "N444RS",
+      "ERA14FA396"
+    ],
+    "location": "Utility easement northeast of Northport",
+    "status": "site",
+    "summary": "On August 19, an MD 369E inspecting transmission lines after a storm struck a utility wire and terrain. The pilot and passenger died. The NTSB factual report includes the wreckage coordinates and a site diagram.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=1",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=4"
+    ],
+    "locations": [
+      {
+        "label": "Utility easement northeast of Northport",
+        "location": "Utility easement northeast of Northport",
+        "role": "Incident site",
+        "status": "site",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=1",
+        "coordinates": [
+          33.45111,
+          -87.387496
+        ],
+        "coordinatePrecision": "NTSB wreckage coordinates · not a street address",
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateFactualReport/89911/pdf#page=4"
+      }
+    ],
+    "coordinates": [
+      33.45111,
+      -87.387496
+    ],
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0094",
+    "title": "Cirrus SR22 crash — Runway 22 approach",
+    "year": 2010,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N424LF"
+    ],
+    "location": "Near Runway 22 and Taxiway A, Tuscaloosa airport",
+    "status": "area",
+    "summary": "On May 10, a Cirrus SR22 stalled on final approach. Both occupants died. The NTSB describes wreckage near Runway 22 and Taxiway A, but its estimated coordinates are close to the airport reference point, so they are not shown as a precise impact site.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/75979/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/75979/pdf#page=1",
+      "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1",
+      "https://data.ntsb.gov/Docket/Document/docBLOB?FileExtension=.PDF&FileName=TCL+Airport+Manager+Report-Redacted.PDF&ID=40329942#page=2"
+    ],
+    "locations": [
+      {
+        "label": "Near Runway 22 and Taxiway A, Tuscaloosa airport",
+        "location": "Near Runway 22 and Taxiway A, Tuscaloosa airport",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/75979/pdf#page=1",
+        "referenceCoordinates": [
+          33.22362,
+          -87.60524
+        ],
+        "referenceLabel": "Runway 22 end reference",
+        "referencePrecision": "Runway 22 end reference · not the wreckage point",
+        "referenceSource": "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0095",
+    "title": "Cessna 150G crash — Duncanville",
+    "year": 2002,
+    "category": "aviation",
+    "communities": [
+      "Duncanville"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N3400J"
+    ],
+    "location": "Talladega National Forest near Duncanville",
+    "status": "site",
+    "summary": "On July 17, a Cessna 150G on an instructional flight maneuvered at low altitude near U.S. 82 and struck terrain. The instructor and student died. The NTSB located the wreckage inside the national forest near its northern boundary.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=1",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=7"
+    ],
+    "locations": [
+      {
+        "label": "Talladega National Forest near Duncanville",
+        "location": "Talladega National Forest near Duncanville",
+        "role": "Incident site",
+        "status": "site",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=1",
+        "coordinates": [
+          33.04972,
+          -87.4225
+        ],
+        "coordinatePrecision": "NTSB impact coordinates · forest crash site",
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/55249/pdf#page=7"
+      }
+    ],
+    "coordinates": [
+      33.04972,
+      -87.4225
+    ],
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0096",
+    "title": "Stinson landing accident — Runway 22",
+    "year": 2002,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N2243M"
+    ],
+    "location": "Runway 22, Tuscaloosa airport",
+    "status": "area",
+    "summary": "On May 13, a Stinson 108-3 veered off Runway 22 during the landing roll. The landing gear collapsed and the airplane ground-looped. All four occupants were uninjured.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=1",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=7"
+    ],
+    "locations": [
+      {
+        "label": "Runway 22, Tuscaloosa airport",
+        "location": "Runway 22, Tuscaloosa airport",
+        "role": "Incident site",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=1",
+        "coordinates": [
+          33.224426,
+          -87.608152
+        ],
+        "coordinatePrecision": "NTSB estimated coordinates · exact point not established",
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/54711/pdf#page=7"
+      }
+    ],
+    "coordinates": [
+      33.224426,
+      -87.608152
+    ],
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0097",
+    "title": "Skybolt forced landing — Tuscaloosa construction landfill",
+    "year": 2000,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N75CM",
+      "MIA00LA114"
+    ],
+    "location": "Unidentified construction landfill, Tuscaloosa area",
+    "status": "area",
+    "summary": "On March 20, a Steen Skybolt lost power due to a fuel leak and struck a berm in a forced landing. Neither occupant was hurt. The pilot reported being east of the airport, but the NTSB's estimated map point is south of it. The landfill was not independently identified.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/48828/pdf#page=3",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/48828/pdf#page=3",
+      "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153742"
+    ],
+    "locations": [
+      {
+        "label": "Unidentified construction landfill, Tuscaloosa area",
+        "location": "Unidentified construction landfill, Tuscaloosa area",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/48828/pdf#page=3",
+        "referenceCoordinates": [
+          33.2098407,
+          -87.5691735
+        ],
+        "referenceLabel": "City reference only",
+        "referencePrecision": "City reference only · exact crash site not established",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/153742"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0098",
+    "title": "Piper PA-38 antenna strike — east of Tuscaloosa",
+    "year": 1996,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N4405E"
+    ],
+    "location": "East of Tuscaloosa",
+    "status": "area",
+    "summary": "On August 18, a Piper PA-38 struck a state-police relay antenna and returned to Tuscaloosa airport. Nobody was injured. The airplane was substantially damaged; this was an in-flight collision, not a ground crash.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=1",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=2"
+    ],
+    "locations": [
+      {
+        "label": "East of Tuscaloosa",
+        "location": "East of Tuscaloosa",
+        "role": "Incident site",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=1",
+        "coordinates": [
+          33.219615,
+          -87.479591
+        ],
+        "coordinatePrecision": "NTSB estimated location · antenna not independently pinned",
+        "coordinateSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/3754/pdf#page=2"
+      }
+    ],
+    "coordinates": [
+      33.219615,
+      -87.479591
+    ],
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0099",
+    "title": "Sikorsky hard landing — Coaling",
+    "year": 1988,
+    "category": "aviation",
+    "communities": [
+      "Coaling"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "helicopter",
+      "N883"
+    ],
+    "location": "Unidentified heliport, Coaling",
+    "status": "area",
+    "summary": "On June 6, a Sikorsky S-55C helicopter lost tail rotor control on approach after aerial application work. It landed hard and the pilot sustained minor injury. The NTSB report identifies Coaling but not the heliport parcel.",
+    "incidentSource": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-AAB-89-13-OCR.pdf#page=82",
+    "sources": [
+      "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-AAB-89-13-OCR.pdf#page=82",
+      "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116314"
+    ],
+    "locations": [
+      {
+        "label": "Unidentified heliport, Coaling",
+        "location": "Unidentified heliport, Coaling",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-AAB-89-13-OCR.pdf#page=82",
+        "referenceCoordinates": [
+          33.1590078,
+          -87.340834
+        ],
+        "referenceLabel": "Coaling reference only",
+        "referencePrecision": "Coaling reference only · heliport not located",
+        "referenceSource": "https://edits.nationalmap.gov/apps/gaz-domestic/public/summary/116314"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0100",
+    "title": "Fuel exhaustion and forced landing — Tuscaloosa approach",
+    "year": 1987,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa",
+      "Northport"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N8121T"
+    ],
+    "location": "About 1.5 miles short of former Runway 29, Tuscaloosa",
+    "status": "area",
+    "summary": "The airplane struck an embankment after running out of fuel on approach. Two occupants were seriously injured and two had minor injuries. The report gives distance from former Runway 29 but not a verified embankment location.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/7681/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/7681/pdf#page=1",
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/7681/pdf#page=4",
+      "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-AAB-89-05-OCR.pdf#page=24",
+      "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+    ],
+    "locations": [
+      {
+        "label": "About 1.5 miles short of former Runway 29, Tuscaloosa",
+        "location": "About 1.5 miles short of former Runway 29, Tuscaloosa",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/7681/pdf#page=1",
+        "referenceCoordinates": [
+          33.220667,
+          -87.611333
+        ],
+        "referenceLabel": "FAA airfield reference only",
+        "referencePrecision": "FAA airfield reference only · impact point not documented",
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0101",
+    "title": "Cessna 175 forced landing — Tuscaloosa airport",
+    "year": 1983,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N7588M",
+      "ATL83LA148"
+    ],
+    "location": "Beside a runway, Tuscaloosa airport",
+    "status": "area",
+    "summary": "On April 3, the Cessna lost engine power after takeoff and nosed down on soft ground during a forced landing. The pilot was not injured. Investigators found water in the fuel system and leaking filler caps and seals.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/6040/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/6040/pdf#page=1",
+      "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+    ],
+    "locations": [
+      {
+        "label": "Beside a runway, Tuscaloosa airport",
+        "location": "Beside a runway, Tuscaloosa airport",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/6040/pdf#page=1",
+        "referenceCoordinates": [
+          33.220667,
+          -87.611333
+        ],
+        "referenceLabel": "FAA airfield reference only",
+        "referencePrecision": "FAA airfield reference only · impact point not documented",
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0102",
+    "title": "Dixie Air Cessna 402B crash — Runway 04 approach",
+    "year": 1978,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N8210Q",
+      "MIA78FA037"
+    ],
+    "location": "Short of Runway 04, Tuscaloosa airport",
+    "status": "area",
+    "summary": "On February 1, the Cessna struck trees short of Runway 04 on approach in rain and fog. A passenger died and the pilot was seriously injured. The modern runway end is shown as a reference, not the historical wreckage location.",
+    "incidentSource": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-07-OCR.pdf#page=102",
+    "sources": [
+      "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-07-OCR.pdf#page=102",
+      "https://baaa-acro.com/sites/default/files/2019-06/N8210Q.pdf",
+      "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1"
+    ],
+    "locations": [
+      {
+        "label": "Short of Runway 04, Tuscaloosa airport",
+        "location": "Short of Runway 04, Tuscaloosa airport",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-07-OCR.pdf#page=102",
+        "referenceCoordinates": [
+          33.21015,
+          -87.619178
+        ],
+        "referenceLabel": "Modern Runway 04 end reference",
+        "referencePrecision": "Modern Runway 04 end reference · historical impact not pinpointed",
+        "referenceSource": "https://www.faa.gov/aero_docs/dtpp/2612/00487AD.PDF#page=1"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0103",
+    "title": "Cessna 150 landing accident — Van de Graaff Field",
+    "year": 1977,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N9234U"
+    ],
+    "location": "Van de Graaff Field, now Tuscaloosa National Airport",
+    "status": "area",
+    "summary": "On May 29, a Cessna 150 lost directional control during landing and its landing gear collapsed. The student pilot was uninjured. The NTSB brief names the airport but does not pinpoint the accident on the field.",
+    "incidentSource": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-02-OCR.pdf#page=92",
+    "sources": [
+      "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-02-OCR.pdf#page=92",
+      "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+    ],
+    "locations": [
+      {
+        "label": "Van de Graaff Field, now Tuscaloosa National Airport",
+        "location": "Van de Graaff Field, now Tuscaloosa National Airport",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-78-02-OCR.pdf#page=92",
+        "referenceCoordinates": [
+          33.220667,
+          -87.611333
+        ],
+        "referenceLabel": "FAA airfield reference only",
+        "referencePrecision": "FAA airfield reference only · impact point not documented",
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0104",
+    "title": "Cessna 310 training accident — Van de Graaff Field",
+    "year": 1971,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "plane crash",
+      "airplane",
+      "N8172M"
+    ],
+    "location": "Van de Graaff Field, now Tuscaloosa National Airport",
+    "status": "area",
+    "summary": "On June 4, the landing gear of a Cessna 310 was inadvertently retracted during the landing roll in a dual training flight. Neither occupant was injured. The NTSB brief names the airport but does not identify a runway location.",
+    "incidentSource": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-72-06-OCR.pdf#page=86",
+    "sources": [
+      "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-72-06-OCR.pdf#page=86",
+      "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+    ],
+    "locations": [
+      {
+        "label": "Van de Graaff Field, now Tuscaloosa National Airport",
+        "location": "Van de Graaff Field, now Tuscaloosa National Airport",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://libraryonline.erau.edu/online-full-text/ntsb/aircraft-accident-briefs/NTSB-BA-72-06-OCR.pdf#page=86",
+        "referenceCoordinates": [
+          33.220667,
+          -87.611333
+        ],
+        "referenceLabel": "FAA airfield reference only",
+        "referencePrecision": "FAA airfield reference only · impact point not documented",
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
+  },
+  {
+    "id": "bs-0105",
+    "title": "Midair collision — Tuscaloosa Air Show",
+    "year": 2015,
+    "category": "aviation",
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "keywords": [
+      "Aviation",
+      "aircraft accident",
+      "airplane",
+      "N8JL",
+      "N722DK"
+    ],
+    "location": "Airspace above Tuscaloosa airport",
+    "status": "area",
+    "summary": "On March 29, two Van’s RV airplanes collided while maneuvering over Runway 04/22 at the Tuscaloosa Air Show. Both pilots landed safely and were uninjured. One airplane sustained substantial damage. The pin shows the airport, not an exact point in the air.",
+    "incidentSource": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/90946/pdf#page=1",
+    "sources": [
+      "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/90946/pdf#page=1",
+      "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+    ],
+    "locations": [
+      {
+        "label": "Airspace above Tuscaloosa airport",
+        "location": "Airspace above Tuscaloosa airport",
+        "role": "Reported area",
+        "status": "area",
+        "source": "https://data.ntsb.gov/carol-repgen/api/Aviation/ReportMain/GenerateNewestReport/90946/pdf#page=1",
+        "referenceCoordinates": [
+          33.220667,
+          -87.611333
+        ],
+        "referenceLabel": "Tuscaloosa airport",
+        "referencePrecision": "FAA airfield reference only · exact midair point not established",
+        "referenceSource": "https://aeronav.faa.gov/Upload_313-d/supplements/CS_SE_20261029.pdf#page=83"
+      }
+    ],
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": []
   }
 ]

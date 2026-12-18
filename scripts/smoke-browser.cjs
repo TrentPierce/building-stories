@@ -25,7 +25,7 @@ async function unlock(page){
  assert(await page.getByRole('heading',{name:'Property history',exact:true}).count());
  await page.locator('#closeDetail').click();
  await page.getByRole('button',{name:'Nearby public history'}).click();
- await page.locator('#nearbyStatus').getByText(/sorted by distance/).waitFor();
+ await page.locator('#nearbyStatus').filter({hasText:/sorted by distance/}).waitFor({timeout:12000});
  assert.match(await page.locator('#list article').first().innerText(),/straight-line distance/);
  assert.equal(await page.locator('[data-id=bs-0033]').count(),0);
  await page.locator('#fullMap').click();assert.equal(await page.locator('#listPanel').isVisible(),false);

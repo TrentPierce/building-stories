@@ -405,5 +405,45 @@
     "phase": "then",
     "id": "bs-0118-photo-1",
     "storyId": "bs-0118"
+  },
+  {
+    "title": "Palmer House at the heritage museum",
+    "dateLabel": "Contemporary exterior; image date not stated",
+    "attribution": "City of Northport",
+    "archiveUrl": "https://www.northportal.gov/ImageRepository/Document?documentID=2141",
+    "rights": "City photograph; link only",
+    "phase": "later",
+    "id": "bs-0119-photo-1",
+    "storyId": "bs-0119"
+  },
+  {
+    "title": "Depot street frontage",
+    "dateLabel": "Circa 1915",
+    "attribution": "Victor Morris Friedman collection / Tuscaloosa Area Virtual Museum",
+    "archiveUrl": "https://tavm.omeka.net/items/show/1270",
+    "rights": "Collection photograph; link only",
+    "phase": "then",
+    "id": "bs-0120-photo-1",
+    "storyId": "bs-0120"
+  },
+  {
+    "title": "Depot from the track side",
+    "dateLabel": "Date not stated",
+    "attribution": "Tuscaloosa Area Virtual Museum",
+    "archiveUrl": "https://tavm.omeka.net/items/show/1271",
+    "rights": "Collection photograph; link only",
+    "phase": "then",
+    "id": "bs-0120-photo-2",
+    "storyId": "bs-0120"
+  },
+  {
+    "title": "Depot during its Druid City Social reuse",
+    "dateLabel": "2020 coverage",
+    "attribution": "WVUA 90.7 FM",
+    "archiveUrl": "https://wvuafm.ua.edu/2020/10/22/88009/",
+    "rights": "Publisher page; link only",
+    "phase": "later",
+    "id": "bs-0120-photo-3",
+    "storyId": "bs-0120"
   }
 ]

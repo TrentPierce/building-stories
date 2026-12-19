@@ -6327,5 +6327,201 @@
         "phase": "then"
       }
     ]
+  },
+  {
+    "id": "bs-0119",
+    "title": "Palmer House: four generations on Tanyard Street",
+    "year": 1907,
+    "communities": [
+      "Northport"
+    ],
+    "category": "landmark",
+    "tags": [
+      "local_history",
+      "landmark",
+      "museum"
+    ],
+    "location": "1991 Park Street, Northport",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "The Josh Palmer family built this Victorian house on Tanyard Street in 1907 and expanded it as four generations lived there. Sarah and Paul Sullivan donated it in 1998. Moved and restored as Northport’s heritage museum, the house now displays family and early town photographs. The pin marks the relocated house, not the original homesite.",
+    "coordinates": [
+      33.223215,
+      -87.577276
+    ],
+    "locationRole": "associated",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Relocated Palmer House and heritage museum",
+        "location": "1991 Park Street, Northport",
+        "role": "Relocated historic building and public museum",
+        "status": "verified",
+        "coordinates": [
+          33.223215,
+          -87.577276
+        ],
+        "source": "https://www.northportal.gov/221/Visitors",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1991%20AND%20st_name%3D'PARK'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "County address point matched to the relocated house in aerial imagery · original homesite not pinned",
+        "precisionClass": "address",
+        "propertyId": "palmer-house",
+        "presentUse": "Northport Visitor Center & Heritage Museum. Call the museum before visiting; regular walk-in hours are not verified.",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.223215%2C-87.577276",
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://www.northportal.gov/221/Visitors",
+          "note": "City museum open to visitors. Confirm hours before going at 205-523-8720; regular walk-in hours are not verified."
+        }
+      }
+    ],
+    "incidentSource": "https://www.northportal.gov/221/Visitors",
+    "sources": [
+      "https://www.northportal.gov/221/Visitors",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1991%20AND%20st_name%3D'PARK'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+      "https://visittuscaloosa.com/listing/northport-heritage-museum/",
+      "https://www.northportal.gov/ImageRepository/Document?documentID=2141"
+    ],
+    "lastVerified": "2026-12-19",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Palmer House at the heritage museum",
+        "dateLabel": "Contemporary exterior; image date not stated",
+        "attribution": "City of Northport",
+        "archiveUrl": "https://www.northportal.gov/ImageRepository/Document?documentID=2141",
+        "rights": "City photograph; link only",
+        "phase": "later"
+      }
+    ]
+  },
+  {
+    "id": "bs-0120",
+    "title": "Louisville & Nashville depot: where the coalfield line ended",
+    "year": 1912,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "railroad",
+    "tags": [
+      "railroad",
+      "landmark",
+      "industrial"
+    ],
+    "location": "301 Greensboro Avenue, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "This 1912 depot marked the Tuscaloosa end of the Louisville & Nashville’s Birmingham Mineral Railroad, which opened local coalfields to wider markets. The yellow-brick station later housed restaurants and events. This is not the Southern Railway depot now used by Amtrak at 2105 Greensboro Avenue.",
+    "coordinates": [
+      33.21144088,
+      -87.56866799
+    ],
+    "locationRole": "associated",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Original 1912 Louisville & Nashville depot",
+        "location": "301 Greensboro Avenue, Tuscaloosa",
+        "role": "Original railroad depot",
+        "status": "verified",
+        "coordinates": [
+          33.21144088,
+          -87.56866799
+        ],
+        "source": "https://www.loc.gov/item/al1081/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D301%20AND%20st_name%3D'GREENSBORO'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "County address point at the documented depot · separate from the Amtrak station",
+        "precisionClass": "address",
+        "propertyId": "louisville-nashville-depot",
+        "presentUse": "Historic exterior on Greensboro Avenue; current interior access is not confirmed.",
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.21144088%2C-87.56866799"
+      }
+    ],
+    "incidentSource": "https://www.loc.gov/item/al1081/",
+    "sources": [
+      "https://www.loc.gov/item/al1081/",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D301%20AND%20st_name%3D'GREENSBORO'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+      "https://npgallery.nps.gov/GetAsset/a8b8de64-af54-45af-a124-dba6ce10da61#page=8",
+      "https://tavm.omeka.net/items/show/1270",
+      "https://tavm.omeka.net/items/show/1271",
+      "https://wvuafm.ua.edu/2020/10/22/88009/",
+      "https://www.amtrak.com/stations/tcl"
+    ],
+    "lastVerified": "2026-12-19",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Depot street frontage",
+        "dateLabel": "Circa 1915",
+        "attribution": "Victor Morris Friedman collection / Tuscaloosa Area Virtual Museum",
+        "archiveUrl": "https://tavm.omeka.net/items/show/1270",
+        "rights": "Collection photograph; link only",
+        "phase": "then"
+      },
+      {
+        "title": "Depot from the track side",
+        "dateLabel": "Date not stated",
+        "attribution": "Tuscaloosa Area Virtual Museum",
+        "archiveUrl": "https://tavm.omeka.net/items/show/1271",
+        "rights": "Collection photograph; link only",
+        "phase": "then"
+      },
+      {
+        "title": "Depot during its Druid City Social reuse",
+        "dateLabel": "2020 coverage",
+        "attribution": "WVUA 90.7 FM",
+        "archiveUrl": "https://wvuafm.ua.edu/2020/10/22/88009/",
+        "rights": "Publisher page; link only",
+        "phase": "later"
+      }
+    ]
+  },
+  {
+    "id": "bs-0121",
+    "title": "1944 wartime training crash south of Tuscaloosa",
+    "year": 1944,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "aviation",
+    "tags": [
+      "aviation",
+      "World War II",
+      "Free French"
+    ],
+    "location": "Near the Henry Hanly farm, roughly six miles south of Tuscaloosa",
+    "status": "lead",
+    "datePrecision": "day",
+    "date": "1944-04-28",
+    "editorialStatus": "research",
+    "summary": "A civilian instructor, Marshall N. Hasson, and a French cadet surnamed Combet died during a training flight from Van de Graaff Field. The April 30 Tuscaloosa News, reporting the findings of the field’s inquiry, said the aircraft came down near the Henry Hanly farm. The farm and crash site have not been verified on a map.",
+    "coordinates": null,
+    "locationRole": "incident",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Reported crash vicinity; no pin",
+        "location": "Near the Henry Hanly farm, roughly six miles south of Tuscaloosa",
+        "role": "Reported crash vicinity",
+        "status": "lead",
+        "precisionClass": "locality",
+        "coordinates": null,
+        "source": "https://books.google.com/books?id=hN0-AAAAIBAJ&pg=PA3&vq=Hasson"
+      }
+    ],
+    "incidentSource": "https://books.google.com/books?id=hN0-AAAAIBAJ&pg=PA3&vq=Hasson",
+    "sources": [
+      "https://books.google.com/books?id=hN0-AAAAIBAJ&pg=PA3&vq=Hasson",
+      "https://reharr.github.io/MCGen/obituaries6.htm",
+      "https://peoplelegacy.com/marshall_newton_hasson__sr-7.6k051",
+      "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/"
+    ],
+    "lastVerified": "2026-12-19",
+    "media": [],
+    "historicalPhotos": [],
+    "editorialReview": "The newspaper’s searchable transcription supplies the farm name and cadet’s surname. The cadet’s given name needs checking against the printed scan or military record. The reported preceding Friday agrees with Hasson’s April 28 burial-index death date. No coordinates are assigned."
   }
 ]

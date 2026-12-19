@@ -1434,7 +1434,8 @@
       "supporting"
     ],
     "stories": [
-      "bs-0043"
+      "bs-0043",
+      "bs-0120"
     ]
   },
   {
@@ -4160,7 +4161,8 @@
       "supporting"
     ],
     "stories": [
-      "bs-0118"
+      "bs-0118",
+      "bs-0121"
     ]
   },
   {
@@ -4192,6 +4194,149 @@
     ],
     "stories": [
       "bs-0118"
+    ]
+  },
+  {
+    "url": "https://www.northportal.gov/221/Visitors",
+    "host": "www.northportal.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0119"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D1991%20AND%20st_name%3D'PARK'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0119"
+    ]
+  },
+  {
+    "url": "https://visittuscaloosa.com/listing/northport-heritage-museum/",
+    "host": "visittuscaloosa.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0119"
+    ]
+  },
+  {
+    "url": "https://www.northportal.gov/ImageRepository/Document?documentID=2141",
+    "host": "www.northportal.gov",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0119"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/item/al1081/",
+    "host": "www.loc.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0120"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D301%20AND%20st_name%3D'GREENSBORO'&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0120"
+    ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/a8b8de64-af54-45af-a124-dba6ce10da61#page=8",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0120"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/1270",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0120"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/1271",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0120"
+    ]
+  },
+  {
+    "url": "https://wvuafm.ua.edu/2020/10/22/88009/",
+    "host": "wvuafm.ua.edu",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0120"
+    ]
+  },
+  {
+    "url": "https://books.google.com/books?id=hN0-AAAAIBAJ&pg=PA3&vq=Hasson",
+    "host": "books.google.com",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0121"
+    ]
+  },
+  {
+    "url": "https://reharr.github.io/MCGen/obituaries6.htm",
+    "host": "reharr.github.io",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0121"
+    ]
+  },
+  {
+    "url": "https://peoplelegacy.com/marshall_newton_hasson__sr-7.6k051",
+    "host": "peoplelegacy.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0121"
     ]
   }
 ]

@@ -404,5 +404,54 @@
         "source": "https://www.kentuck.org/visit"
       }
     ]
+  },
+  {
+    "id": "palmer-house",
+    "name": "Relocated Palmer House and heritage museum",
+    "presentUse": "Northport Visitor Center & Heritage Museum. Call the museum before visiting; regular walk-in hours are not verified.",
+    "timeline": [
+      {
+        "dateLabel": "1907",
+        "text": "Josh Palmer’s family built the house on what is now 10th Street.",
+        "source": "https://www.northportal.gov/221/Visitors"
+      },
+      {
+        "dateLabel": "1998",
+        "text": "Sarah and Paul Sullivan donated the house; it was relocated and restored for museum use.",
+        "source": "https://www.northportal.gov/221/Visitors"
+      },
+      {
+        "dateLabel": "October 29, 2001",
+        "text": "The museum was dedicated to community benefactor A.H. Bean.",
+        "source": "https://www.northportal.gov/221/Visitors"
+      },
+      {
+        "dateLabel": "2025",
+        "text": "It reopened after work funded by Alabama Historical Commission grants.",
+        "source": "https://www.northportal.gov/221/Visitors"
+      }
+    ]
+  },
+  {
+    "id": "louisville-nashville-depot",
+    "name": "Original 1912 Louisville & Nashville depot",
+    "presentUse": "Historic exterior on Greensboro Avenue; current interior access is not confirmed.",
+    "timeline": [
+      {
+        "dateLabel": "1912",
+        "text": "The L&N built this station at the Tuscaloosa end of its Birmingham Mineral Railroad.",
+        "source": "https://npgallery.nps.gov/GetAsset/a8b8de64-af54-45af-a124-dba6ce10da61#page=8"
+      },
+      {
+        "dateLabel": "Later reuse",
+        "text": "The Historic American Buildings Survey recorded its conversion to a restaurant and gathering space.",
+        "source": "https://www.loc.gov/item/al1081/"
+      },
+      {
+        "dateLabel": "2020",
+        "text": "WVUA documented a new venue using the historic station.",
+        "source": "https://wvuafm.ua.edu/2020/10/22/88009/"
+      }
+    ]
   }
 ]

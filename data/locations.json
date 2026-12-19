@@ -1754,5 +1754,44 @@
     ],
     "propertyId": null,
     "publicVisit": false
+  },
+  {
+    "id": "bs-0119-loc-1",
+    "storyId": "bs-0119",
+    "label": "Relocated Palmer House and heritage museum",
+    "role": "Relocated historic building and public museum",
+    "precision": "address",
+    "coordinates": [
+      33.223215,
+      -87.577276
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "palmer-house",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0120-loc-1",
+    "storyId": "bs-0120",
+    "label": "Original 1912 Louisville & Nashville depot",
+    "role": "Original railroad depot",
+    "precision": "address",
+    "coordinates": [
+      33.21144088,
+      -87.56866799
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "louisville-nashville-depot",
+    "publicVisit": false
+  },
+  {
+    "id": "bs-0121-loc-1",
+    "storyId": "bs-0121",
+    "label": "Reported crash vicinity; no pin",
+    "role": "Reported crash vicinity",
+    "precision": "locality",
+    "coordinates": null,
+    "referenceCoordinates": null,
+    "propertyId": null,
+    "publicVisit": false
   }
 ]

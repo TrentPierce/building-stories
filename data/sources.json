@@ -4338,5 +4338,191 @@
     "stories": [
       "bs-0121"
     ]
+  },
+  {
+    "url": "https://npgallery.nps.gov/GetAsset/bba50d7c-2763-4c0d-8284-3e1203d25405#page=5",
+    "host": "npgallery.nps.gov",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://tannehillstatepark.org/history/",
+    "host": "tannehillstatepark.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1170/data/al1170data.pdf#page=3",
+    "host": "tile.loc.gov",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://maps.mystateparks.com/park-maps/al/tannehill-ironworks.pdf#page=1",
+    "host": "maps.mystateparks.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://tannehillstatepark.org/about-us/",
+    "host": "tannehillstatepark.org",
+    "roles": [
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://tannehillstatepark.org/the-iron-and-steel-museum-of-alabama/",
+    "host": "tannehillstatepark.org",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.0695%2C33.2464%2C-87.0655%2C33.2515&bboxSR=4326&imageSR=4326&size=720%2C925&format=jpg&f=image",
+    "host": "server.arcgisonline.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/pictures/item/al0770.photos.007056p/",
+    "host": "www.loc.gov",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Tannehill_Furnace_2007.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0122"
+    ]
+  },
+  {
+    "url": "https://clearinghouse.net/case/404/",
+    "host": "clearinghouse.net",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
+  },
+  {
+    "url": "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/57591.pdf#page=3",
+    "host": "clearinghouse-umich-production.s3.amazonaws.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
+  },
+  {
+    "url": "https://mh.alabama.gov/bryce-hospital-museum/",
+    "host": "mh.alabama.gov",
+    "roles": [
+      "property history",
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
+  },
+  {
+    "url": "https://buildingbama.ua.edu/projects/peter-bryce-main-renovation/",
+    "host": "buildingbama.ua.edu",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
+  },
+  {
+    "url": "https://visit.ua.edu/directions/",
+    "host": "visit.ua.edu",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
+  },
+  {
+    "url": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D200%20AND%20st_name%3D%27BRYCE%20LAWN%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+    "host": "services.arcgis.com",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/22",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
+  },
+  {
+    "url": "https://news.ua.edu/2024/01/new-randall-welcome-center-showcases-alabama-experience/",
+    "host": "news.ua.edu",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0123"
+    ]
   }
 ]

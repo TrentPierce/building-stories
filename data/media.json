@@ -445,5 +445,51 @@
     "phase": "later",
     "id": "bs-0120-photo-3",
     "storyId": "bs-0120"
+  },
+  {
+    "title": "South elevation of a Tannehill stack",
+    "dateLabel": "August 15, 1936",
+    "attribution": "Alex Bush / Historic American Buildings Survey, Library of Congress",
+    "archiveUrl": "https://www.loc.gov/pictures/item/al0770.photos.007056p/",
+    "phase": "then",
+    "rights": "U.S. government survey image; no known restrictions",
+    "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0700/al0770/photos/007056pr.jpg",
+    "displayPermission": "public-domain",
+    "rightsUrl": "https://www.loc.gov/rr/print/res/114_habs.html",
+    "id": "bs-0122-photo-1",
+    "storyId": "bs-0122"
+  },
+  {
+    "title": "Furnace complex and reconstructed charging bridge",
+    "dateLabel": "April 28, 2007",
+    "attribution": "Dystopos / Wikimedia Commons",
+    "archiveUrl": "https://commons.wikimedia.org/wiki/File:Tannehill_Furnace_2007.jpg",
+    "phase": "later",
+    "rights": "CC BY-SA 3.0",
+    "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Tannehill_Furnace_2007.jpg/960px-Tannehill_Furnace_2007.jpg",
+    "displayPermission": "open-license",
+    "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "id": "bs-0122-photo-2",
+    "storyId": "bs-0122"
+  },
+  {
+    "title": "Historic front of Bryce Hospital",
+    "dateLabel": "Circa 1940",
+    "attribution": "Tuscaloosa Area Virtual Museum",
+    "archiveUrl": "https://tavm.omeka.net/items/show/22",
+    "phase": "then",
+    "rights": "Archive link only; reuse rights not assumed",
+    "id": "bs-0123-photo-1",
+    "storyId": "bs-0123"
+  },
+  {
+    "title": "Restored Bryce Main as Randall Welcome Center",
+    "dateLabel": "2024",
+    "attribution": "The University of Alabama",
+    "archiveUrl": "https://news.ua.edu/2024/01/new-randall-welcome-center-showcases-alabama-experience/",
+    "phase": "later",
+    "rights": "Publisher link only; reuse rights not assumed",
+    "id": "bs-0123-photo-2",
+    "storyId": "bs-0123"
   }
 ]

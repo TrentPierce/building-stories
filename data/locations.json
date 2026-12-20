@@ -1793,5 +1793,33 @@
     "referenceCoordinates": null,
     "propertyId": null,
     "publicVisit": false
+  },
+  {
+    "id": "bs-0122-loc-1",
+    "storyId": "bs-0122",
+    "label": "Historic Tannehill furnace complex",
+    "role": "Documented historic site",
+    "precision": "site",
+    "coordinates": [
+      33.24787,
+      -87.06795
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "tannehill-furnaces",
+    "publicVisit": true
+  },
+  {
+    "id": "bs-0123-loc-1",
+    "storyId": "bs-0123",
+    "label": "Historic Bryce Main and the Bryce Hospital Museum",
+    "role": "Documented historic site",
+    "precision": "address",
+    "coordinates": [
+      33.21609735,
+      -87.53830144
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "bryce-main",
+    "publicVisit": true
   }
 ]

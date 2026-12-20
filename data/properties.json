@@ -453,5 +453,59 @@
         "source": "https://wvuafm.ua.edu/2020/10/22/88009/"
       }
     ]
+  },
+  {
+    "id": "tannehill-furnaces",
+    "name": "Historic Tannehill furnace complex",
+    "presentUse": "Public park trails reach the furnace complex. Follow the designated visitor paths.",
+    "timeline": [
+      {
+        "dateLabel": "Early 1860s",
+        "text": "The ironworks expanded using the labor of enslaved workers.",
+        "source": "https://tannehillstatepark.org/history/"
+      },
+      {
+        "dateLabel": "March 31, 1865",
+        "text": "The raid ended production; the stone stacks survived the fire that destroyed other works.",
+        "source": "https://npgallery.nps.gov/GetAsset/bba50d7c-2763-4c0d-8284-3e1203d25405#page=5"
+      },
+      {
+        "dateLabel": "1936",
+        "text": "Alex Bush photographed the furnace ruins for the Historic American Buildings Survey.",
+        "source": "https://www.loc.gov/pictures/item/al0770.photos.007056p/"
+      },
+      {
+        "dateLabel": "Today",
+        "text": "The furnace complex is a signed stop in a public historic park.",
+        "source": "https://maps.mystateparks.com/park-maps/al/tannehill-ironworks.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": "bryce-main",
+    "name": "Historic Bryce Main and the Bryce Hospital Museum",
+    "presentUse": "Randall Welcome Center and public Bryce Hospital Museum.",
+    "timeline": [
+      {
+        "dateLabel": "1861",
+        "text": "The state hospital opened and accepted its first patient.",
+        "source": "https://mh.alabama.gov/bryce-hospital-museum/"
+      },
+      {
+        "dateLabel": "1971",
+        "text": "In Wyatt v. Stickney the federal district court recognized a right to treatment for involuntarily committed patients.",
+        "source": "https://clearinghouse.net/case/404/"
+      },
+      {
+        "dateLabel": "1972",
+        "text": "The court issued standards for care, staffing and safeguards.",
+        "source": "https://clearinghouse.net/case/404/"
+      },
+      {
+        "dateLabel": "June 2024",
+        "text": "The Alabama Department of Mental Health opened the museum inside the restored building.",
+        "source": "https://mh.alabama.gov/bryce-hospital-museum/"
+      }
+    ]
   }
 ]

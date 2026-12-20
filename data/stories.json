@@ -6523,5 +6523,182 @@
     "media": [],
     "historicalPhotos": [],
     "editorialReview": "The newspaper’s searchable transcription supplies the farm name and cadet’s surname. The cadet’s given name needs checking against the printed scan or military record. The reported preceding Friday agrees with Hasson’s April 28 burial-index death date. No coordinates are assigned."
+  },
+  {
+    "id": "bs-0122",
+    "title": "Tannehill Furnaces: the sandstone stacks survived",
+    "year": 1865,
+    "communities": [
+      "Bucksville"
+    ],
+    "category": "industrial",
+    "tags": [
+      "industrial",
+      "local_history",
+      "landmark",
+      "Civil War"
+    ],
+    "location": "Furnace Area 37, Tannehill Ironworks Historical State Park",
+    "status": "site",
+    "datePrecision": "day",
+    "editorialStatus": "published",
+    "summary": "Enslaved workers cut and stacked sandstone at the Tannehill ironworks. The 1865 raid ended iron production here, destroying surrounding works but leaving stone furnace stacks standing. The pin marks the furnace complex along Mud Creek, not the park entrance or the roadside marker.",
+    "coordinates": [
+      33.24787,
+      -87.06795
+    ],
+    "locationRole": "associated",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Historic Tannehill furnace complex",
+        "location": "Furnace Area 37, Tannehill Ironworks Historical State Park",
+        "role": "Documented historic site",
+        "status": "site",
+        "coordinates": [
+          33.24787,
+          -87.06795
+        ],
+        "source": "https://npgallery.nps.gov/GetAsset/bba50d7c-2763-4c0d-8284-3e1203d25405#page=5",
+        "coordinateSource": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.0695%2C33.2464%2C-87.0655%2C33.2515&bboxSR=4326&imageSR=4326&size=720%2C925&format=jpg&f=image",
+        "coordinatePrecision": "Furnace complex located using the park map inset and aerial imagery · not an individual stack survey",
+        "precisionClass": "site",
+        "propertyId": "tannehill-furnaces",
+        "propertySources": [
+          "https://maps.mystateparks.com/park-maps/al/tannehill-ironworks.pdf#page=1",
+          "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1170/data/al1170data.pdf#page=3"
+        ],
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://tannehillstatepark.org/about-us/",
+          "note": "Day-use admission applies. Follow the park map to Furnace Area 37. The gate address is 12632 Confederate Parkway; the pin marks the stacks."
+        }
+      }
+    ],
+    "incidentSource": "https://npgallery.nps.gov/GetAsset/bba50d7c-2763-4c0d-8284-3e1203d25405#page=5",
+    "sources": [
+      "https://npgallery.nps.gov/GetAsset/bba50d7c-2763-4c0d-8284-3e1203d25405#page=5",
+      "https://tannehillstatepark.org/history/",
+      "https://tile.loc.gov/storage-services/master/pnp/habshaer/al/al1100/al1170/data/al1170data.pdf#page=3",
+      "https://maps.mystateparks.com/park-maps/al/tannehill-ironworks.pdf#page=1",
+      "https://tannehillstatepark.org/about-us/",
+      "https://tannehillstatepark.org/the-iron-and-steel-museum-of-alabama/",
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.0695%2C33.2464%2C-87.0655%2C33.2515&bboxSR=4326&imageSR=4326&size=720%2C925&format=jpg&f=image",
+      "https://www.loc.gov/pictures/item/al0770.photos.007056p/",
+      "https://commons.wikimedia.org/wiki/File:Tannehill_Furnace_2007.jpg"
+    ],
+    "lastVerified": "2026-12-20",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "South elevation of a Tannehill stack",
+        "dateLabel": "August 15, 1936",
+        "attribution": "Alex Bush / Historic American Buildings Survey, Library of Congress",
+        "archiveUrl": "https://www.loc.gov/pictures/item/al0770.photos.007056p/",
+        "phase": "then",
+        "rights": "U.S. government survey image; no known restrictions",
+        "imageUrl": "https://tile.loc.gov/storage-services/service/pnp/habshaer/al/al0700/al0770/photos/007056pr.jpg",
+        "displayPermission": "public-domain",
+        "rightsUrl": "https://www.loc.gov/rr/print/res/114_habs.html"
+      },
+      {
+        "title": "Furnace complex and reconstructed charging bridge",
+        "dateLabel": "April 28, 2007",
+        "attribution": "Dystopos / Wikimedia Commons",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Tannehill_Furnace_2007.jpg",
+        "phase": "later",
+        "rights": "CC BY-SA 3.0",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Tannehill_Furnace_2007.jpg/960px-Tannehill_Furnace_2007.jpg",
+        "displayPermission": "open-license",
+        "rightsUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+      }
+    ],
+    "date": "1865-03-31"
+  },
+  {
+    "id": "bs-0123",
+    "title": "Bryce Main: from state hospital to patients’ rights landmark",
+    "year": 1861,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "civil_rights",
+    "tags": [
+      "civil_rights",
+      "landmark",
+      "local_history",
+      "museum"
+    ],
+    "location": "200 Bryce Lawn Drive, Tuscaloosa",
+    "status": "verified",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "Alabama’s state psychiatric hospital opened here in 1861. After staffing cuts, a lawsuit brought on behalf of patients led a federal district court to rule that people committed to state hospitals were entitled to treatment, then set minimum standards for their care. Bryce Main now houses the university’s welcome center and a public museum documenting the hospital’s history.",
+    "coordinates": [
+      33.21609735,
+      -87.53830144
+    ],
+    "locationRole": "associated",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Historic Bryce Main and the Bryce Hospital Museum",
+        "location": "200 Bryce Lawn Drive, Tuscaloosa",
+        "role": "Documented historic site",
+        "status": "verified",
+        "coordinates": [
+          33.21609735,
+          -87.53830144
+        ],
+        "source": "https://clearinghouse.net/case/404/",
+        "coordinateSource": "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D200%20AND%20st_name%3D%27BRYCE%20LAWN%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+        "coordinatePrecision": "County address point matched to the Bryce Main frontage · not the newer hospital or cemetery",
+        "precisionClass": "address",
+        "propertyId": "bryce-main",
+        "propertySources": [
+          "https://mh.alabama.gov/bryce-hospital-museum/",
+          "https://buildingbama.ua.edu/projects/peter-bryce-main-renovation/"
+        ],
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-venue",
+          "source": "https://mh.alabama.gov/bryce-hospital-museum/",
+          "note": "The museum is on the second floor. Normal hours are weekdays 8:00 a.m.–4:45 p.m.; confirm holiday hours before visiting."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.21609735%2C-87.53830144"
+      }
+    ],
+    "incidentSource": "https://clearinghouse.net/case/404/",
+    "sources": [
+      "https://clearinghouse.net/case/404/",
+      "https://clearinghouse-umich-production.s3.amazonaws.com/media/doc/57591.pdf#page=3",
+      "https://mh.alabama.gov/bryce-hospital-museum/",
+      "https://buildingbama.ua.edu/projects/peter-bryce-main-renovation/",
+      "https://visit.ua.edu/directions/",
+      "https://services.arcgis.com/AWzSDaKZ41uuVges/ArcGIS/rest/services/Tuscaloosa_City_and_County_Unified_Address_Points/FeatureServer/0/query?f=json&where=add_number%3D200%20AND%20st_name%3D%27BRYCE%20LAWN%27&outFields=fullrdname&returnGeometry=true&outSR=4326",
+      "https://tavm.omeka.net/items/show/22",
+      "https://news.ua.edu/2024/01/new-randall-welcome-center-showcases-alabama-experience/"
+    ],
+    "lastVerified": "2026-12-20",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Historic front of Bryce Hospital",
+        "dateLabel": "Circa 1940",
+        "attribution": "Tuscaloosa Area Virtual Museum",
+        "archiveUrl": "https://tavm.omeka.net/items/show/22",
+        "phase": "then",
+        "rights": "Archive link only; reuse rights not assumed"
+      },
+      {
+        "title": "Restored Bryce Main as Randall Welcome Center",
+        "dateLabel": "2024",
+        "attribution": "The University of Alabama",
+        "archiveUrl": "https://news.ua.edu/2024/01/new-randall-welcome-center-showcases-alabama-experience/",
+        "phase": "later",
+        "rights": "Publisher link only; reuse rights not assumed"
+      }
+    ]
   }
 ]

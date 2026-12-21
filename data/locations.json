@@ -1821,5 +1821,19 @@
     "referenceCoordinates": null,
     "propertyId": "bryce-main",
     "publicVisit": true
+  },
+  {
+    "id": "bs-0124-loc-1",
+    "storyId": "bs-0124",
+    "label": "Surviving Little Round House",
+    "role": "Documented historic building",
+    "precision": "site",
+    "coordinates": [
+      33.211844,
+      -87.546496
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "little-round-house",
+    "publicVisit": true
   }
 ]

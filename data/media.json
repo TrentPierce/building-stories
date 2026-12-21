@@ -407,6 +407,16 @@
     "storyId": "bs-0118"
   },
   {
+    "title": "Tuscaloosa County aerial photo index, including the airport",
+    "dateLabel": "1938 and 1951",
+    "attribution": "University of Alabama Map Library",
+    "archiveUrl": "https://alabamamaps.ua.edu/aerials/Counties/Tuscaloosa/Tuscaloosa.html",
+    "rights": "Index link only; imagery reuse rights not assumed",
+    "phase": "then",
+    "id": "bs-0118-photo-2",
+    "storyId": "bs-0118"
+  },
+  {
     "title": "Palmer House at the heritage museum",
     "dateLabel": "Contemporary exterior; image date not stated",
     "attribution": "City of Northport",
@@ -491,5 +501,31 @@
     "rights": "Publisher link only; reuse rights not assumed",
     "id": "bs-0123-photo-2",
     "storyId": "bs-0123"
+  },
+  {
+    "title": "East elevation of the former guardhouse",
+    "dateLabel": "Spring 1993",
+    "attribution": "Jet Lowe / HABS, Library of Congress",
+    "archiveUrl": "https://commons.wikimedia.org/wiki/File:Little_Round_House.jpg",
+    "rights": "U.S. government survey image; public domain",
+    "phase": "then",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Little_Round_House.jpg",
+    "displayPermission": "public-domain",
+    "rightsUrl": "https://www.loc.gov/rr/print/res/114_habs.html",
+    "id": "bs-0124-photo-1",
+    "storyId": "bs-0124"
+  },
+  {
+    "title": "The Little Round House from the campus lawn",
+    "dateLabel": "April 17, 2010",
+    "attribution": "Carol M. Highsmith / Library of Congress",
+    "archiveUrl": "https://www.loc.gov/item/2010638434/",
+    "rights": "Public domain; no known restrictions on publication",
+    "phase": "later",
+    "imageUrl": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:07000:07020/full/pct:12.5/0/default.jpg",
+    "displayPermission": "public-domain",
+    "rightsUrl": "https://wwws.loc.gov/rr/print/res/482_high.html",
+    "id": "bs-0124-photo-2",
+    "storyId": "bs-0124"
   }
 ]

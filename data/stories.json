@@ -6313,9 +6313,11 @@
       "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
       "https://www.afhistory.org/airpowerhistory/Air_Power_History_2017_fall.pdf#page=41",
       "https://assets.caboosecms.com/media/11658171_amp01-without-appendices---tcl-airport-master-plan-update---draft-final-document-20211202.pdf?1643405103=#page=31",
-      "https://cfpna.fr/html/cfpna_tuscaloosa.htm"
+      "https://cfpna.fr/html/cfpna_tuscaloosa.htm",
+      "https://www.37trw.af.mil/Portals/57/Images/37th%20History%20Office/Historic%20Air%20Field%20Data%20Sheets/Paducah%20Muni%20to%20Zepherhills%20Army%20Air%20Field.pdf?ver=vhQLDPB-MY_6ctc4SDW6aA%3D%3D#page=181",
+      "https://alabamamaps.ua.edu/aerials/Counties/Tuscaloosa/Tuscaloosa.html"
     ],
-    "lastVerified": "2026-12-18",
+    "lastVerified": "2026-12-21",
     "media": [],
     "historicalPhotos": [
       {
@@ -6324,6 +6326,14 @@
         "attribution": "French aircrew training archive",
         "archiveUrl": "https://cfpna.fr/html/cfpna_tuscaloosa.htm",
         "rights": "Archive link only; reuse rights not assumed",
+        "phase": "then"
+      },
+      {
+        "title": "Tuscaloosa County aerial photo index, including the airport",
+        "dateLabel": "1938 and 1951",
+        "attribution": "University of Alabama Map Library",
+        "archiveUrl": "https://alabamamaps.ua.edu/aerials/Counties/Tuscaloosa/Tuscaloosa.html",
+        "rights": "Index link only; imagery reuse rights not assumed",
         "phase": "then"
       }
     ]
@@ -6497,7 +6507,7 @@
     "datePrecision": "day",
     "date": "1944-04-28",
     "editorialStatus": "research",
-    "summary": "A civilian instructor, Marshall N. Hasson, and a French cadet surnamed Combet died during a training flight from Van de Graaff Field. The April 30 Tuscaloosa News, reporting the findings of the field’s inquiry, said the aircraft came down near the Henry Hanly farm. The farm and crash site have not been verified on a map.",
+    "summary": "Civilian instructor Marshall N. Hasson and French air cadet Victor Marcel Combet died during a training flight from Van de Graaff Field. The April 30 Tuscaloosa News reported that the aircraft came down near the Henry Hanly farm. France’s military deaths register independently lists Combet, a member of its North American flying-training program, as having died in Tuscaloosa on April 28, 1944. The farm and crash site have not been verified on a map.",
     "coordinates": null,
     "locationRole": "incident",
     "defendants": [],
@@ -6517,12 +6527,15 @@
       "https://books.google.com/books?id=hN0-AAAAIBAJ&pg=PA3&vq=Hasson",
       "https://reharr.github.io/MCGen/obituaries6.htm",
       "https://peoplelegacy.com/marshall_newton_hasson__sr-7.6k051",
-      "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/"
+      "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
+      "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/seconde-guerre-mondiale/militaires-decedes-au-cours-de-la-seconde-guerre-mondiale",
+      "https://www.memoiredeshommes.defense.gouv.fr/conflits-operations/telechargement-des-bases",
+      "https://www.memoiredeshommes.defense.gouv.fr/_recherche-images/download/38328/fichier/1456/0"
     ],
-    "lastVerified": "2026-12-19",
+    "lastVerified": "2026-12-21",
     "media": [],
     "historicalPhotos": [],
-    "editorialReview": "The newspaper’s searchable transcription supplies the farm name and cadet’s surname. The cadet’s given name needs checking against the printed scan or military record. The reported preceding Friday agrees with Hasson’s April 28 burial-index death date. No coordinates are assigned."
+    "editorialReview": "The April 30 newspaper transcription supplies the farm name and cadet surname. The French Ministry of the Armed Forces, Mémoire des hommes WWII military deaths export (updated August 25, 2026), confirms Victor Marcel Combet, Tuscaloosa, April 28, 1944. Service historique de la Défense, Caen: AC 21 P 47840; record identifier m00523cae314e3d1. The death record does not pinpoint the crash; no coordinates are assigned."
   },
   {
     "id": "bs-0122",
@@ -6698,6 +6711,96 @@
         "archiveUrl": "https://news.ua.edu/2024/01/new-randall-welcome-center-showcases-alabama-experience/",
         "phase": "later",
         "rights": "Publisher link only; reuse rights not assumed"
+      }
+    ]
+  },
+  {
+    "id": "bs-0124",
+    "title": "Little Round House: the guardhouse that survived the campus burning",
+    "year": 1865,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "landmark",
+    "tags": [
+      "landmark",
+      "local_history",
+      "Civil War"
+    ],
+    "location": "Little Round House, Capstone Drive, University of Alabama",
+    "status": "site",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "Built as a shelter for cadets on sentry duty, the Little Round House also housed the university drum corps, whose members were enslaved people hired out to the university. It survived the 1865 campus burning and became a surgeon’s office in 1871. The pin marks the surviving building, not the plaque.",
+    "coordinates": [
+      33.211844,
+      -87.546496
+    ],
+    "locationRole": "associated",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Surviving Little Round House",
+        "location": "Little Round House, Capstone Drive, University of Alabama",
+        "role": "Documented historic building",
+        "status": "site",
+        "coordinates": [
+          33.211844,
+          -87.546496
+        ],
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17",
+        "coordinateSource": "https://www.openstreetmap.org/way/264810458",
+        "coordinatePrecision": "Mapped building footprint corroborated with aerial imagery · not the historical marker",
+        "precisionClass": "site",
+        "propertyId": "little-round-house",
+        "propertySources": [
+          "https://buildingbama.ua.edu/wp-content/uploads/2024/05/1828-1865-Pre-Civil-War-Era-Historic-Bldngs.pdf#page=20",
+          "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.54704%2C33.21144%2C-87.54603%2C33.21223&bboxSR=4326&imageSR=4326&size=850%2C780&format=jpg&f=image"
+        ],
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://visit.ua.edu/visiting-campus/",
+          "note": "Exterior view from public University of Alabama campus paths. Interior access is not represented."
+        },
+        "streetViewUrl": "https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=33.211844%2C-87.546496"
+      }
+    ],
+    "incidentSource": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17",
+    "sources": [
+      "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17",
+      "https://buildingbama.ua.edu/wp-content/uploads/2024/05/1828-1865-Pre-Civil-War-Era-Historic-Bldngs.pdf#page=20",
+      "https://visit.ua.edu/visiting-campus/",
+      "https://www.openstreetmap.org/way/264810458",
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.54704%2C33.21144%2C-87.54603%2C33.21223&bboxSR=4326&imageSR=4326&size=850%2C780&format=jpg&f=image",
+      "https://commons.wikimedia.org/wiki/File:Little_Round_House.jpg",
+      "https://www.loc.gov/item/2010638434/",
+      "https://tavm.omeka.net/items/show/237"
+    ],
+    "lastVerified": "2026-12-21",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "East elevation of the former guardhouse",
+        "dateLabel": "Spring 1993",
+        "attribution": "Jet Lowe / HABS, Library of Congress",
+        "archiveUrl": "https://commons.wikimedia.org/wiki/File:Little_Round_House.jpg",
+        "rights": "U.S. government survey image; public domain",
+        "phase": "then",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Little_Round_House.jpg",
+        "displayPermission": "public-domain",
+        "rightsUrl": "https://www.loc.gov/rr/print/res/114_habs.html"
+      },
+      {
+        "title": "The Little Round House from the campus lawn",
+        "dateLabel": "April 17, 2010",
+        "attribution": "Carol M. Highsmith / Library of Congress",
+        "archiveUrl": "https://www.loc.gov/item/2010638434/",
+        "rights": "Public domain; no known restrictions on publication",
+        "phase": "later",
+        "imageUrl": "https://tile.loc.gov/image-services/iiif/service:pnp:highsm:07000:07020/full/pct:12.5/0/default.jpg",
+        "displayPermission": "public-domain",
+        "rightsUrl": "https://wwws.loc.gov/rr/print/res/482_high.html"
       }
     ]
   }

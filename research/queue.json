@@ -1183,7 +1183,7 @@
     "priority": "high",
     "evidence": "https://encyclopediaofalabama.org/article/allied-flight-training-in-alabama-during-world-war-ii/",
     "nextStep": "Find a period address, documented parcel, or original geographic record. Do not promote a locality pin.",
-    "lastReviewed": "2026-12-18"
+    "lastReviewed": "2026-12-21"
   },
   {
     "id": "bs-0121-loc-1",
@@ -1194,7 +1194,7 @@
     "priority": "normal",
     "evidence": "https://books.google.com/books?id=hN0-AAAAIBAJ&pg=PA3&vq=Hasson",
     "nextStep": "Find a period address, documented parcel, or original geographic record. Do not promote a locality pin.",
-    "lastReviewed": "2026-12-19"
+    "lastReviewed": "2026-12-21"
   },
   {
     "id": "bs-0121-editorial",
@@ -1203,6 +1203,6 @@
     "status": "research",
     "priority": "normal",
     "evidence": "https://books.google.com/books?id=hN0-AAAAIBAJ&pg=PA3&vq=Hasson",
-    "nextStep": "The newspaper’s searchable transcription supplies the farm name and cadet’s surname. The cadet’s given name needs checking against the printed scan or military record. The reported preceding Friday agrees with Hasson’s April 28 burial-index death date. No coordinates are assigned."
+    "nextStep": "The April 30 newspaper transcription supplies the farm name and cadet surname. The French Ministry of the Armed Forces, Mémoire des hommes WWII military deaths export (updated August 25, 2026), confirms Victor Marcel Combet, Tuscaloosa, April 28, 1944. Service historique de la Défense, Caen: AC 21 P 47840; record identifier m00523cae314e3d1. The death record does not pinpoint the crash; no coordinates are assigned."
   }
 ]

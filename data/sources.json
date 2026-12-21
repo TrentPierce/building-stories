@@ -4197,6 +4197,27 @@
     ]
   },
   {
+    "url": "https://www.37trw.af.mil/Portals/57/Images/37th%20History%20Office/Historic%20Air%20Field%20Data%20Sheets/Paducah%20Muni%20to%20Zepherhills%20Army%20Air%20Field.pdf?ver=vhQLDPB-MY_6ctc4SDW6aA%3D%3D#page=181",
+    "host": "www.37trw.af.mil",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0118"
+    ]
+  },
+  {
+    "url": "https://alabamamaps.ua.edu/aerials/Counties/Tuscaloosa/Tuscaloosa.html",
+    "host": "alabamamaps.ua.edu",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0118"
+    ]
+  },
+  {
     "url": "https://www.northportal.gov/221/Visitors",
     "host": "www.northportal.gov",
     "roles": [
@@ -4332,6 +4353,36 @@
   {
     "url": "https://peoplelegacy.com/marshall_newton_hasson__sr-7.6k051",
     "host": "peoplelegacy.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0121"
+    ]
+  },
+  {
+    "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-et-operations-2/seconde-guerre-mondiale/militaires-decedes-au-cours-de-la-seconde-guerre-mondiale",
+    "host": "www.memoiredeshommes.defense.gouv.fr",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0121"
+    ]
+  },
+  {
+    "url": "https://www.memoiredeshommes.defense.gouv.fr/conflits-operations/telechargement-des-bases",
+    "host": "www.memoiredeshommes.defense.gouv.fr",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0121"
+    ]
+  },
+  {
+    "url": "https://www.memoiredeshommes.defense.gouv.fr/_recherche-images/download/38328/fichier/1456/0",
+    "host": "www.memoiredeshommes.defense.gouv.fr",
     "roles": [
       "supporting"
     ],
@@ -4523,6 +4574,94 @@
     ],
     "stories": [
       "bs-0123"
+    ]
+  },
+  {
+    "url": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17",
+    "host": "adhc.lib.ua.edu",
+    "roles": [
+      "historical location",
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
+    ]
+  },
+  {
+    "url": "https://buildingbama.ua.edu/wp-content/uploads/2024/05/1828-1865-Pre-Civil-War-Era-Historic-Bldngs.pdf#page=20",
+    "host": "buildingbama.ua.edu",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
+    ]
+  },
+  {
+    "url": "https://visit.ua.edu/visiting-campus/",
+    "host": "visit.ua.edu",
+    "roles": [
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
+    ]
+  },
+  {
+    "url": "https://www.openstreetmap.org/way/264810458",
+    "host": "www.openstreetmap.org",
+    "roles": [
+      "geographic evidence",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
+    ]
+  },
+  {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.54704%2C33.21144%2C-87.54603%2C33.21223&bboxSR=4326&imageSR=4326&size=850%2C780&format=jpg&f=image",
+    "host": "server.arcgisonline.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
+    ]
+  },
+  {
+    "url": "https://commons.wikimedia.org/wiki/File:Little_Round_House.jpg",
+    "host": "commons.wikimedia.org",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
+    ]
+  },
+  {
+    "url": "https://www.loc.gov/item/2010638434/",
+    "host": "www.loc.gov",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/237",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0124"
     ]
   }
 ]

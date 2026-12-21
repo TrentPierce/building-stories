@@ -507,5 +507,32 @@
         "source": "https://mh.alabama.gov/bryce-hospital-museum/"
       }
     ]
+  },
+  {
+    "id": "little-round-house",
+    "name": "Little Round House",
+    "presentUse": "A surviving historic structure visible from public campus paths; no interior hours verified.",
+    "timeline": [
+      {
+        "dateLabel": "Early 1860s",
+        "text": "The building gave cadets on guard duty shelter and also housed the university drum corps, whose members were enslaved.",
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17"
+      },
+      {
+        "dateLabel": "1865",
+        "text": "It was among the campus buildings that survived the Civil War burning.",
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17"
+      },
+      {
+        "dateLabel": "1871",
+        "text": "The university used the building as a surgeon’s office.",
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17"
+      },
+      {
+        "dateLabel": "Later uses",
+        "text": "It also served as a residence, records storage, and meeting space for honor societies.",
+        "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17"
+      }
+    ]
   }
 ]

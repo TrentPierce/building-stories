@@ -6803,5 +6803,101 @@
         "rightsUrl": "https://wwws.loc.gov/rr/print/res/482_high.html"
       }
     ]
+  },
+  {
+    "id": "bs-0125",
+    "title": "Old Oliver Lock: the concrete that cracked from within",
+    "year": 1947,
+    "communities": [
+      "Tuscaloosa"
+    ],
+    "category": "industrial",
+    "tags": [
+      "industrial",
+      "local_history",
+      "transport",
+      "engineering"
+    ],
+    "location": "Old Oliver Lock south wall, Western Riverwalk, Tuscaloosa",
+    "status": "site",
+    "datePrecision": "year",
+    "editorialStatus": "published",
+    "summary": "Engineers found cracks in the concrete lock walls in 1947, less than a decade after construction. Core samples and laboratory tests revealed that reactive silica in the gravel was interacting with the cement alkalis, producing expansion and cracking. It became an early documented case of alkali-silica reaction in the eastern United States. A larger lock downstream went into service in 1992; researchers returned to the surviving old walls in 2015. Today they can be viewed from the Western Riverwalk.",
+    "coordinates": [
+      33.21009,
+      -87.586
+    ],
+    "locationRole": "associated",
+    "defendants": [],
+    "locations": [
+      {
+        "label": "Surviving south (land-side) lock wall",
+        "location": "Old Oliver Lock south wall, Western Riverwalk, Tuscaloosa",
+        "role": "Documented historic site",
+        "status": "site",
+        "coordinates": [
+          33.21009,
+          -87.586
+        ],
+        "source": "https://icaarconcrete.org/wp-content/uploads/2020/11/15ICAAR-GianniniER-2.pdf",
+        "coordinateSource": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.5888%2C33.209%2C-87.5835%2C33.2114&bboxSR=4326&imageSR=4326&size=1589%2C720&format=jpg&f=image",
+        "coordinatePrecision": "Representative point on the surviving south wall/esplanade, matched to the City grant Figure 4 and current aerial; not a surveyed crack or the active lock",
+        "precisionClass": "site",
+        "propertyId": "old-oliver-lock",
+        "propertySources": [
+          "https://www.tuscaloosa.com/__aws/media/6562146_2020-build-grant-tuscaloosa-complete.pdf#page=9",
+          "https://www.sam.usace.army.mil/Portals/46/docs/planning_environmental/docs/EA/05192022_Oliver%20LD%20Disposal%20Draft%20Finding%20of%20No%20Significant%20Impacts%20and%20Environmental%20Assessment_Revised%20May%202022_REVISED_.pdf?ver=efI1VJAba0vSO85qaRgj5Q%3D%3D#page=6",
+          "https://www.ttlusa.com/project/western-riverwalk"
+        ],
+        "publicVisit": {
+          "eligible": true,
+          "access": "public-outdoor",
+          "source": "https://liveplaytuscaloosa.com/park-venues/western-riverwalk/",
+          "note": "Use the public Western Riverwalk from the west trailhead at 500 43rd Avenue. View the old wall from the marked public path; do not enter the lock chamber or fenced areas. The east connector was closed for construction in the May 2026 city notice; check posted access. No confirmed street-level panorama of the wall."
+        }
+      }
+    ],
+    "incidentSource": "https://onlinepubs.trb.org/Onlinepubs/hrbproceedings/31/31-013.pdf",
+    "sources": [
+      "https://onlinepubs.trb.org/Onlinepubs/hrbproceedings/31/31-013.pdf",
+      "https://icaarconcrete.org/wp-content/uploads/2020/11/15ICAAR-GianniniER-2.pdf",
+      "https://www.tuscaloosa.com/__aws/media/6562146_2020-build-grant-tuscaloosa-complete.pdf#page=9",
+      "https://www.sam.usace.army.mil/Portals/46/docs/planning_environmental/docs/EA/05192022_Oliver%20LD%20Disposal%20Draft%20Finding%20of%20No%20Significant%20Impacts%20and%20Environmental%20Assessment_Revised%20May%202022_REVISED_.pdf?ver=efI1VJAba0vSO85qaRgj5Q%3D%3D#page=6",
+      "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.5888%2C33.209%2C-87.5835%2C33.2114&bboxSR=4326&imageSR=4326&size=1589%2C720&format=jpg&f=image",
+      "https://tavm.omeka.net/items/show/2520",
+      "https://www.tuscaloosa.com/posts/2024/05/03/city-of-tuscaloosa-holds-ribbon-cutting-for-western-riverwalk",
+      "https://liveplaytuscaloosa.com/park-venues/western-riverwalk/",
+      "https://www.tuscaloosa.com/posts/2026/05/28/martin-luther-king-jr-boulevardjack-warner-parkway",
+      "https://www.ttlusa.com/project/western-riverwalk",
+      "https://alabamamaps.ua.edu/aerials/Counties/Tuscaloosa/Tuscaloosa.html"
+    ],
+    "lastVerified": "2026-12-22",
+    "media": [],
+    "historicalPhotos": [
+      {
+        "title": "Construction of Oliver Lock and Dam",
+        "dateLabel": "Circa 1940",
+        "attribution": "Tuscaloosa Area Virtual Museum",
+        "archiveUrl": "https://tavm.omeka.net/items/show/2520",
+        "phase": "then",
+        "rights": "Archive link only; reuse rights not assumed"
+      },
+      {
+        "title": "Aerial photo of the retired lock walls before the Riverwalk redevelopment (Figure 4)",
+        "dateLabel": "2020 grant application",
+        "attribution": "City of Tuscaloosa",
+        "archiveUrl": "https://www.tuscaloosa.com/__aws/media/6562146_2020-build-grant-tuscaloosa-complete.pdf#page=9",
+        "phase": "later",
+        "rights": "Publisher link only; reuse rights not assumed"
+      },
+      {
+        "title": "Current aerial of the surviving lock walls and public path",
+        "dateLabel": "Aerial imagery checked December 2026; acquisition date not confirmed",
+        "attribution": "Esri World Imagery",
+        "archiveUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.5888%2C33.209%2C-87.5835%2C33.2114&bboxSR=4326&imageSR=4326&size=1589%2C720&format=jpg&f=image",
+        "phase": "later",
+        "rights": "Reference link only; reuse rights not assumed"
+      }
+    ]
   }
 ]

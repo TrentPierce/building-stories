@@ -1835,5 +1835,19 @@
     "referenceCoordinates": null,
     "propertyId": "little-round-house",
     "publicVisit": true
+  },
+  {
+    "id": "bs-0125-loc-1",
+    "storyId": "bs-0125",
+    "label": "Surviving south (land-side) lock wall",
+    "role": "Documented historic site",
+    "precision": "site",
+    "coordinates": [
+      33.21009,
+      -87.586
+    ],
+    "referenceCoordinates": null,
+    "propertyId": "old-oliver-lock",
+    "publicVisit": true
   }
 ]

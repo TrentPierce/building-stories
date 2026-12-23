@@ -4214,7 +4214,8 @@
       "supporting"
     ],
     "stories": [
-      "bs-0118"
+      "bs-0118",
+      "bs-0125"
     ]
   },
   {
@@ -4662,6 +4663,116 @@
     ],
     "stories": [
       "bs-0124"
+    ]
+  },
+  {
+    "url": "https://onlinepubs.trb.org/Onlinepubs/hrbproceedings/31/31-013.pdf",
+    "host": "onlinepubs.trb.org",
+    "roles": [
+      "incident",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://icaarconcrete.org/wp-content/uploads/2020/11/15ICAAR-GianniniER-2.pdf",
+    "host": "icaarconcrete.org",
+    "roles": [
+      "historical location",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosa.com/__aws/media/6562146_2020-build-grant-tuscaloosa-complete.pdf#page=9",
+    "host": "www.tuscaloosa.com",
+    "roles": [
+      "media archive",
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://www.sam.usace.army.mil/Portals/46/docs/planning_environmental/docs/EA/05192022_Oliver%20LD%20Disposal%20Draft%20Finding%20of%20No%20Significant%20Impacts%20and%20Environmental%20Assessment_Revised%20May%202022_REVISED_.pdf?ver=efI1VJAba0vSO85qaRgj5Q%3D%3D#page=6",
+    "host": "www.sam.usace.army.mil",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.5888%2C33.209%2C-87.5835%2C33.2114&bboxSR=4326&imageSR=4326&size=1589%2C720&format=jpg&f=image",
+    "host": "server.arcgisonline.com",
+    "roles": [
+      "geographic evidence",
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://tavm.omeka.net/items/show/2520",
+    "host": "tavm.omeka.net",
+    "roles": [
+      "media archive",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosa.com/posts/2024/05/03/city-of-tuscaloosa-holds-ribbon-cutting-for-western-riverwalk",
+    "host": "www.tuscaloosa.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://liveplaytuscaloosa.com/park-venues/western-riverwalk/",
+    "host": "liveplaytuscaloosa.com",
+    "roles": [
+      "public access",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://www.tuscaloosa.com/posts/2026/05/28/martin-luther-king-jr-boulevardjack-warner-parkway",
+    "host": "www.tuscaloosa.com",
+    "roles": [
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
+    ]
+  },
+  {
+    "url": "https://www.ttlusa.com/project/western-riverwalk",
+    "host": "www.ttlusa.com",
+    "roles": [
+      "property history",
+      "supporting"
+    ],
+    "stories": [
+      "bs-0125"
     ]
   }
 ]

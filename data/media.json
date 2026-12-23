@@ -527,5 +527,35 @@
     "rightsUrl": "https://wwws.loc.gov/rr/print/res/482_high.html",
     "id": "bs-0124-photo-2",
     "storyId": "bs-0124"
+  },
+  {
+    "title": "Construction of Oliver Lock and Dam",
+    "dateLabel": "Circa 1940",
+    "attribution": "Tuscaloosa Area Virtual Museum",
+    "archiveUrl": "https://tavm.omeka.net/items/show/2520",
+    "phase": "then",
+    "rights": "Archive link only; reuse rights not assumed",
+    "id": "bs-0125-photo-1",
+    "storyId": "bs-0125"
+  },
+  {
+    "title": "Aerial photo of the retired lock walls before the Riverwalk redevelopment (Figure 4)",
+    "dateLabel": "2020 grant application",
+    "attribution": "City of Tuscaloosa",
+    "archiveUrl": "https://www.tuscaloosa.com/__aws/media/6562146_2020-build-grant-tuscaloosa-complete.pdf#page=9",
+    "phase": "later",
+    "rights": "Publisher link only; reuse rights not assumed",
+    "id": "bs-0125-photo-2",
+    "storyId": "bs-0125"
+  },
+  {
+    "title": "Current aerial of the surviving lock walls and public path",
+    "dateLabel": "Aerial imagery checked December 2026; acquisition date not confirmed",
+    "attribution": "Esri World Imagery",
+    "archiveUrl": "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/export?bbox=-87.5888%2C33.209%2C-87.5835%2C33.2114&bboxSR=4326&imageSR=4326&size=1589%2C720&format=jpg&f=image",
+    "phase": "later",
+    "rights": "Reference link only; reuse rights not assumed",
+    "id": "bs-0125-photo-3",
+    "storyId": "bs-0125"
   }
 ]

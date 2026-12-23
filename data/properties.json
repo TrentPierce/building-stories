@@ -534,5 +534,37 @@
         "source": "https://adhc.lib.ua.edu/adhc-omekaS/s/historicalmarkers/item/17"
       }
     ]
+  },
+  {
+    "id": "old-oliver-lock",
+    "name": "Old William Bacon Oliver Lock",
+    "presentUse": "The surviving south wall is visible along Western Riverwalk. Public trail access is distinct from the active downstream dam and lock chamber.",
+    "timeline": [
+      {
+        "dateLabel": "1937–1939",
+        "text": "The Army Corps of Engineers supervised placement of concrete for the old lock.",
+        "source": "https://onlinepubs.trb.org/Onlinepubs/hrbproceedings/31/31-013.pdf"
+      },
+      {
+        "dateLabel": "1947–1948",
+        "text": "Cracking in the lock walls prompted a consultant survey, core drilling and laboratory investigation.",
+        "source": "https://onlinepubs.trb.org/Onlinepubs/hrbproceedings/31/31-013.pdf"
+      },
+      {
+        "dateLabel": "1992",
+        "text": "A new, larger lock entered service downstream. The original structure survived.",
+        "source": "https://icaarconcrete.org/wp-content/uploads/2020/11/15ICAAR-GianniniER-2.pdf"
+      },
+      {
+        "dateLabel": "2015",
+        "text": "University of Alabama and Army Corps researchers revisited the land-side wall, collecting new concrete cores and monitoring selected sections.",
+        "source": "https://icaarconcrete.org/wp-content/uploads/2020/11/15ICAAR-GianniniER-2.pdf"
+      },
+      {
+        "dateLabel": "2024",
+        "text": "The Western Riverwalk opened, providing public access beside the old structure.",
+        "source": "https://www.tuscaloosa.com/posts/2024/05/03/city-of-tuscaloosa-holds-ribbon-cutting-for-western-riverwalk"
+      }
+    ]
   }
 ]
